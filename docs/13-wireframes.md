@@ -284,4 +284,3 @@ Una pantalla es correcta si:
 2. La lectura no se interrumpe por bloques inútiles.
 3. Siempre hay una salida hacia la obra completa.
 4. No hay animaciones decorativas en zona de lectura (doc 22).
-

@@ -59,12 +59,13 @@ Un merge no despliega. El pipeline de publicación espera un ADR de hosting (`do
 
 1. **Asociar** imágenes y documentos a las fichas ya importadas en la fase 3, según `20-content-source-inventario`. El texto de la maqueta no se vuelve a cargar aquí.
 
-**Prioridad de contenido:**
-1. Fotos de autor
-2. Portadas de libros
-3. PDFs de libros (solo si se publican)
-4. Prensa y eventos
-5. Ilustraciones de terceros
+   **Prioridad de contenido:**
+
+   1. Fotos de autor
+   2. Portadas de libros
+   3. PDFs de libros (solo si se publican)
+   4. Prensa y eventos
+   5. Ilustraciones de terceros
 
 2. Asociar imágenes y, si aplica, PDFs a entidades.
 3. Configurar hosting cuando exista un dominio y un ADR de hosting. Hasta entonces el sitio vive en Docker.

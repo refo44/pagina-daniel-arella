@@ -195,4 +195,3 @@ Un recorrido es correcto si:
 2. Siempre hay un “siguiente”, un “volver” o un “abrir el libro”.
 3. Siempre existe un camino hacia otra pieza de la obra.
 4. Nunca siente que entró en una app o en una tienda.
-
