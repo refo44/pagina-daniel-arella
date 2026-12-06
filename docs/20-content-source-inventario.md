@@ -10,7 +10,7 @@ Referencia rápida de qué hay en `content-source/`, **dimensiones y tamaños**,
 
 **Importante:** `content-source/` **solo existe en local** (no se despliega). Para la maqueta estática y el sitio en GitHub o servidor final, hay que **duplicar y copiar** el material necesario en **`assets/`** (o `assets/` en la raíz del sitio): `assets/images/`, `assets/pdf/`, etc. Enlazar siempre a rutas bajo la raíz desplegada, nunca a `content-source/`. Ver `17-static-file-structure`, `19-assets-strategy`.
 
-### Estructura del directorio (reorganizada)
+## Estructura del directorio (reorganizada)
 
 | Carpeta | Contenido |
 |---------|-----------|
@@ -50,6 +50,7 @@ Referencia rápida de qué hay en `content-source/`, **dimensiones y tamaños**,
 | daniel-arella-07.jpg | 525 × 350 | 27 KB | Solo thumbnail (baja res.) |
 
 **Uso en el sitio:**
+
 - **Sobre el autor:** `daniel-arella-12.jpg` (1080×1350) o `daniel-arella-02.jpg` (1536×2048) como principal.
 - **Prensa (descargable):** `daniel-arella-02.jpg` o `daniel-arella-06.jpg` (1536×2048).
 - Las de 525, 413 px de lado (07, 10) solo para miniaturas.
@@ -73,6 +74,7 @@ A. S. Puskin, Albert Marquet, Alfred De Musset, Alfred Jarry, André François, 
 *Nota:* Hay dos archivos con nombre de cámara (IMG_…, PANO_…); conviene renombrar o asignar autor al importar.
 
 ### 2.3 Uso posible en el sitio
+
 - **Sección editorial o “Referencias” / “Inspiraciones”:** galería o selección con pie de imagen (autor de la obra).
 - **Ilustración de contexto** en ensayos o páginas temáticas, siempre con crédito y permiso si aplica.
 - **Atmósfera visual** en Home o Archivo (uso muy medido para no distraer de la obra de Daniel).
@@ -131,7 +133,7 @@ El resto (press-03 a press-13, 15 a 22, 24 a 31, 34 a 38, 40 a 42, 46 a 48) revi
 
 *Nota:* premio-rey-david-2021-finalistas.jpg está en `press-events/` (1080×1267).
 
-- **books/covers/:** espacios-gelindo-casasola-* (libro Espacios); arovertiente-flyer-* (2007); concurso-ula-* (2008/2009); portada-al-fondo-de-la-transparencia.png. Ver §6.2 para title/caption/description.
+- **books/covers/:** `espacios-gelindo-casasola-*` (libro Espacios); `arovertiente-flyer-*` (2007); `concurso-ula-*` (2008/2009); portada-al-fondo-de-la-transparencia.png. Ver §6.2 para title/caption/description.
 - **press-events/:** premio-rey-david-2021-finalistas.jpg; press-01 … press-50.jpeg (carteles, diplomas, portadas). Identificados en §3.2 y RENAME-MAP.
 
 ### 3.4 Libros en PDF
@@ -256,7 +258,7 @@ Textos listos para copiar al CMS (alt, título, pie de foto, descripción). Gene
 | **press-39.jpeg** | Diploma — Mención honrosa Ida Gramcko (2024) | Diploma LP5 Editora a Daniel Arella por mención honrosa, ensayo «Desde el inframundo del lenguaje». | Diploma: LP5 Editora a Daniel Arella; mención honrosa I Premio de Ensayo sobre la obra de Ida Gramcko, ensayo “Desde el inframundo del lenguaje”; Santiago de Chile, 21 septiembre 2024; sello y firma Gladys Mendía, Editora. Para Sobre el autor / Prensa. |
 | **press-14.jpeg** | Escena de lectura | Dos personas en banco leyendo; ambiente natural con muro de piedra. | Hombre con pelo rizado y gafas leyendo papeles; mujer con libro abierto; banco de madera, muro de piedra. Uso opcional (contexto literario); revisar si Daniel desea incluirla. |
 | **press-02.jpeg** | Cartel — Taller "Con el rayo en la sien" (curso intensivo de ensayo breve) | Cartel del taller de ensayo breve con Daniel Arella, no del Festival de Poesía de Quito como decía esta fila hasta la corrección. | Cartel con rayo sobre fondo de tormenta: "Con el rayo en la sien / Curso intensivo de ensayo breve"; "Con Daniel Arella"; "Duración: 5 días"; "Soporte: zoom, whatsapp y correo"; "Inicio: 11 de diciembre"; contacto +58 0414-7562790. 439×671 px. Usado en `/talleres/con-el-rayo-en-la-sien.html` (inicio programado 11 de diciembre de 2027). La ficha de evento de Quito (`/eventos/festival-internacional-poesia-quito.html`) quedó sin cartel hasta localizar la imagen correcta en el archivo fuente. |
-| **taller-heteronimia-salvaje.png** | Cartel — Taller "Heteronimia salvaje" | Cartel del taller en línea de escritura trans-verbal con Daniel Arella. | Cartel azul y rojo inspirado en Fernando Pessoa: "Heteronimia salvaje"; inicio 7 de abril de 2027; duración 5 días; contacto +58 414-756-2790 y anatomiadelgrito@gmail.com. 394×506 px. Usado en `/talleres/heteronimia-salvaje.html`. |
+| **taller-heteronimia-salvaje.png** | Cartel — Taller "Heteronimia salvaje" | Cartel del taller en línea de escritura trans-verbal con Daniel Arella. | Cartel azul y rojo inspirado en Fernando Pessoa: "Heteronimia salvaje"; inicio 7 de abril de 2027; duración 5 días; contacto +58 414-756-2790 y <anatomiadelgrito@gmail.com>. 394×506 px. Usado en `/talleres/heteronimia-salvaje.html`. |
 | **taller-microficcion-distopica-filven-2025.png** | Cartel — Taller de microficción distópica | Cartel del taller facilitado por Daniel Arella en la 21.ª FILVEN. | Taller realizado el lunes 7 de julio de 2025, de 10:00 a. m. a 12:45 p. m., en la Sala Jean Marc Sellier de Civrieux. 819×1024 px. Usado en `/talleres/microficcion-distopica-filven-2025.html`. |
 | **taller-ciencia-ficcion-venezolana-2024.png** | Cartel — Seminario-taller "Ciencia ficción venezolana" | Cartel del seminario-taller en línea facilitado por Daniel Arella. | Actividad de siete sesiones iniciada el 7 de mayo de 2024, con doce participantes como cupo máximo. 861×713 px. Usado en `/talleres/ciencia-ficcion-venezolana-2024.html`. |
 | **taller-heteronimia-porno-erotica-2020.png** | Cartel — Taller "Heteronimia porno-erótica", módulo 2 | Cartel del taller en línea de escritura trans-verbal con Daniel Arella. | Actividad realizada del 28 de abril al 5 de mayo de 2020 por WhatsApp y correo. 460×682 px. Usado en `/talleres/heteronimia-porno-erotica-2020.html`. |
@@ -274,6 +276,7 @@ Textos listos para copiar al CMS (alt, título, pie de foto, descripción). Gene
 El **autor/crédito** se toma del nombre del archivo (ej. `Pablo Picasso (3).jpg` → “Pablo Picasso”). Para las ~250 imágenes usar este patrón y, si se desea, una descripción genérica por obra.
 
 **Plantilla por archivo:**
+
 - **Title:** [Nombre del artista] — Dibujo / Obra
 - **Caption:** Dibujo de [Nombre del artista]. (O descripción breve si se conoce la obra.)
 - **Description:** Dibujo o ilustración de [Nombre del artista]; estilo lineal/figurativo/abstracto según corresponda. Reproducción fotográfica sobre papel.

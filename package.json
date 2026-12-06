@@ -4,11 +4,13 @@
   "license": "MIT",
   "scripts": {
     "lint:css": "stylelint \"assets/css/**/*.css\"",
+    "lint:md": "markdownlint-cli2",
     "serve": "npx --yes serve -l 5550"
   },
   "devDependencies": {
     "@fontsource/fraunces": "^5.2.9",
     "@fontsource/source-sans-3": "^5.2.9",
+    "markdownlint-cli2": "^0.22.1",
     "stylelint": "^17.4.0",
     "stylelint-config-standard": "^40.0.0"
   }

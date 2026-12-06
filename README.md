@@ -41,4 +41,4 @@ El **contenido** del sitio (textos e imágenes) es propiedad de Daniel Arella. S
 
 ## Créditos
 
-Sitio creado por [Rafael Figueredo Oropeza](https://www.linkedin.com/in/rafaelfigueredo/) · refo44@gmail.com · [@ref8chan](https://www.instagram.com/ref8chan/).
+Sitio creado por [Rafael Figueredo Oropeza](https://www.linkedin.com/in/rafaelfigueredo/) · <refo44@gmail.com> · [@ref8chan](https://www.instagram.com/ref8chan/).

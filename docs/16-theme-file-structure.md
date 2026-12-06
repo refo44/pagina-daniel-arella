@@ -166,7 +166,7 @@ Las plantillas de bloque pasan el texto por `wptexturize`. Los parciales de obra
 
 ## 7. Árbol real del theme
 
-```
+```text
 wordpress/wp-content/themes/daniel-arella/
 ├── style.css
 ├── theme.json

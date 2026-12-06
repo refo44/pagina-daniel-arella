@@ -18,5 +18,5 @@ Copilot leaves a comment. It does not approve, and it does not block the merge.
 - Required approving reviews. A pull request is required. Approvals stay at 0.
 - Auto-merging Dependabot. It opens pull requests only (ADR 0020). Branches named `dependabot/*` are expected.
 - A `develop` branch or any long-lived branch besides `main`. Changes enter through a pull request into `main` (ADR 0021).
-- A deploy job in CI. The required check is `Stylelint`. Unit tests join `.github/workflows/ci.yml` when `composer.json` exists.
+- A deploy job in CI. The required checks are `Stylelint` and `Markdownlint`. Unit tests join `.github/workflows/ci.yml` when `composer.json` exists.
 - Treating the archive filter in `assets/js/main.js` as the WordPress search. Full Site Editing queries the database (ADR 0022).

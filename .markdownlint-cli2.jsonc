@@ -1,0 +1,15 @@
+{
+  "globs": ["**/*.md"],
+  "ignores": ["node_modules/**", "content-source/**"],
+  "config": {
+    // Spanish prose and version stamps are not wrapped to 80 columns,
+    // and a bold version line is not a heading. Tables mix tight rules
+    // with spaced cells, so one column style does not fit.
+    "MD013": false,
+    "MD036": false,
+    "MD060": false,
+    "MD024": {
+      "siblings_only": true
+    }
+  }
+}

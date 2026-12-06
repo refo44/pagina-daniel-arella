@@ -122,6 +122,7 @@ Solo donde confirman una acción: hover de links, focus de inputs, estados de bo
 ## 3. Decisiones adoptadas y qué evitar
 
 **Adoptado para este proyecto:**
+
 - **Tema claro único:** sin dark mode; `color-scheme: light` en `:root`.
 - **Popups:** suscripción (newsletter) y avisos puntuales; reglas estrictas de frecuencia.
 - **Home y portadas de sección:** hero, parallax y recursos visuales; tipografía animada y carouseles solo aquí; nunca en artículos o páginas de lectura.
@@ -168,4 +169,3 @@ Design tokens y roles definidos en `theme.json` y consumidos en `style.css`. Per
 - **CSS:** `18-css-architecture` implementa tokens y roles; la sección 12 de 18 remite a este documento para criterios de validación.
 - **Implementación:** `21-orden-implementacion` valida la Fase 1 contra el checklist de la sección 4 antes de dar por cerrada la maqueta estática.
 - **Layout:** `24-principios-layout` define ancho de lectura, ritmo vertical y uso del blanco; este documento aplica el filtro de tendencias.
-

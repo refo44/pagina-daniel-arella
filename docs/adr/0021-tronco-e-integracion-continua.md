@@ -2,7 +2,7 @@
 
 ## Estado
 
-Aceptada
+Aceptada. Ampliada el 2026-12-06: la puerta obligatoria es `Stylelint` y `Markdownlint` (`npm run lint:md`). El resto de esta decisión no cambia.
 
 ## Fecha
 

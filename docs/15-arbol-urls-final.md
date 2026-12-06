@@ -18,7 +18,7 @@ La primera versión no usa este prefijo. Es solo español, en las rutas de la ma
 
 Toda URL del sitio cumple:
 
-```
+```text
 /{idioma}/{tipo o página}/
 /{idioma}/{tipo}/{slug}
 ```
@@ -140,7 +140,7 @@ Si se implementa la taxonomía `form` (`03-arquitectura-editorial`):
 
 ## 6. Árbol completo (esqueleto)
 
-```
+```text
 /
 /es/
 /es/archivo/
@@ -250,4 +250,3 @@ Todas las rutas usan trailing slash final.
 ## Regla final
 
 Este árbol es el territorio oficial de la obra. WordPress no puede inventar rutas fuera de él. El lector nunca cae en un callejón sin salida. La obra siempre se recorre como una biblioteca viva.
-

@@ -394,4 +394,3 @@ Si un enlace no empuja la lectura hacia:
 **no existe.**
 
 Este sistema impide que el sitio se convierta en un feed, una tienda o un laberinto.
-

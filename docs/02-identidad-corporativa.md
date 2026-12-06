@@ -45,7 +45,7 @@ Solo existen seis colores reales. No hay grises, no hay degradados, no hay exten
 
 Imagina el sitio así:
 
-```
+```text
 [ Header: Tinta ]
     [ Isotipo ] Daniel Arella
                  Cuaderno de las fulminaciones
@@ -163,7 +163,7 @@ Las páginas de exploración (archivo, listados, talleres, publicaciones) pueden
 
 Ejemplo visual:
 
-```
+```text
 [ HEADER ]
     Daniel Arella
 
@@ -356,6 +356,7 @@ No hay estilos arbitrarios. Todo fluye desde los tokens.
 El sitio **no incluye dark mode**. Nunca usar `@media (prefers-color-scheme: dark)` ni variantes oscuras de roles.
 
 **Reglas:**
+
 - Un solo tema: paleta Tierra viva en modo claro.
 - Declarar `color-scheme: light` en `:root` para que móvil y desktop respeten el mismo tema.
 - Ignorar la preferencia de modo oscuro del sistema operativo o del navegador.

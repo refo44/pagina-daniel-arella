@@ -14,7 +14,7 @@ Do not redesign. Do not copy slugs, CPTs, hosts, deploy workflows, or domain mod
 
 This run is local only (ADR 0016). There is no domain and no hosting. Do not deploy the static mock and do not add a deploy workflow. The site runs at 127.0.0.1:8090.
 
-`main` is the only long-lived branch (ADR 0021). Open a short-lived branch and a pull request into `main`. `.github/workflows/ci.yml` must pass. Today the required check is `Stylelint`. When you add `composer.json`, add `composer test` to that same workflow and to the required checks. Do not add `composer test:wp` to CI. Do not create a `develop` branch.
+`main` is the only long-lived branch (ADR 0021). Open a short-lived branch and a pull request into `main`. `.github/workflows/ci.yml` must pass. The required checks are `Stylelint` and `Markdownlint`. When you add `composer.json`, add `composer test` to that same workflow and to the required checks. Do not add `composer test:wp` to CI. Do not create a `develop` branch.
 
 This run is Spanish only, with no language prefix (ADR 0017). Public URLs match the mock: `/`, `/poem/`, `/book/`, `/contacto/`, and the rest, with a trailing slash. The root serves the Spanish home. Do not publish `/es/` or `/en/`. Do not install a translation plugin.
 
@@ -104,7 +104,7 @@ Comments only on book and post. Every comment stays held for approval. Do not in
 
 Spanish public URLs match the mock, with a trailing slash (ADR 0012, ADR 0017): `/`, `/poem/{slug}/`, `/book/`, `/talleres/`, `/eventos/`, `/blog/`, `/tema/{slug}/`, `/contacto/`, and the other fixed pages. The root serves the Spanish home. It does not redirect. Do not create `/es/` or `/en/`. Do not install a translation plugin.
 
-Identity meta for imported objects: _da_source_key and _da_source_hash. Create-missing-only. Dry-run by default. Writes require an explicit apply flag. Never delete. Never overwrite an object whose key already exists. The importer does not run on activation or on a front request.
+Identity meta for imported objects: `_da_source_key` and `_da_source_hash`. Create-missing-only. Dry-run by default. Writes require an explicit apply flag. Never delete. Never overwrite an object whose key already exists. The importer does not run on activation or on a front request.
 
 SEO is first-party. The plugin builds the document. The theme prints it on wp_head and removes core title, canonical, and robots so they are not doubled. No SEO plugin.
 

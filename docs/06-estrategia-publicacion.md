@@ -219,4 +219,3 @@ Independientemente de las decisiones de Daniel, el sistema garantiza:
 - Que la voz editorial no se diluya.
 
 Las decisiones de publicación nunca deben alterar la estructura de la obra ya publicada.
-
