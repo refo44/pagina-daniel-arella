@@ -8,7 +8,7 @@
     "serve": "npx --yes serve -l 5550"
   },
   "devDependencies": {
-    "@fontsource/fraunces": "^5.2.9",
+    "@fontsource/fraunces": "^5.3.0",
     "@fontsource/source-sans-3": "^5.3.1",
     "markdownlint-cli2": "^0.22.1",
     "stylelint": "^17.4.0",
