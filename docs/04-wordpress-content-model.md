@@ -1,6 +1,6 @@
 # Daniel Arella — WordPress Content Model
 
-**Versión 2.8**
+**Versión 3.0**
 
 Modelo mínimo de contenido para la plataforma de autor. Claves técnicas en inglés, etiquetas visibles traducidas vía i18n. Suficiente para desarrollo, legible para el autor.
 
@@ -19,14 +19,19 @@ Modelo mínimo de contenido para la plataforma de autor. Claves técnicas en ing
 | essay | Ensayos | /essay/ | Textos de pensamiento |
 | story | Relatos | /story/ | Narrativa breve |
 | workshop | Talleres | /talleres/ | Talleres y cursos |
+| event | Eventos | /eventos/ | Lecturas, presentaciones y festivales |
 | post | Artículos | /blog/ | Notas y artículos |
-| page | Páginas | por página | Inicio, Archivo, Sobre el autor, Correspondencia, Contacto, Servicios editoriales, Prensa, Derechos |
+| page | Páginas | por página | Inicio, Archivo, Sobre el autor, Correspondencia, Contacto, Servicios editoriales, Prensa, Derechos, Multimedia, Galería, Mapa del sitio |
 
-post existe solo para notas y artículos. La obra vive en poem, book, essay, story y workshop.
+post existe solo para notas y artículos. La obra vive en poem, book, essay, story y workshop. event guarda la memoria de una actividad pública y no es una pieza del corpus ni una entrada de blog.
 
-### Secciones del plan maestro (por implementar)
+Los tipos, las taxonomías y la meta se registran en el plugin `daniel-arella-core`. El theme no los registra.
 
-Según `01-plataforma-autor-plan`, la arquitectura incluye **Biblioteca de audio** y **Videoteca**. Cuando se implementen, se definirán los CPT y campos necesarios (p. ej. `audio` para poemas en audio, audiolibros, podcast; `video` para videopoemas, conferencias, clases). **El audio y el vídeo no se alojan en el servidor:** se guardan en servicios de terceros (YouTube, Vimeo, Instagram Reels, Spotify, SoundCloud, etc.); el modelo solo almacenará URL externa, código de embed y metadatos (título, tipo, duración, miniatura). Por ahora quedan como secciones previstas; las rutas y la navegación se documentan en `15-arbol-urls-final` y `14-arquitectura-informacion-navegacion`.
+### Multimedia y galería
+
+Biblioteca de audio y Videoteca no son tipos ni rutas. Las sustituye la página Multimedia: un solo listado, con videos, audios y reels, sin ficha por pieza. Galería es otra página fija, también sin ficha por imagen.
+
+El audio y el vídeo no se alojan en el servidor. La página guarda la URL externa o el código de inserción del servicio (YouTube, Vimeo, Instagram, Spotify, SoundCloud u otro equivalente).
 
 ---
 
@@ -38,14 +43,17 @@ Clasificación mínima para navegar el corpus.
 |-----|----------|------|----------|
 | topic | Tema | Jerárquica | poem, book, essay, story, post, workshop |
 | period | Periodo | Jerárquica | poem, book, essay, story, post, workshop |
+| form | Forma | Jerárquica | poem, book, essay, story, post, workshop |
 
-No existen taxonomías de idioma, formato, editorial, edición ni estado. Esos datos viven en campos simples o en el sistema de traducción.
+`form` está activa: el corpus ya publica forma (poema en prosa). No se aplica a `event`.
+
+No existen taxonomías de idioma, formato de edición, editorial, edición ni estado. Esos datos viven en campos simples o en el sistema de traducción. Los slugs públicos son `tema`, `periodo` y `forma`.
 
 ---
 
 ## 3. Custom Post Types
 
-**Featured image:** thumbnail opcional en poem, essay y story; obligatorio en book y workshop.
+**Featured image:** thumbnail opcional en poem, essay, story y event; obligatorio en book y workshop.
 
 ### poem
 
@@ -111,6 +119,16 @@ Regla: un `book` representa la obra. Sus ediciones viven dentro del mismo regist
 - Campos: workshop_start_date, workshop_end_date, workshop_place, workshop_status, workshop_signup_url, workshop_program_pdf (opcional)
 - Relación: workshop_book → book (0 o 1)
 
+### event
+
+- Slug: /eventos/ (en inglés, /events/)
+- Tiene archive. No existe una Page con slug `eventos`: el listado es el archivo del tipo.
+- Soporta: title, editor, excerpt, thumbnail, revisions, custom-fields
+- Sin taxonomías de corpus
+- Campos: event_start_date, event_end_date, event_place, event_role (opcional), event_program (opcional)
+- Relación: event_book → book (0 o 1), el libro presentado cuando lo hay
+- La fecha de inicio clasifica la actividad como próxima o realizada y ordena el listado. Si dura varios días, manda el día de inicio.
+
 ### post
 
 - Slug: /blog/
@@ -121,7 +139,7 @@ Regla: un `book` representa la obra. Sus ediciones viven dentro del mismo regist
 
 ### page
 
-- Uso: Inicio, Sobre el autor, Archivo, Correspondencia, Contacto, Servicios editoriales, Prensa, Derechos
+- Uso: Inicio, Sobre el autor, Archivo, Correspondencia, Contacto, Servicios editoriales, Prensa, Derechos, Multimedia, Galería, Mapa del sitio
 - Soporta: title, editor, excerpt, thumbnail
 - Sin taxonomías
 
@@ -135,6 +153,7 @@ Relaciones mínimas que crean lectura en profundidad. Las relaciones con book so
 - essay → book
 - story → book
 - workshop → book
+- event → book
 
 Implementadas como campos de relación (post ID) hacia book. No existen ciclos, series ni capas adicionales.
 
@@ -146,33 +165,25 @@ Las ediciones no participan en las relaciones del sistema: el vínculo siempre e
 
 Idiomas gestionados por plugin de traducción. Prefijo por idioma: /es/, /en/
 
-Las rutas base se mantienen iguales entre idiomas, salvo slugs traducibles como /talleres/.
+Las rutas base se mantienen iguales entre idiomas, salvo los slugs traducibles: /talleres/ y /workshops/, /eventos/ y /events/, /tema/ y /topic/, /periodo/ y /period/, /forma/ y /form/, más los slugs de las páginas fijas.
 
-Ejemplos: /es/poem/slug, /en/book/slug, /es/talleres/slug
+Ejemplos: /es/poem/slug, /en/book/slug, /es/talleres/slug, /en/events/slug
+
+El plugin de traducción que aplica el prefijo se elige en un ADR propio. Las plantillas no se duplican por idioma.
 
 No existe taxonomía de idioma.
 
 ---
 
-## 6. Plantillas mínimas
+## 6. Vistas mínimas
 
-Solo lo necesario para mostrar la obra:
+Cada tipo tiene ficha y archivo propios. El blog usa la plantilla de entradas y la de su listado. Las pantallas fijas son páginas. topic, period y form tienen archivo de taxonomía. La obra no se sirve con la plantilla genérica de entradas.
 
-- single-poem, archive-poem
-- single-book, archive-book
-- single-essay, archive-essay
-- single-story, archive-story
-- single-workshop, archive-workshop
-- single.php, archive.php (post/blog)
-- front-page.php
-- page.php
-- taxonomy-topic.php, taxonomy-period.php (fallback: archive.php)
+La ficha de libro imprime varias ediciones en la misma página: cubierta, ficha editorial, enlaces externos y descargas por edición cuando existan.
 
-`single-book` debe poder imprimir varias ediciones dentro de la misma página: cubierta, ficha editorial, enlaces externos y descargas por edición cuando existan.
+La ficha de libro y la de artículo incluyen siempre la acción de compartir. La ficha de taller y la de evento la incluyen solo cuando la fecha de inicio mantiene la actividad en el grupo de próximas.
 
-`single-book.php` y `single.php` incluyen siempre la acción de compartir. `single-workshop.php` y `single-evento.php` la incluyen solo cuando la fecha de inicio mantiene la actividad en el grupo de próximas.
-
-No hay plantillas especiales para taxonomías; las de topic y period usan archive.php como base.
+Los archivos de topic, period y form son vistas propias de taxonomía, no páginas sueltas. El inventario de archivos del theme está en el documento de estructura del theme. Esas vistas son plantillas de bloque. No hay archivos `single-*.php` ni `front-page.php`.
 
 ---
 
@@ -218,9 +229,9 @@ Si aparece otro tema con necesidades estructurales similares (partituras, fórmu
 
 - Los comentarios están habilitados por defecto únicamente en `book` y `post`.
 - El CPT `book` registra soporte para `comments`; `post` utiliza el soporte nativo de WordPress.
-- `single-book.php` y `single.php` cargan `comments_template()` después del contenido editorial y antes del pie.
+- La ficha de libro y la de artículo cargan los comentarios después del contenido editorial y antes del pie.
 - `comments.php` muestra la lista mediante `wp_list_comments()`, su paginación y el formulario nativo mediante `comment_form()`.
-- Todos los comentarios pasan por moderación. Akismet se configura en WordPress para detectar spam antes de que llegue a la conversación pública.
+- Todos los comentarios quedan en espera de aprobación. No se instala Akismet ni ningún otro plugin de pago (ADR 0018).
 - El correo solicitado por el formulario nunca se publica.
 - La maqueta HTML no muestra un formulario sin persistencia; el bloque se activa al migrar a WordPress.
 

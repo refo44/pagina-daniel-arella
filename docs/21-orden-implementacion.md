@@ -1,7 +1,7 @@
 # Daniel Arella — Orden de implementación
 
 **Secuencia acordada para llevar el sistema editorial a la web**  
-**Versión 1.1**
+**Versión 1.4**
 
 **No saltar etapas.**
 
@@ -36,31 +36,28 @@ Esto evita empezar la maqueta sin insumos cerrados.
 
 ## Fase 2: Despliegue estático
 
-1. **Publicar la maqueta** como sitio estático en GitHub Pages o equivalente.
-2. Validar en vivo: rutas, navegación, lectura en móvil y escritorio.
-
-**Confirmar que la maqueta estática ya resuelve:**
-- Navegación
-- Copy
-- Responsive
-- Estructura editorial
-- Assets principales
-
-Eso formaliza el criterio de paso a WordPress.
+Queda fuera de esta etapa. No hay dominio ni hosting, y la maqueta no se publica (ADR 0016). El archivo estático del repositorio sigue siendo el contrato visual.
 
 ---
 
 ## Fase 3: Integración WordPress
 
-1. **Convertir** la maqueta en theme según `16-theme-file-structure`.
-2. Ajustar a `04-wordpress-content-model` y al árbol de URLs (`15-arbol-urls-final`).
-3. Configurar URLs y plantillas.
+Empieza en Docker local. No espera un despliegue de la maqueta ni un dominio (ADR 0016). El theme nace como block theme. No se escribe antes un theme clásico. La tarea de implementación es `docs/fse-implementation-prompt.md`.
+
+1. Mover la maqueta a `static/` (`docs/adr/0003`). La raíz del repositorio deja de ser la raíz del sitio.
+2. Abrir el banco local con Docker (`docs/adr/0008`) y el plugin de dominio (`docs/adr/0005`).
+3. **Construir** el theme según `16-theme-file-structure` y ADR 0014: Full Site Editing desde el primer archivo, con `theme.json`, `templates/*.html` y `parts/`.
+4. Ajustar tipos, campos y URLs a `04-wordpress-content-model`. La primera versión es solo español y usa las rutas de la maqueta, sin prefijo (ADR 0017).
+5. Importar el `<main>` de `static/` con el importador de solo alta (`docs/adr/0006`, `docs/adr/0007`).
+6. Cerrar la paridad en español contra la maqueta. `/en/` no entra en esta versión.
+
+Un merge no despliega. El pipeline de publicación espera un ADR de hosting (`docs/adr/0009`).
 
 ---
 
 ## Fase 4: Carga y publicación
 
-1. **Importar** contenido y assets al entorno WordPress según `20-content-source-inventario`; asociar a fichas Book, Poem, etc.
+1. **Asociar** imágenes y documentos a las fichas ya importadas en la fase 3, según `20-content-source-inventario`. El texto de la maqueta no se vuelve a cargar aquí.
 
 **Prioridad de contenido:**
 1. Fotos de autor
@@ -70,7 +67,7 @@ Eso formaliza el criterio de paso a WordPress.
 5. Ilustraciones de terceros
 
 2. Asociar imágenes y, si aplica, PDFs a entidades.
-3. Configurar hosting.
+3. Configurar hosting cuando exista un dominio y un ADR de hosting. Hasta entonces el sitio vive en Docker.
 4. Validar en vivo:
    - Enlaces rotos
    - SEO técnico básico
@@ -84,7 +81,7 @@ Eso formaliza el criterio de paso a WordPress.
 
 ## Regla
 
-No iniciar la conversión a WordPress ni la publicación final hasta que la maqueta estática esté desplegada y validada.
+La conversión a WordPress puede empezar en Docker sin publicar la maqueta y sin dominio (ADR 0016). No se publica en un hosting hasta que exista ese ADR.
 
 ---
 
@@ -92,7 +89,7 @@ No iniciar la conversión a WordPress ni la publicación final hasta que la maqu
 
 - **Fase 0:** `01-plataforma-autor-plan`, `15-arbol-urls-final`, `20-content-source-inventario`.
 - **Fase 1:** `17-static-file-structure` define el árbol de archivos; `18-css-architecture` las reglas CSS y Stylelint; `19-assets-strategy` iconos, fuentes y JS; `24-principios-layout` layout y espaciado.
-- **Fase 3:** `16-theme-file-structure` mapea HTML → plantillas PHP.
+- **Fase 3:** `16-theme-file-structure` mapea HTML → plantillas de bloque. Las decisiones de motor están en `docs/adr/`.
 - **Fase 4:** `20-content-source-inventario` detalla qué copiar de content-source a assets y cómo asociar a entidades.
 
 Cada fase depende de la validación completa de la fase anterior. No se corrige arquitectura en fases posteriores.

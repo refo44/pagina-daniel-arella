@@ -1,11 +1,11 @@
 # Daniel Arella — Estructura estática (HTML/CSS)
 
 **Estructura de archivos del sitio previo a WordPress**  
-**Versión 1.8**
+**Versión 1.9**
 
 Este documento define la arquitectura definitiva de la maqueta estática. Todo lo que aquí existe tiene correspondencia directa con una plantilla del theme WordPress. No se rediseña después, solo se traduce.
 
-Misma arquitectura editorial, mismas pantallas, mismas rutas. Solo cambia el motor: archivos HTML hoy, PHP con WordPress después.
+Misma arquitectura editorial, mismas pantallas, mismas rutas. Solo cambia el motor: archivos HTML hoy, plantillas de bloque en WordPress después. El inventario de esas plantillas está en `16-theme-file-structure`. La maqueta no se rediseña al migrar (`docs/adr/0001`, `docs/adr/0002`).
 
 **Se apoya en:** `01-plataforma-autor-plan`, `13-wireframes`, `14-arquitectura-informacion-navegacion`, `15-arbol-urls-final`, `16-theme-file-structure`, `18-css-architecture`, `22-tendencias-ux-ui-sistema-editorial`
 
@@ -17,7 +17,7 @@ Esta estructura garantiza que:
 
 - El sitio se pueda validar como experiencia real antes de tocar WordPress.
 - Las rutas que pruebes en GitHub Pages serán exactamente las del servidor final.
-- Cada HTML se convertirá luego en una plantilla PHP sin reinterpretaciones.
+- Cada HTML se convertirá luego en una plantilla de bloque, sin reinterpretar el markup.
 - El CSS y los bloques se reciclan sin rehacerlos.
 
 Migrar no es rediseñar. Migrar es cambiar de motor.
@@ -36,7 +36,7 @@ Las URLs públicas no muestran extensiones cuando el recurso es una carpeta con 
 
 En WordPress las fichas pasarán a `/poem/{slug}/`. En la maqueta estática se usan archivos `{slug}.html`.
 
-La maqueta inicial funciona sin prefijo de idioma. Cuando se añadan idiomas, todo el árbol se moverá bajo `/es/` y `/en/`.
+La maqueta inicial funciona sin prefijo de idioma y vive en la raíz del repositorio. Al empezar la integración WordPress, este árbol se mueve a `static/` (`docs/adr/0003`) y deja de servirse como sitio. En WordPress la obra vive bajo `/es/` y `/en/` desde la primera importación (`docs/adr/0013`). La raíz del sitio solo redirige.
 
 ---
 
@@ -142,7 +142,7 @@ daniel-arella-static/
     └── chess-exercise.html
 ```
 
-La carpeta `forma/` solo existe si se implementa la taxonomía form. No se permite JavaScript para animaciones en contenido de lectura (doc 22). Nada más. Nada menos.
+La carpeta `forma/` forma parte de la maqueta: el corpus ya usa esa taxonomía. No se permite JavaScript para animaciones en contenido de lectura (doc 22). Nada más. Nada menos.
 
 ---
 
@@ -150,17 +150,17 @@ La carpeta `forma/` solo existe si se implementa la taxonomía form. No se permi
 
 | Función | HTML | Luego será |
 |---------|------|------------|
-| Home | `/index.html` | `front-page.php` |
-| Archivo | `/archivo/index.html` | `page-archivo.php` |
-| Sobre el autor | `/sobre-el-autor/index.html` | `page-sobre-el-autor.php` |
-| Correspondencia | `/correspondencia/index.html` | `page-correspondencia.php` |
-| Contacto | `/contacto/index.html` | `page-contacto.php` |
-| Servicios editoriales | `/servicios-editoriales/index.html` | `page-servicios-editoriales.php` |
-| Prensa | `/prensa/index.html` | `page-prensa.php` |
-| Derechos | `/derechos/index.html` | `page-derechos.php` |
-| Multimedia (Videos, Audios, Reels) | `/multimedia/index.html` | `page-multimedia.php` |
-| Galería | `/galeria/index.html` | `page-galeria.php` |
-| Mapa del sitio | `/sitemap.html` | `page-sitemap.php` |
+| Home | `/index.html` | `templates/front-page.html` |
+| Archivo | `/archivo/index.html` | `templates/page-archivo.html` |
+| Sobre el autor | `/sobre-el-autor/index.html` | `templates/page-sobre-el-autor.html` |
+| Correspondencia | `/correspondencia/index.html` | `templates/page-correspondencia.html` |
+| Contacto | `/contacto/index.html` | `templates/page-contacto.html` |
+| Servicios editoriales | `/servicios-editoriales/index.html` | `templates/page-servicios-editoriales.html` |
+| Prensa | `/prensa/index.html` | `templates/page-prensa.html` |
+| Derechos | `/derechos/index.html` | `templates/page-derechos.html` |
+| Multimedia (Videos, Audios, Reels) | `/multimedia/index.html` | `templates/page-multimedia.html` |
+| Galería | `/galeria/index.html` | `templates/page-galeria.html` |
+| Mapa del sitio | `/sitemap.html` | `templates/page-sitemap.html` |
 
 `Biblioteca de audio` y `Videoteca` del plan original no se implementaron como páginas separadas; `Multimedia` cumple ambas funciones en una sola página con bloques internos. `Galería` se adoptó como página fija después del plan original (ver `05-mapa-pantallas`).
 
@@ -194,9 +194,9 @@ Son archivos filtrados.
 |-------|------|
 | tema | `/tema/{slug}/` |
 | periodo | `/periodo/{slug}/` |
-| forma (opcional) | `/forma/{slug}/` |
+| forma | `/forma/{slug}/` |
 
-Usan el mismo layout que un archivo por tipo. Forma se añade solo si se implementa (`03-arquitectura-editorial`).
+Usan el mismo layout que un archivo por tipo. Forma ya está en el modelo (`03-arquitectura-editorial`).
 
 ---
 
@@ -225,9 +225,9 @@ Durante la maqueta estos archivos se insertan manualmente o mediante un preproce
 | chess-diagram.html | Diagrama de tablero: imagen + alt descriptivo obligatorio + leyenda. |
 | chess-exercise.html | Ejercicio de ajedrez: nivel + planteamiento + solución en `&lt;details&gt;`. |
 
-`article-card.html` se usa solo para el CPT post (Artículos). `quote-block`, `goodreads-link` y los tres bloques de ajedrez se incluyen dentro del cuerpo de `essay`/`post` según corresponda. `share-actions.html` se inserta en todos los libros y artículos, y solo en talleres o eventos próximos. En WordPress `quote-block`, `goodreads-link` y `share-actions` se convierten en `get_template_part()`; los bloques de ajedrez se convierten en bloques Gutenberg (`04-wordpress-content-model` §7).
+`article-card.html` se usa solo para el CPT post (Artículos). `quote-block`, `goodreads-link` y los tres bloques de ajedrez se incluyen dentro del cuerpo de `essay`/`post` según corresponda. `share-actions.html` se inserta en todos los libros y artículos, y solo en talleres o eventos próximos. En WordPress las tarjetas, la cita, el enlace de Goodreads y compartir viven en `template-parts/`. Los bloques de ajedrez se convierten en bloques Gutenberg (`04-wordpress-content-model` §7).
 
-Los comentarios no se simulan en la maqueta estática: un formulario sin persistencia ni moderación sería engañoso. Las páginas HTML de libros y artículos permanecen sin ese bloque; `comments.php` se incorpora únicamente en el theme WordPress, donde Akismet y la moderación son operativos.
+Los comentarios no se simulan en la maqueta estática: un formulario sin persistencia ni moderación sería engañoso. Las páginas HTML de libros y artículos permanecen sin ese bloque. En el theme, `comments.php` se carga solo desde las fichas de libro y de artículo.
 
 ---
 
@@ -258,34 +258,9 @@ La maqueta ya debe hablar en el idioma del theme. Detalle de capas ITCSS, BEM, v
 
 ## 9. Migración directa
 
-| HTML | PHP |
-|------|-----|
-| index.html | front-page.php |
-| poem/index.html | archive-poem.php |
-| poem/slug.html | single-poem.php |
-| book/index.html | archive-book.php |
-| book/slug.html | single-book.php |
-| essay/index.html | archive-essay.php |
-| essay/slug.html | single-essay.php |
-| story/index.html | archive-story.php |
-| story/slug.html | single-story.php |
-| talleres/index.html | archive-workshop.php |
-| talleres/slug.html | single-workshop.php |
-| blog/index.html | home.php |
-| blog/slug/index.html | single.php |
-| eventos/index.html | archive-evento.php |
-| eventos/slug.html | single-evento.php |
-| servicios-editoriales/index.html | page-servicios-editoriales.php |
-| multimedia/index.html | page-multimedia.php |
-| galeria/index.html | page-galeria.php |
-| correspondencia/index.html | page-correspondencia.php |
-| sitemap.html | page-sitemap.php |
-| tema/{slug}/index.html | taxonomy-topic.php |
-| periodo/{slug}/index.html | taxonomy-period.php |
-| forma/{slug}/index.html | taxonomy-form.php |
-| 404.html | 404.php |
+El `<main>` de cada HTML es el contenido. La cabecera y el pie no se importan: los pinta el theme. La correspondencia de plantillas es la de `16-theme-file-structure` §8. El nombre del archivo de bloque sigue la jerarquía de WordPress (`templates/single-poem.html`, `templates/archive-event.html`, `templates/home.html` para el blog, `templates/taxonomy-form.html` para la forma).
 
-Migrar es copiar el markup y envolverlo con loops de WordPress. Nada se vuelve a pensar.
+Migrar es conservar el markup del `<main>` y dejar que el parcial PHP lo envuelva. Nada se vuelve a pensar.
 
 ---
 
@@ -301,4 +276,4 @@ La maqueta ya es la obra.
 
 ---
 
-**Versión:** 1.8
+**Versión:** 1.9

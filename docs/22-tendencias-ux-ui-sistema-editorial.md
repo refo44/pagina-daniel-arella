@@ -2,7 +2,7 @@
 
 Define qué tendencias fortalecen un sitio de autor y cuáles deben evitarse para proteger la lectura, la claridad y la voz editorial.
 
-**Versión 1.2**
+**Versión 1.3**
 
 **Se apoya en:** `01-plataforma-autor-plan`, `02-identidad-corporativa`, `18-css-architecture`, `23-estandares-accesibilidad`, `24-principios-layout`
 
@@ -70,7 +70,7 @@ Para Daniel Arella el minimalismo no es estilo ni moda: es **disciplina de edici
 
 **Reglas:** (1) Función evidente por elemento. (2) Navegación corta. (3) Imágenes acompañan, no decoran. (4) Mobile first. (5) Sin build system; un CSS principal organizado según `18-css-architecture`.
 
-**Criterios verificables (WordPress):** Máx. 2 familias, 1 tamaño cuerpo, jerarquías H1–H3; ningún componente usa hex, solo roles; ancho columna 60–70ch; cero animaciones en texto, solo focus y hover; `theme.json` bloquea paleta y fuentes.
+**Criterios verificables (WordPress):** Máx. 2 familias de fábrica, 1 tamaño cuerpo, jerarquías H1–H3; ningún componente usa hex, solo roles; ancho columna 60–70ch; cero animaciones en texto, solo focus y hover; `theme.json` publica la paleta y las fuentes de fábrica, y un administrador puede cambiar sus valores en Estilos.
 
 ---
 
@@ -78,7 +78,7 @@ Para Daniel Arella el minimalismo no es estilo ni moda: es **disciplina de edici
 
 | Tendencia | Estado | Implementación |
 |-----------|--------|-----------------|
-| Design tokens | Adoptar | `:root` + roles; `theme.json` bloquea paleta y tipografías |
+| Design tokens | Adoptar | `:root` + roles; `theme.json` publica la paleta y las tipografías de fábrica, editables en Estilos |
 | Performance | Adoptar | 1 CSS, JS mínimo con defer, imágenes con dimensiones |
 | Accesibilidad-first | Adoptar | Contraste AA, focus visible, headings correctos, teclado, reduced motion |
 | Micro-interacciones | Adoptar con cuidado | Hover, focus, botones, menú móvil; nada en cuerpo de texto |
@@ -152,7 +152,7 @@ Solo donde confirman una acción: hover de links, focus de inputs, estados de bo
 
 | Concepto | En el theme |
 |----------|-------------|
-| Tokens y roles | `theme.json` bloquea paleta y tipografías; `style.css` con `--brand-*` y roles. |
+| Tokens y roles | `theme.json` publica la paleta y las tipografías de fábrica; un administrador puede cambiarlas en Estilos. `style.css` consume esos roles, sin hex de marca. |
 | CSS | CSS consolidado en `style.css` del theme; evitar múltiples hojas de plugins. |
 | JS | Enqueue solo lo necesario; `defer`; sin jQuery salvo necesidad real. |
 | Imágenes | Optimizadas; `width`/`height` en markup. |

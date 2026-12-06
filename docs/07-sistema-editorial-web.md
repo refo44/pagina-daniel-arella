@@ -1,6 +1,6 @@
 # Daniel Arella — Sistema editorial para la web
 
-**Versión 2.4**
+**Versión 2.5**
 
 Este documento define el marco para escribir, editar y presentar textos en el sitio. No define la poética de Daniel, sino la forma en que la obra habita la pantalla.
 
@@ -36,17 +36,48 @@ Botones, navegación, mensajes de estado, formularios.
 
 **Este documento regula los niveles 2 y 3. La obra, en el nivel 1, no se toca.**
 
+### 1.4 Convenciones de extensión
+
+Los rangos de este documento son **guías de legibilidad**, no límites estéticos ni editoriales rígidos. El autor decide qué publicar y con qué extensión; el sistema solo ayuda a elegir el formato adecuado.
+
+**Unidad de referencia:** la **palabra** es la medida principal. Los caracteres y las cuartillas son aproximaciones útiles para estimar espacio en pantalla o en impresión.
+
+| Medida | Definición en este proyecto |
+|--------|----------------------------|
+| **Palabra** | Unidad base para todos los rangos |
+| **Cuartilla** | ≈ **250 palabras** (convención editorial habitual en español) |
+| **Caracteres con espacios** | ≈ **5,5 × palabras** en prosa en español (orientativo) |
+
+**Tabla de conversión rápida:**
+
+| Cuartillas | Palabras (aprox.) | Caracteres con espacios (aprox.) |
+|------------|-------------------|----------------------------------|
+| 1 | 250 | 1 400 |
+| 2 | 500 | 2 750 |
+| 4 | 1 000 | 5 500 |
+| 6 | 1 500 | 8 250 |
+| 10 | 2 500 | 13 750 |
+
+La medida de **60–70 caracteres por línea** en `24-principios-layout` define el ancho de columna en pantalla, no la extensión total del texto.
+
+**Regla de formato:** si un texto supera de forma sostenida los rangos de su tipo, conviene revisar si corresponde a otro (ensayo, relato, libro web o PDF). Ver rangos por tipo en las secciones siguientes.
+
 ---
 
 ## 2. Ensayos en la web
 
 ### 2.1 Longitud
 
-Rangos orientativos:
+Rangos orientativos (ver §1.4 para cuartillas y caracteres):
 
-- **Breve:** 800 a 1500 palabras
-- **Medio:** 1500 a 3000
-- **Largo:** más de 3000, considerar formato de libro web o PDF. Dividir en secciones si supera 5000 palabras.
+| Rango | Palabras | Cuartillas aprox. |
+|-------|----------|-------------------|
+| **Breve** | 800 – 1 500 | 3 – 6 |
+| **Medio** | 1 500 – 3 000 | 6 – 12 |
+| **Largo** | más de 3 000 | más de 12 |
+
+- Por encima de **3 000 palabras**, considerar formato de libro web o PDF.
+- Por encima de **5 000 palabras**, dividir en secciones o publicar como unidad editorial distinta.
 
 La longitud nunca es una restricción estética, solo una guía de legibilidad.
 
@@ -115,9 +146,69 @@ Cada relato es una unidad:
 - Enlace a archivo de relatos
 - Los relatos no se dividen en múltiples páginas
 
+**Longitud orientativa:**
+
+| Rango | Palabras | Cuartillas aprox. |
+|-------|----------|-------------------|
+| **Corto** | hasta 1 500 | hasta 6 |
+| **Medio** | 1 500 – 5 000 | 6 – 20 |
+| **Largo** | más de 5 000 | más de 20 |
+
+Un relato largo sigue siendo una sola página. Si la extensión y la argumentación se acercan a un ensayo, valorar si el texto pertenece al archivo de ensayos.
+
 ### 4.3 Artículos y notas (blog)
 
-Los artículos y notas del autor (definidos como Article en `03-arquitectura-editorial`) siguen las reglas de voz y legibilidad. En WordPress se implementan como post. Estructura más flexible que los ensayos; pueden ser breves o extensos según el propósito, pero su cuerpo siempre usa la superficie de lectura. Nunca lenguaje promocional.
+Los artículos y notas del autor (definidos como Article en `03-arquitectura-editorial`) son textos **circunstanciales**: publicaciones externas, columnas, notas de contexto o reflexiones puntuales. No forman parte del corpus principal de libros ni sustituyen a un ensayo.
+
+En WordPress se implementan como `post`. El cuerpo siempre usa la superficie de lectura (`.content-body--reading`). Nunca lenguaje promocional. Tono: breve y circunstancial (`08-guia-voz-microcopy-ux`).
+
+#### 4.3.1 Longitud
+
+Los artículos admiten más flexibilidad que los ensayos, pero su territorio natural es la brevedad.
+
+| Tipo | Palabras | Caracteres aprox. | Cuartillas aprox. | Uso |
+|------|----------|-------------------|-------------------|-----|
+| **Nota** | 100 – 400 | 500 – 2 400 | menos de 2 | Aviso, comentario breve, pieza de circunstancia |
+| **Artículo** | 400 – 1 200 | 2 100 – 7 200 | 2 – 5 | Reflexión, columna, texto de blog estándar |
+| **Artículo desarrollado** | 1 200 – 2 000 | 6 300 – 12 000 | 5 – 8 | Solo cuando el tema lo exige; revisar si no conviene ensayo |
+| **Fuera de rango** | más de 2 000 | más de 12 000 | más de 8 | Valorar publicar como ensayo, libro web o PDF |
+
+**Reglas:**
+
+- El rango habitual es **400 – 1 200 palabras** (2 – 5 cuartillas).
+- Por debajo de 100 palabras, preferir otro formato (correspondencia, nota editorial en ficha de libro o evento).
+- Por encima de 2 000 palabras, el texto probablemente no es un artículo: revisar si corresponde a un ensayo (§2).
+- La longitud no altera la superficie de lectura ni la voz del sistema.
+
+#### 4.3.2 Estructura
+
+Más flexible que un ensayo. Un artículo típico puede incluir:
+
+- Título
+- Metadatos (fecha, tema si aplica)
+- Cuerpo
+- Notas o referencias solo si aportan
+
+No se exige abstract. Los encabezados (H2, H3) aparecen solo si estructuran una lectura real; nunca como decoración.
+
+#### 4.3.3 Listados y extractos
+
+En archivo y tarjetas:
+
+- Mostrar título
+- Extracto de **1 a 3 líneas** (como en poemas, §3.2)
+- No anticipar el argumento completo ni usar lenguaje de gancho
+
+### 4.4 Correspondencia
+
+La correspondencia (`06-estrategia-publicacion`) publica textos breves e íntimos: poemas inéditos, notas de proceso, avances de libros, invitaciones.
+
+| Tipo | Palabras | Cuartillas aprox. |
+|------|----------|-------------------|
+| **Carta breve** | 150 – 600 | menos de 3 |
+| **Carta extensa** | 600 – 1 200 | 2 – 5 |
+
+No es un canal de marketing. Si el texto supera 1 200 palabras o desarrolla un argumento sostenido, valorar artículo, ensayo u obra según corresponda.
 
 ---
 
@@ -127,8 +218,8 @@ La biografía es una entrada editorial a la obra, no un currículum.
 
 **Reglas:**
 
-- Bio corta para Home y navegación.
-- Bio larga para Sobre el autor.
+- Bio corta para Home y navegación (**80 – 150 palabras**; menos de 1 cuartilla).
+- Bio larga para Sobre el autor (**300 – 800 palabras**; 1 – 3 cuartillas).
 - Logros, premios y publicaciones se mencionan sin lenguaje de marketing.
 - Los premios aparecen como bloque breve dentro de `Sobre el autor`; no abren categoría, archivo ni página independiente.
 
@@ -226,9 +317,10 @@ Antes de publicar:
 1. ¿El texto respira en pantalla?
 2. ¿Se distingue obra de editorial y de sistema?
 3. ¿La voz es sobria y clara?
-4. ¿Las notas no interrumpen la lectura?
-5. ¿Se entiende en móvil sin perder ritmo?
-6. ¿Los fragmentos o citas indican claramente si el texto está incompleto?
+4. ¿La extensión corresponde al tipo de pieza (artículo, ensayo, relato, correspondencia)?
+5. ¿Las notas no interrumpen la lectura?
+6. ¿Se entiende en móvil sin perder ritmo?
+7. ¿Los fragmentos o citas indican claramente si el texto está incompleto?
 
 **Si la respuesta es sí, el texto pertenece a este territorio.**
 

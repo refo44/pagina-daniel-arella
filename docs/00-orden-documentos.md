@@ -25,7 +25,11 @@ Los documentos en `docs/` llevan prefijo de dos dígitos (`01-`, `02-`, …) par
 
 ## Regla de dependencias
 
-Ningún documento debe depender de uno con número mayor. El documento `00-orden-documentos` describe este orden y no cuenta en la secuencia de dependencias. Las referencias cruzadas (“Depende de”, “Ver”) apuntan siempre a documentos con prefijo menor o igual. Si se añade un documento nuevo, se asigna el siguiente número disponible y se revisan las referencias.
+Ningún documento numerado debe depender de uno con número mayor. El documento `00-orden-documentos` describe este orden y no cuenta en la secuencia de dependencias. Las referencias cruzadas (“Depende de”, “Ver”) entre documentos numerados apuntan siempre a un prefijo menor o igual. Si se añade un documento nuevo, se asigna el siguiente número disponible y se revisan las referencias.
+
+Los ADR viven en `docs/adr/` y quedan fuera de esta secuencia. Un documento numerado puede citar un ADR para decir por qué. Un ADR puede citar cualquier documento numerado. El índice y la regla de inmutabilidad están en `docs/adr/README.md`.
+
+`docs/fse-implementation-prompt.md` también queda fuera de esta secuencia. Es la tarea para implementar la fase 3. No sustituye a los documentos numerados ni a los ADR.
 
 ---
 

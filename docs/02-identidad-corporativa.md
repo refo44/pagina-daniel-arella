@@ -1,6 +1,6 @@
 # Daniel Arella — Corporate Identity and Editorial System
 
-**Versión 2.8**
+**Versión 2.9**
 
 Este documento define el sistema completo de identidad visual, tipográfica y editorial para el sitio de Daniel Arella. Gobierna tanto la maqueta estática como el theme WordPress. No es un theme. No es un blog. Es una plataforma de autor.
 
@@ -412,15 +412,14 @@ Este sistema se traduce directamente a:
 - Variables CSS globales
 - Tokens de editor
 
-El editor no puede romper la identidad.
+El editor no sustituye este sistema. Lo arranca desde aquí.
 
 **Restricciones del editor:**
 
-- Paleta bloqueada a los tokens del sistema
-- Tipografías bloqueadas a Fraunces y Source Sans 3
-- Sin colores personalizados por bloque
-- Sin tamaños tipográficos arbitrarios
-- Espaciados gobernados por tokens del sistema
+- Los seis colores de esta paleta son el valor de fábrica. Un administrador puede cambiar esos valores en Estilos. Un bloque no puede usar un color fuera de la paleta.
+- Fraunces y Source Sans 3 son las familias de fábrica. Un administrador puede cambiar las familias del texto, de los títulos y de los enlaces en Estilos, e incorporar otra familia desde la biblioteca de fuentes.
+- Sin tamaños tipográficos arbitrarios.
+- Espaciados gobernados por tokens del sistema.
 
 ---
 
@@ -428,14 +427,14 @@ El editor no puede romper la identidad.
 
 | Capa | Estado |
 |------|--------|
-| Paleta | Cerrada |
-| Tipografía | Cerrada |
+| Paleta | Valores de fábrica cerrados. Editables en Estilos por un administrador |
+| Tipografía | Familias de fábrica cerradas. Editables en Estilos por un administrador |
 | Ritmo editorial | Cerrado |
 | Layout | Cerrado |
-| Tokens | Cerrados |
+| Tokens | Cerrados como punto de partida |
 | Dark mode | Excluido |
 | Logo | Cerrado |
-| theme.json | Pendiente |
+| theme.json | Pendiente de archivo. Paleta y familias de fábrica definidas aquí; Estilos puede cambiarlas |
 
 ---
 

@@ -1,6 +1,6 @@
 # Daniel Arella — Arquitectura editorial
 
-**Versión 3.0**
+**Versión 3.2**
 
 Esta capa se apoya en la identidad corporativa y en el plan maestro (`01-plataforma-autor-plan`). No la reemplaza. La vuelve operativa.
 
@@ -21,13 +21,14 @@ Solo existen las entidades que un lector necesita para leer, recorrer y comprend
 | Essay | Texto de pensamiento, crítica o reflexión |
 | Story | Relato o pieza narrativa |
 | Workshop | Taller o curso vinculado a la obra |
+| Event | Memoria de una actividad pública: lectura, presentación o festival |
 | Article | Artículos, notas o textos breves publicados fuera de los libros |
-| Page | Inicio, Archivo, Sobre el autor, Correspondencia, Contacto, Servicios editoriales, Prensa, Derechos |
+| Page | Inicio, Archivo, Sobre el autor, Correspondencia, Contacto, Servicios editoriales, Prensa, Derechos, Multimedia, Galería, Mapa del sitio |
 
 En WordPress:
 
-- `poem`, `book`, `essay`, `story`, `workshop` son Custom Post Types.
-- `page` se usa para páginas fijas.
+- `poem`, `book`, `essay`, `story`, `workshop` y `event` son Custom Post Types.
+- `page` se usa para páginas fijas. Multimedia y Galería son páginas, sin ficha por pieza.
 - `post` se usa solo para Article.
 
 Un poema nunca es un post. Un libro nunca es una página.
@@ -65,9 +66,9 @@ La obra se organiza solo por dimensiones que un lector entiende y usa.
 |-----------|-----|
 | topic | Tema |
 | period | Periodo o etapa de la obra |
-| form | Forma (opcional; solo si se usa) |
+| form | Forma |
 
-Se aplican a: poem, book, essay, story, workshop y article. La taxonomía `form` se añade solo si el corpus lo requiere.
+Se aplican a: poem, book, essay, story, workshop y article. `form` forma parte del modelo porque el corpus ya la usa (poema en prosa). No se aplica a `event`.
 
 No existen taxonomías para:
 
@@ -115,6 +116,7 @@ Las únicas relaciones estructurales son las que crean caminos de lectura reales
 | Essay | Book |
 | Story | Book |
 | Workshop | Book |
+| Event | Book (opcional; el libro presentado, cuando lo hay) |
 | Article | Book (opcional) |
 
 La relación con Book es opcional. Un poema, ensayo o relato puede existir fuera de un libro.
@@ -143,8 +145,9 @@ Cada tipo tiene una ruta clara y estable.
 | Story | /story/slug |
 | Article | /blog/slug |
 | Workshop | /talleres/slug |
+| Event | /eventos/slug |
 
-Las rutas base permanecen iguales en todos los idiomas. Solo cambia el prefijo de idioma. Ejemplo: `/es/poem/slug`, `/en/poem/slug`.
+Las rutas base permanecen iguales en todos los idiomas, salvo los slugs ya traducibles (`talleres` / `workshops`, `eventos` / `events`). Solo cambia el prefijo de idioma. Ejemplo: `/es/poem/slug`, `/en/poem/slug`, `/es/eventos/slug`, `/en/events/slug`.
 
 ---
 
@@ -224,7 +227,7 @@ Un Workshop puede incluir de forma opcional un programa curricular. Cuando exist
 
 Todos los libros (`book`) y artículos (`post`) permiten comentarios en su página individual. Los comentarios no aparecen en tarjetas, listados ni otros tipos de contenido.
 
-WordPress conserva cada comentario como parte de su sistema nativo. La publicación está sujeta a moderación y Akismet filtra el spam. Los comentarios no crean una entidad editorial, taxonomía ni ruta independiente.
+WordPress conserva cada comentario como parte de su sistema nativo. La publicación queda en espera hasta que un administrador la aprueba. No se usa Akismet ni ningún plugin de pago (ADR 0018). Los comentarios no crean una entidad editorial, taxonomía ni ruta independiente.
 
 ### 8.2 Compartir
 

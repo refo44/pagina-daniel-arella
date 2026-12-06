@@ -1,7 +1,7 @@
 # Daniel Arella — Árbol de URLs final
 
 **Geografía oficial de la obra**  
-**Versión 2.4**
+**Versión 2.6**
 
 Este documento define todas las rutas reales del sitio por idioma, tipo de obra y archivo. No es un menú ni un sitemap técnico. Es el mapa del territorio que WordPress y el theme deben respetar.
 
@@ -9,6 +9,8 @@ Este documento define todas las rutas reales del sitio por idioma, tipo de obra 
 **Alimenta a:** `16-theme-file-structure`, `17-static-file-structure`
 
 **Si una URL no está aquí, no existe.**
+
+La primera versión no usa este prefijo. Es solo español, en las rutas de la maqueta (`/poem/`, `/contacto/`, `/`), con barra final. Lo fija ADR 0017. El árbol `/{idioma}/` de este documento es el destino de cuando exista traducción. Hasta entonces WordPress no publica `/es/` ni `/en/`.
 
 ---
 
@@ -209,33 +211,35 @@ Ejemplo:
 
 | URL | Plantilla |
 |-----|-----------|
-| `/es/poem/slug` | single-poem.php |
-| `/es/poem/` | archive-poem.php |
-| `/es/book/slug` | single-book.php |
-| `/es/book/` | archive-book.php |
-| `/es/essay/slug` | single-essay.php |
-| `/es/essay/` | archive-essay.php |
-| `/es/story/slug` | single-story.php |
-| `/es/story/` | archive-story.php |
-| `/es/talleres/slug` | single-workshop.php |
-| `/es/talleres/` | archive-workshop.php |
-| `/es/blog/slug` | single.php |
-| `/es/blog/` | archive-post.php |
-| `/es/tema/memoria` | taxonomy-topic.php |
-| `/es/periodo/2019-2022/` | taxonomy-period.php |
-| `/es/archivo/` | page-archivo.php |
-| `/es/sobre-el-autor/` | page-sobre-el-autor.php |
-| `/es/contacto/` | page-contacto.php |
-| `/es/servicios-editoriales/` | page-servicios-editoriales.php |
-| `/es/prensa/` | page-prensa.php |
-| `/es/derechos/` | page-derechos.php |
-| `/es/correspondencia/` | page-correspondencia.php |
-| `/es/multimedia/` | page-multimedia.php |
-| `/es/galeria/` | page-galeria.php |
-| `/es/eventos/slug` | single-evento.php |
-| `/es/eventos/` | archive-evento.php |
-| `/es/forma/poema-en-prosa` | taxonomy-form.php |
-| `/es/sitemap/` | page-sitemap.php |
+| `/es/poem/slug` | `templates/single-poem.html` |
+| `/es/poem/` | `templates/archive-poem.html` |
+| `/es/book/slug` | `templates/single-book.html` |
+| `/es/book/` | `templates/archive-book.html` |
+| `/es/essay/slug` | `templates/single-essay.html` |
+| `/es/essay/` | `templates/archive-essay.html` |
+| `/es/story/slug` | `templates/single-story.html` |
+| `/es/story/` | `templates/archive-story.html` |
+| `/es/talleres/slug` | `templates/single-workshop.html` |
+| `/es/talleres/` | `templates/archive-workshop.html` |
+| `/es/blog/slug` | `templates/single.html` |
+| `/es/blog/` | `templates/home.html` |
+| `/es/tema/memoria` | `templates/taxonomy-topic.html` |
+| `/es/periodo/2019-2022/` | `templates/taxonomy-period.html` |
+| `/es/archivo/` | `templates/page-archivo.html` |
+| `/es/sobre-el-autor/` | `templates/page-sobre-el-autor.html` |
+| `/es/contacto/` | `templates/page-contacto.html` |
+| `/es/servicios-editoriales/` | `templates/page-servicios-editoriales.html` |
+| `/es/prensa/` | `templates/page-prensa.html` |
+| `/es/derechos/` | `templates/page-derechos.html` |
+| `/es/correspondencia/` | `templates/page-correspondencia.html` |
+| `/es/multimedia/` | `templates/page-multimedia.html` |
+| `/es/galeria/` | `templates/page-galeria.html` |
+| `/es/eventos/slug` | `templates/single-event.html` |
+| `/es/eventos/` | `templates/archive-event.html` |
+| `/es/forma/poema-en-prosa` | `templates/taxonomy-form.html` |
+| `/es/sitemap/` | `templates/page-sitemap.html` |
+
+Son plantillas de bloque. No hay un theme clásico intermedio. `/es/blog/` es el listado de entradas, no un archivo de tipo `post`. `/es/eventos/` es el archivo del tipo `event`, no una página fija.
 
 ---
 
