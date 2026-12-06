@@ -22,7 +22,7 @@ Do not commit, push, merge, tag, or deploy unless the owner asks in this chat. C
 
 Read these, in order, and follow them. Do not invent screens, entities, routes, or copy.
 
-1. docs/adr/README.md and every accepted ADR, especially 0001, 0002, 0003, 0004, 0005, 0010, 0012, 0014, 0015, 0016, 0017, 0018, 0019.
+1. docs/adr/README.md and every accepted ADR, especially 0001, 0002, 0003, 0004, 0005, 0010, 0012, 0014, 0015, 0016, 0017, 0018, 0019, 0020. Do not auto-merge Dependabot. Add Composer or GitHub Actions to `.github/dependabot.yml` only when those files exist.
 2. docs/16-theme-file-structure.md. This is the file tree.
 3. docs/15-arbol-urls-final.md. If a URL is not here, it does not exist.
 4. docs/04-wordpress-content-model.md and docs/03-arquitectura-editorial.md.

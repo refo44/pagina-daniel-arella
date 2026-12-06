@@ -16,3 +16,4 @@ Copilot leaves a comment. It does not approve, and it does not block the merge.
 - `/es/` or `/en/` on this version (ADR 0017). A deploy workflow or a hosting change (ADR 0016).
 - `sonar-project.properties` or a Sonar scanner in CI while Automatic Analysis is on. Scope is `.sonarcloud.properties`. Coverage at 0.0% is expected.
 - Required approving reviews. A pull request is required. Approvals stay at 0.
+- Auto-merging Dependabot. It opens pull requests only (ADR 0020). Branches named `dependabot/*` are expected.
