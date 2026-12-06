@@ -64,5 +64,6 @@ Estructura: Estado, Fecha, Contexto, Decisión, Alternativas consideradas, Conse
 | [0015](0015-estilos-paleta-y-fuentes-editables.md) | El administrador puede cambiar la paleta y las fuentes en Estilos | Aceptada |
 | [0016](0016-primera-version-solo-docker.md) | La primera versión vive solo en Docker local | Aceptada |
 | [0018](0018-sin-plugins-de-pago.md) | Ningún plugin de pago. Akismet queda rechazado | Aceptada |
+| [0019](0019-revision-copilot-y-sonar.md) | Copilot comenta cada pull request. SonarQube Cloud sigue en Automatic Analysis | Aceptada |
 
 El hosting y el plugin de traducción se deciden cuando existan un dominio y la necesidad de inglés. Hasta entonces no hay workflow de deploy ni prefijo de idioma.
