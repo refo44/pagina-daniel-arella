@@ -1,6 +1,6 @@
 # Daniel Arella — WordPress Content Model
 
-**Versión 3.1**
+**Versión 3.5**
 
 Modelo mínimo de contenido para la plataforma de autor. Claves técnicas en inglés, etiquetas visibles traducidas vía i18n. Suficiente para desarrollo, legible para el autor.
 
@@ -44,10 +44,14 @@ Clasificación mínima para navegar el corpus.
 | topic | Tema | Jerárquica | poem, book, essay, story, post, workshop |
 | period | Periodo | Jerárquica | poem, book, essay, story, post, workshop |
 | form | Forma | Jerárquica | poem, book, essay, story, post, workshop |
+| category | Categoría | Jerárquica | post |
+| post_tag | Etiqueta | No jerárquica | post |
 
 `form` está activa: el corpus ya publica forma (poema en prosa). No se aplica a `event`.
 
-No existen taxonomías de idioma, formato de edición, editorial, edición ni estado. Esos datos viven en campos simples o en el sistema de traducción. Los slugs públicos son `tema`, `periodo` y `forma`.
+`category` y `post_tag` son las taxonomías nativas. Clasifican artículos. No se registran sobre poem, book, essay, story, workshop ni event, y no sustituyen tema, periodo ni forma. El escritorio puede crear sus términos (ADR 0023).
+
+No existen taxonomías de idioma, formato de edición, editorial, edición ni estado. Esos datos viven en campos simples o en el sistema de traducción. Los slugs públicos del corpus son `tema`, `periodo` y `forma`. Los de artículo son `category` y `tag`. Una taxonomía distinta se registra en el plugin y se añade a esta tabla antes de existir.
 
 ---
 
@@ -135,7 +139,8 @@ Regla: un `book` representa la obra. Sus ediciones viven dentro del mismo regist
 - Tiene archive
 - Soporta: title, editor, excerpt, thumbnail, revisions, comments
 - Uso: artículos, notas, textos circunstanciales
-- Taxonomías: topic, period
+- Taxonomías: topic, period, form, category, post_tag
+- El escritorio nativo de entradas sigue activo: crear, editar, programar y papelera (ADR 0023)
 
 ### page
 
@@ -183,7 +188,7 @@ La ficha de libro imprime varias ediciones en la misma página: cubierta, ficha 
 
 La ficha de libro y la de artículo incluyen siempre la acción de compartir. La ficha de taller y la de evento la incluyen solo cuando la fecha de inicio mantiene la actividad en el grupo de próximas.
 
-Los archivos de topic, period y form son vistas propias de taxonomía, no páginas sueltas. El inventario de archivos del theme está en el documento de estructura del theme. Esas vistas son plantillas de bloque. No hay archivos `single-*.php` ni `front-page.php`.
+Los archivos de topic, period y form son vistas propias de taxonomía, no páginas sueltas. Categoría y etiqueta tienen `templates/category.html` y `templates/tag.html`, y listan artículos. El inventario de archivos del theme está en el documento de estructura del theme. Esas vistas son plantillas de bloque. No hay archivos `single-*.php` ni `front-page.php`.
 
 La búsqueda de Archivo no es la búsqueda nativa. El formulario hace GET a `/archivo/?q=`. El plugin resuelve `q` con `WP_Query` sobre `poem`, `essay`, `story` y `post` publicados, comparando título y nombres de `topic` y `period` (ADR 0022). El theme solo imprime ese resultado. `templates/search.html` no sustituye esa consulta.
 
@@ -244,3 +249,13 @@ Si aparece otro tema con necesidades estructurales similares (partituras, fórmu
 Todo en este modelo existe para una sola cosa: que la obra pueda leerse, encontrarse y recorrerse sin ruido.
 
 No hay capas para marketing, funnels ni growth. Solo obra, libros, pensamiento y lectores.
+
+---
+
+## 10. Mapa para agentes
+
+`/llms.txt` lo sirve el plugin en cada petición, `text/plain`, en español (ADR 0024). Lista páginas fijas, libros y fichas publicadas. No lista borradores, ni es un archivo del theme, ni sustituye al sitemap. Un administrador puede apagarlo. Apagado, la ruta responde 404.
+
+La meta de dominio y la de SEO se editan en el editor de bloques y se guardan por REST (ADR 0026). No hay metabox clásico. La galería de WordPress usa el lightbox del núcleo (ADR 0027). Al activar, el plugin retira la entrada, la página y el comentario de fábrica si siguen siendo los de la instalación (ADR 0025).
+
+Cada página pública imprime en el `head` `<meta name="copyright" content="© 2026 Daniel Arella. Derechos reservados.">` y en el pie la línea completa de ADR 0028.

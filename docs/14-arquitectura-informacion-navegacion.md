@@ -1,7 +1,7 @@
 # Daniel Arella — Arquitectura de información y flujo de navegación
 
 **Mapa de navegación y enlaces vivos**  
-**Versión 2.7**
+**Versión 2.9**
 
 Este documento define qué enlaces salen de cada pantalla, a dónde van, en qué orden y cuáles no deben existir. No describe diseño ni layout. Es la capa que conecta el sistema editorial con el código y con la experiencia real del lector.
 
@@ -65,7 +65,7 @@ Eventos y Galería se adoptaron formalmente a la arquitectura en la v2.7 de este
 
 **Regla de Prensa:** Prensa nunca aparece en cabecera, en ningún nivel. Es una sección de referencia externa (evidencia, no obra) y vive únicamente en el pie. Esta regla se mantiene sin cambios respecto a versiones anteriores.
 
-No incluir nunca en cabecera: Prensa, Derechos, piezas individuales, libros concretos.
+No incluir nunca en cabecera: Prensa, Derechos, piezas individuales, libros concretos, categorías ni etiquetas.
 
 ### Pie
 
@@ -82,6 +82,8 @@ El pie ya no replica el sitemap completo (16 enlaces). Muestra solo los destinos
 
 Orden fijo: Servicios editoriales → Prensa → Derechos → Contacto → Correspondencia → Ver todo el sitio.
 No redes sociales ni enlaces externos salvo prensa.
+
+Debajo de los enlaces, la línea legal es fija (ADR 0028): «© 2026 Daniel Arella. Derechos reservados. El contenido de este sitio (textos e imágenes) es propiedad del autor. Se permite citar fragmentos con atribución al autor.»
 
 `sitemap.html` existe como página real (no solo archivo opcional de referencia, como sugería `17-static-file-structure` v1.3) precisamente para sostener este pie reducido sin perder wayfinding hacia Poemas, Ensayos, Relatos, Tema, Periodo, Forma, etc.
 
@@ -201,6 +203,7 @@ Los comentarios pertenecen al final de la página individual y no generan una ru
 | “Siguiente artículo” | Artículo siguiente | Primario |
 | “Explorar archivo” o “Artículos” | Archivo Blog | Secundario |
 | “Compartir” | Selector nativo o panel con Facebook, X, WhatsApp, Threads y copia del enlace | Secundario |
+| Categorías y etiquetas asignadas a ese artículo | `/category/{slug}/` o `/tag/{slug}/` | Secundario |
 | Breadcrumb | Inicio → Archivo → Artículos → [Título del artículo] | Secundario |
 
 **Nunca:** listas genéricas de artículos sin relación.

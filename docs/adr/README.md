@@ -51,7 +51,7 @@ Estructura: Estado, Fecha, Contexto, Decisión, Alternativas consideradas, Conse
 | [0002](0002-wordpress-sin-rediseno.md) | WordPress adapta la maqueta y no la rediseña | Aceptada |
 | [0003](0003-monorepo-static-y-wordpress.md) | Monorepo: `static/` y `wordpress/` | Aceptada |
 | [0004](0004-block-theme-sin-puente-clasico.md) | Block theme desde el inicio, sin theme clásico intermedio | Aceptada; el bloque `view` único → [0014](0014-full-site-editing.md) |
-| [0005](0005-plugin-dominio-theme-presentacion.md) | El plugin posee el dominio; el theme presenta | Aceptada |
+| [0005](0005-plugin-dominio-theme-presentacion.md) | El plugin posee el dominio; el theme presenta | Aceptada; categorías y etiquetas del artículo → [0023](0023-escritorio-wordpress-nativo.md) |
 | [0006](0006-contrato-migracion.md) | Migración en cinco entregables | Aceptada |
 | [0007](0007-importador-create-missing-only.md) | Importador distinto de fixtures; solo crea lo que falta | Aceptada |
 | [0008](0008-entorno-local-docker.md) | WordPress local solo con Docker Compose | Aceptada |
@@ -69,5 +69,11 @@ Estructura: Estado, Fecha, Contexto, Decisión, Alternativas consideradas, Conse
 | [0020](0020-dependabot.md) | Dependabot abre pull requests de npm y de seguridad, y no las mergea | Aceptada |
 | [0021](0021-tronco-e-integracion-continua.md) | `main` es el tronco. Cada pull request debe pasar Stylelint y Markdownlint | Aceptada |
 | [0022](0022-busqueda-archivo-consulta-base-de-datos.md) | La búsqueda de Archivo consulta la base de datos | Aceptada |
+| [0023](0023-escritorio-wordpress-nativo.md) | El escritorio puede crear entradas, categorías, etiquetas y términos | Aceptada |
+| [0024](0024-llms-txt.md) | `/llms.txt` es el mapa curado para agentes | Aceptada |
+| [0025](0025-superficie-tecnica-wordpress.md) | Feeds 404, sitemap nativo, sin demo ni analítica ni aplicación instalable | Aceptada |
+| [0026](0026-meta-en-gutenberg.md) | La meta de dominio se edita en Gutenberg, sin metabox clásico | Aceptada |
+| [0027](0027-lightbox-nativo.md) | La galería usa el lightbox de WordPress | Aceptada |
+| [0028](0028-aviso-derechos-reservados.md) | El aviso del pie dice «Derechos reservados» | Aceptada |
 
 El hosting y el plugin de traducción se deciden cuando existan un dominio y la necesidad de inglés. Hasta entonces no hay workflow de deploy ni prefijo de idioma.

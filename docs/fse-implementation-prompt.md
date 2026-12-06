@@ -24,7 +24,7 @@ Do not commit, push, merge, tag, or deploy unless the owner asks in this chat. C
 
 Read these, in order, and follow them. Do not invent screens, entities, routes, or copy.
 
-1. docs/adr/README.md and every accepted ADR, especially 0001, 0002, 0003, 0004, 0005, 0010, 0012, 0014, 0015, 0016, 0017, 0018, 0019, 0020, 0021, 0022. Do not auto-merge Dependabot. Add Composer to `.github/dependabot.yml` only when `composer.json` exists.
+1. docs/adr/README.md and every accepted ADR, especially 0001, 0002, 0003, 0004, 0005, 0010, 0012, 0014, 0015, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0023, 0024, 0025, 0026, 0027, 0028. Do not auto-merge Dependabot. Add Composer to `.github/dependabot.yml` only when `composer.json` exists.
 2. docs/16-theme-file-structure.md. This is the file tree.
 3. docs/15-arbol-urls-final.md. If a URL is not here, it does not exist.
 4. docs/04-wordpress-content-model.md and docs/03-arquitectura-editorial.md.
@@ -48,6 +48,7 @@ ADR 0014 and ADR 0015 bind every session.
 - Remove the core block-template skip link. The mock’s “Saltar al contenido” is the only one.
 - Shield poem, essay, story, and article block output from wptexturize so dashes, ellipses, and chess notation survive.
 - Customizer is not used. edit_theme_options stays with the administrator. No second theme. No Next.js. No headless.
+- WordPress admin stays WordPress (ADR 0023). Do not unregister `post`, `page`, `category`, or `post_tag`. Do not hide Posts, Pages, Categories, Tags, Media, or Comments. An administrator or editor can create posts, pages, categories, tags, users, and terms of topic, period, and form. A taxonomy other than those is registered in the plugin and written into docs/04 before it exists. Do not install a taxonomy builder.
 - Styles → Colors can replace each of the six palette slots. Styles → Typography can change the family for text, headings, and links. The Font Library stays enabled. A block cannot pick a color outside the palette. Font size stays on the scale. Layout and spacing stay in CSS.
 
 A template does not create a Page, a poem, or any other record. get_permalink() is not proof. Proof is an HTTP GET of the canonical URL with a trailing slash.
@@ -96,7 +97,7 @@ post is the native post, permalink /blog/%postname%/. It is only for articles. A
 
 Pages, not CPTs: inicio, archivo, sobre-el-autor, correspondencia, contacto, servicios-editoriales, prensa, derechos, multimedia, galeria, sitemap. Multimedia and galeria have no per-item singles. Audio and video are external URLs or embeds stored in the page, never files on the server. There is no Page with slug eventos and no Page whose body is the blog index. /eventos/ is the event archive. /blog/ is the posts page.
 
-Taxonomies topic, period, and form, hierarchical, on poem, book, essay, story, post, and workshop. Not on event. Public slugs: tema, periodo, forma. No language taxonomy. No edition CPT. Book editions are the repeatable book_editions group on the book. Relations to book are optional post IDs: poem_book, essay_book, story_book, workshop_book, event_book.
+Taxonomies topic, period, and form, hierarchical, on poem, book, essay, story, post, and workshop. Not on event. Public slugs: tema, periodo, forma. Native category and post_tag stay registered on post only (ADR 0023). Not on poem, book, essay, story, workshop, or event. No language taxonomy. No edition CPT. Book editions are the repeatable book_editions group on the book. Relations to book are optional post IDs: poem_book, essay_book, story_book, workshop_book, event_book.
 
 Event fields: event_start_date, event_end_date, event_place, event_role, event_program. Start date sorts upcoming before past. Share on books and articles always. Share on workshops and events only while the start date keeps them upcoming.
 
@@ -107,6 +108,8 @@ Spanish public URLs match the mock, with a trailing slash (ADR 0012, ADR 0017): 
 Identity meta for imported objects: `_da_source_key` and `_da_source_hash`. Create-missing-only. Dry-run by default. Writes require an explicit apply flag. Never delete. Never overwrite an object whose key already exists. The importer does not run on activation or on a front request.
 
 SEO is first-party. The plugin builds the document. The theme prints it on wp_head and removes core title, canonical, and robots so they are not doubled. No SEO plugin.
+
+`/llms.txt` is served by the plugin on each request as `text/plain; charset=utf-8` (ADR 0024). It is not a theme template, not a file in static/, and not llms-full.txt. Follow llmstxt.org: H1 “Daniel Arella”, a one-sentence blockquote using the site description, then H2 sections of `- [Title](absolute URL): description`. URLs come from the site address, with a trailing slash, and without `/es/` or `/en/`. Include published fixed pages, published books, and published poem, essay, story, article, workshop, and event singles. An Optional section may list the indexes. Exclude drafts, search, 404, feeds, date archives, author archives, and category, tag, topic, period, and form archives. Publishing is on when the option is absent. An administrator can turn it off, and off answers 404. Flush the rewrite on activation only.
 
 ## theme.json and CSS
 
@@ -143,7 +146,7 @@ Gate: composer test and npm run lint:css pass. Docker boots. No editorial conten
 
 ### Session 2 — Site Editor opens
 
-theme.json as specified. templates/index.html is header part, main#main, footer part, and nothing editorial. functions.php enqueues CSS and JS from the mock (navigation, forms, accessibility only), supports editor styles, thumbnails, and html5, and removes the core skip link. Header and footer parts call danielarella/site-header and danielarella/site-footer. Those blocks print the static header and footer markup with home_url() and escaping.
+theme.json as specified. templates/index.html is header part, main#main, footer part, and nothing editorial. functions.php enqueues CSS and JS from the mock (navigation, forms, accessibility only), supports editor styles, thumbnails, and html5, and removes the core skip link. Header and footer parts call danielarella/site-header and danielarella/site-footer. Those blocks print the static header and footer markup with home_url() and escaping. The footer legal line is exactly: © 2026 Daniel Arella. Derechos reservados. El contenido de este sitio (textos e imágenes) es propiedad del autor. Se permite citar fragmentos con atribución al autor. Every public head includes `<meta name="copyright" content="© 2026 Daniel Arella. Derechos reservados.">` (ADR 0028). A theme test finds that sentence in the footer and that meta in the head.
 
 Gate: wp_is_block_theme() is true in the wp-phpunit suite. The front enqueues global-styles and does not enqueue wp-block-library. The rendered header contains site-header__* and does not contain wp-block-navigation. The theme CSS test against hardcoded brand hex and Fraunces passes.
 
@@ -155,11 +158,11 @@ Register CPTs, taxonomies, meta, and permalinks in the plugin. Activation flushe
 
 Do not seed dummy works. Do not import yet.
 
-Gate: composer test and the new WordPress tests pass. A request to `/poem/` and `/contacto/` resolves with a trailing slash. `/es/` is not a public route.
+Gate: composer test and the new WordPress tests pass. A request to `/poem/` and `/contacto/` resolves with a trailing slash. `/es/` is not a public route. A WordPress test creates a category, a tag, a topic term, and a published post that uses them, then reads them back. Posts, Categories, and Tags remain in the admin menu. Another test publishes a book, leaves a second book as a draft, and asserts `/llms.txt` is `text/plain`, names the published book, omits the draft, and returns 404 when publishing is off. `/feed/` and `/?feed=rss2` return 404. After activation the installer sample post and sample page are not published.
 
 ### Session 4 — Templates
 
-Add every templates/*.html file listed in docs/16. Each one is header part, main#main, the blocks from docs/16 section 6, footer part. Page templates contain core/post-content. single-book contains the editions block. single-book and single contain the comments call. archive-event contains the event listing block, not a Page. home.html is the blog listing. taxonomy-topic.html, taxonomy-period.html, and taxonomy-form.html exist. 404 and search exist and are not editorial routes.
+Add every templates/*.html file listed in docs/16. Each one is header part, main#main, the blocks from docs/16 section 6, footer part. Page templates contain core/post-content. single-book contains the editions block. single-book and single contain the comments call. archive-event contains the event listing block, not a Page. home.html is the blog listing. taxonomy-topic.html, taxonomy-period.html, and taxonomy-form.html exist. category.html and tag.html exist and list articles only. 404 and search exist and are not editorial routes.
 
 Listing, edition, share, event meta, workshop meta, and contact blocks are dynamic blocks with block.json and a render_callback. The Archivo listing block calls the plugin search (ADR 0022). A GET to `/archivo/?q=` runs `WP_Query` for published `poem`, `essay`, `story`, and `post`, matching title or `topic`/`period` term names, accent-insensitive. It does not filter the rendered HTML and it does not submit to `/?s=`. Books, workshops, events, and pages stay out. Empty `q` lists that corpus. No matches render the empty copy from docs/10. A WordPress test publishes a poem with a topic and a period, a book, and an unpublished poem, and asserts those three cases. `templates/search.html` stays the native fallback only. Contact renders a mailto or the visible fallback from the mock. It does not store a shortcode. Chess blocks (danielarella/chess-notation, chess-diagram, chess-exercise) match docs/04 section 7, including required alt on the diagram and a native details element for the solution. They are editor blocks inside essay and post content, not CPTs.
 
@@ -184,7 +187,11 @@ Stop. Do not add `/es/` or `/en/`. Do not add a deploy workflow. Do not approve 
 - Escape on output, prepare SQL, nonce and capability checks on any admin or form write.
 - No ACF, no page builder, no SEO suite, no Gutenberg animation blocks in the reading column.
 - No new primary or secondary links beyond docs/14. Honor that doc’s “Nunca” lists.
-- No feeds, date archives, or author archives as public routes. docs/15 forbids them.
+- No feeds, date archives, or author archives as public routes. Those feed URLs answer a real 404, and the head does not advertise RSS or Atom (ADR 0025). The only sitemap is the native `/wp-sitemap.xml`. Category and tag archives stay public for articles (ADR 0023). Do not unregister posts, categories, or tags to enforce that.
+- Do not ship Google Analytics, a tag manager, a cookie banner, a service worker, or a web app manifest link in the theme (ADR 0025). On activation, remove the default Hello world post, Sample Page, and sample comment when they are still the installer defaults. Do not seed demo works.
+- Domain and SEO fields are `show_in_rest` and edited in a block-editor panel through `core/editor` `editPost` (ADR 0026). Do not add a classic metabox.
+- The gallery uses the core Gallery block lightbox (ADR 0027). Do not port `gallery.js` and do not add album URLs.
+- Local Apache sends `X-Content-Type-Options: nosniff`, `X-Frame-Options: SAMEORIGIN`, `Referrer-Policy: strict-origin-when-cross-origin`, and a Permissions-Policy that closes camera, microphone, and geolocation. Do not send HSTS. Do not add a strict Content-Security-Policy in this version (ADR 0016, ADR 0025).
 - Accessibility: one main, the existing skip link, visible focus, alt from the mock, labels on the menu button. Do not ship an empty alt on a chess diagram.
 
 ## Report when you stop

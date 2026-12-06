@@ -1,7 +1,7 @@
 # Daniel Arella — Theme File Structure
 
 **Estructura de archivos del theme WordPress**  
-**Versión 2.3**
+**Versión 2.6**
 
 Este documento define la arquitectura de archivos del theme: qué plantillas existen, qué URLs sirven y qué piezas se reutilizan. Es el punto donde la arquitectura editorial se vuelve código sin que WordPress imponga un modelo de blog.
 
@@ -11,7 +11,7 @@ El theme nace como **block theme completo** (Full Site Editing, ADR 0014). WordP
 
 **Se apoya en:** `01-plataforma-autor-plan`, `02-identidad-corporativa`, `03-arquitectura-editorial`, `04-wordpress-content-model`, `05-mapa-pantallas`, `14-arquitectura-informacion-navegacion`, `15-arbol-urls-final`, `13-wireframes`, `18-css-architecture`, `22-tendencias-ux-ui-sistema-editorial`  
 **Alimenta a:** `17-static-file-structure`  
-**Decisiones:** `docs/adr/` 0004, 0005, 0010, 0014, 0015
+**Decisiones:** `docs/adr/` 0004, 0005, 0010, 0014, 0015, 0023, 0024, 0025, 0026, 0027, 0028
 
 **Ubicación:** `wordpress/wp-content/themes/daniel-arella/`
 
@@ -35,7 +35,7 @@ Este documento convierte en plantillas de bloque:
 - El user journey
 - El árbol de URLs
 
-El theme ensambla. No registra tipos, taxonomías ni meta. Eso vive en el plugin `daniel-arella-core` (`04-wordpress-content-model`).
+El theme ensambla. No registra tipos, taxonomías ni meta. Eso vive en el plugin `daniel-arella-core` (`04-wordpress-content-model`). `/llms.txt` también lo responde el plugin. No es una plantilla del theme (ADR 0024).
 
 Cada plantilla de `templates/` es la página que ve el Site Editor: parte de cabecera, `<main>` con los bloques de esa vista, parte de pie. Una página fija coloca el contenido de la entrada. Una ficha coloca título, contenido y los bloques propios de esa obra. Un archivo coloca su bloque de listado. `templates/index.html` existe porque sin él WordPress no reconoce el theme de bloques. Es el último fallback y no sirve ninguna ruta editorial.
 
@@ -97,8 +97,10 @@ Los filtros editoriales también son vistas con jerarquía propia.
 | topic | `templates/taxonomy-topic.html` |
 | period | `templates/taxonomy-period.html` |
 | form | `templates/taxonomy-form.html` |
+| category | `templates/category.html` |
+| post_tag | `templates/tag.html` |
 
-Estas vistas funcionan como archivos filtrados, no como páginas sueltas. Las claves internas están en inglés. Los slugs públicos están en `15-arbol-urls-final`.
+Estas vistas funcionan como archivos filtrados, no como páginas sueltas. Las claves internas están en inglés. Los slugs públicos del corpus están en `15-arbol-urls-final`. Categoría y etiqueta listan artículos en `/category/{slug}/` y `/tag/{slug}/` (ADR 0023). No clasifican la obra.
 
 ---
 
@@ -206,6 +208,8 @@ wordpress/wp-content/themes/daniel-arella/
 │   ├── taxonomy-topic.html
 │   ├── taxonomy-period.html
 │   ├── taxonomy-form.html
+│   ├── category.html
+│   ├── tag.html
 │   ├── search.html
 │   └── 404.html
 ├── template-parts/
@@ -276,6 +280,8 @@ Todas las URLs usan barra final.
 | `/es/tema/{slug}/` | `templates/taxonomy-topic.html` |
 | `/es/periodo/{slug}/` | `templates/taxonomy-period.html` |
 | `/es/forma/{slug}/` | `templates/taxonomy-form.html` |
+| `/category/{slug}/` | `templates/category.html` |
+| `/tag/{slug}/` | `templates/tag.html` |
 | `/es/prensa/` | `templates/page-prensa.html` |
 | `/es/derechos/` | `templates/page-derechos.html` |
 | `/es/multimedia/` | `templates/page-multimedia.html` |

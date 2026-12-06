@@ -1,7 +1,7 @@
 # Daniel Arella — UI Copy Sheet
 
 **Repertorio de microcopy, navegación y sistema**  
-**Versión 2.8**
+**Versión 2.9**
 
 Este documento define todos los textos que la interfaz puede usar. Es la fuente única de verdad para botones, menús, mensajes, formularios y estados.
 
@@ -76,6 +76,10 @@ Leer, Abrir, Ver, Buscar, Explorar, Recibir, Entrar, Volver, Continuar, Adquirir
 - Créditos del sitio
 
 Opcional: Descargas (si aplica).
+
+La línea legal del pie es fija (ADR 0028):
+
+© 2026 Daniel Arella. Derechos reservados. El contenido de este sitio (textos e imágenes) es propiedad del autor. Se permite citar fragmentos con atribución al autor.
 
 ### 2.3 Migas de pan
 

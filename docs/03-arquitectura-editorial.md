@@ -1,6 +1,6 @@
 # Daniel Arella — Arquitectura editorial
 
-**Versión 3.3**
+**Versión 3.5**
 
 Esta capa se apoya en la identidad corporativa y en el plan maestro (`01-plataforma-autor-plan`). No la reemplaza. La vuelve operativa.
 
@@ -70,7 +70,7 @@ La obra se organiza solo por dimensiones que un lector entiende y usa.
 
 Se aplican a: poem, book, essay, story, workshop y article. `form` forma parte del modelo porque el corpus ya la usa (poema en prosa). No se aplica a `event`.
 
-No existen taxonomías para:
+No existen taxonomías de corpus para:
 
 - idioma
 - estado
@@ -79,6 +79,8 @@ No existen taxonomías para:
 - modalidad
 
 Esos datos viven como campos simples dentro de cada pieza cuando es necesario mostrarlos.
+
+El artículo (`post`) conserva las taxonomías nativas de WordPress: categoría y etiqueta. Sirven para clasificar notas y artículos, no la obra. Un administrador o un editor puede crear entradas, páginas, categorías, etiquetas y términos de tema, periodo y forma desde el escritorio (ADR 0023). Una taxonomía distinta de esas cinco se registra en el plugin y se documenta en `04-wordpress-content-model` antes de usarse.
 
 El idioma se gestiona mediante el sistema multilenguaje del sitio (no como taxonomía editorial).
 
@@ -216,6 +218,8 @@ Ahí pueden vivir, a nivel de obra o de edición:
 - Enlaces externos de compra o consulta (Amazon, editorial, librería o marketplace), verificados para esa edición
 - Goodreads como red social de lectores, catálogo comunitario y fuente de reseñas y recomendaciones, separado de los puntos de venta
 - Aviso breve de derechos
+
+El pie de cada página, y la meta `copyright`, dicen «© 2026 Daniel Arella. Derechos reservados.» El pie sigue con la propiedad del autor y la cita con atribución (ADR 0028).
 
 No hay tienda ni sistema de licencias dentro del sitio. El libro se presenta como obra, no como producto, pero puede enlazar a puntos externos de compra o consulta cuando eso ayuda a localizar una edición real.
 

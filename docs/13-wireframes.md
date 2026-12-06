@@ -1,6 +1,6 @@
 # Daniel Arella — Wireframes. Estructura de pantallas
 
-**Versión 1.9**
+**Versión 2.0**
 
 Este documento define la arquitectura visible de cada pantalla. No dibuja interfaces. Define jerarquías, bloques y flujo de lectura.
 
@@ -8,6 +8,8 @@ Este documento define la arquitectura visible de cada pantalla. No dibuja interf
 **Alimenta a:** `14-arquitectura-informacion-navegacion`, `16-theme-file-structure`, `17-static-file-structure`
 
 **Regla (doc 22):** El objetivo de cada página debe ser evidente. En páginas de texto: cero animaciones decorativas; solo focus y hover.
+
+**Pie:** en todas las pantallas cierra con «© 2026 Daniel Arella. Derechos reservados. El contenido de este sitio (textos e imágenes) es propiedad del autor. Se permite citar fragmentos con atribución al autor.» (ADR 0028).
 
 ---
 

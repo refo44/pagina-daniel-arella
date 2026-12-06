@@ -1,14 +1,14 @@
 # Daniel Arella — Árbol de URLs final
 
 **Geografía oficial de la obra**  
-**Versión 2.6**
+**Versión 2.9**
 
 Este documento define todas las rutas reales del sitio por idioma, tipo de obra y archivo. No es un menú ni un sitemap técnico. Es el mapa del territorio que WordPress y el theme deben respetar.
 
 **Se apoya en:** `01-plataforma-autor-plan`, `03-arquitectura-editorial`, `04-wordpress-content-model`, `05-mapa-pantallas`, `14-arquitectura-informacion-navegacion`  
 **Alimenta a:** `16-theme-file-structure`, `17-static-file-structure`
 
-**Si una URL no está aquí, no existe.**
+**Si una URL no está aquí, no existe.** La excepción es `/llms.txt`, el mapa de texto para agentes (ADR 0024).
 
 La primera versión no usa este prefijo. Es solo español, en las rutas de la maqueta (`/poem/`, `/contacto/`, `/`), con barra final. Lo fija ADR 0017. El árbol `/{idioma}/` de este documento es el destino de cuando exista traducción. Hasta entonces WordPress no publica `/es/` ni `/en/`.
 
@@ -23,15 +23,17 @@ Toda URL del sitio cumple:
 /{idioma}/{tipo}/{slug}
 ```
 
-Nunca hay rutas por:
+Nunca hay rutas públicas por:
 
 - fecha
 - autor
-- categorías genéricas
 - feeds
-- archivos automáticos de WordPress
 
-El sitio es una biblioteca de obra, no un CMS público.
+Los feeds del núcleo, incluidos `/feed/` y `/?feed=rss2`, responden 404 y no se anuncian en el `head` (ADR 0025). La lista para buscadores es `/wp-sitemap.xml`, no un `sitemap.xml` escrito a mano.
+
+El corpus no se organiza por categorías genéricas. Las categorías y etiquetas nativas clasifican artículos y tienen archivo propio: `/category/{slug}/` y `/tag/{slug}/` en la primera versión (ADR 0017, ADR 0023). No son la geografía de la obra y no entran en la cabecera.
+
+El sitio es una biblioteca de obra, no un CMS público. El escritorio sí puede crear entradas, páginas, categorías, etiquetas y términos (ADR 0023).
 
 ---
 
@@ -249,4 +251,4 @@ Todas las rutas usan trailing slash final.
 
 ## Regla final
 
-Este árbol es el territorio oficial de la obra. WordPress no puede inventar rutas fuera de él. El lector nunca cae en un callejón sin salida. La obra siempre se recorre como una biblioteca viva.
+Este árbol es el territorio oficial de la obra. WordPress no puede inventar rutas de lectura fuera de él. La excepción técnica es `/llms.txt`: texto plano, mapa curado para agentes, servido por el plugin (ADR 0024). No es una página, no lleva barra final y no entra en la cabecera. El lector nunca cae en un callejón sin salida. La obra siempre se recorre como una biblioteca viva.
