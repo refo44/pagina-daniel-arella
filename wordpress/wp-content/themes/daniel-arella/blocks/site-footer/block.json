@@ -1,0 +1,16 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "danielarella/site-footer",
+	"title": "Pie del sitio",
+	"category": "theme",
+	"description": "Lista de correos, mapa del sitio, línea legal y créditos.",
+	"textdomain": "daniel-arella",
+	"supports": {
+		"html": false,
+		"multiple": false,
+		"reusable": false,
+		"inserter": false
+	},
+	"editorScript": "daniel-arella-blocks-editor"
+}

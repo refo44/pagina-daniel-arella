@@ -1,0 +1,192 @@
+html {
+  background: var(--page-bg);
+  color: var(--text);
+}
+
+body {
+  min-height: 100vh;
+  background: var(--page-bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  line-height: var(--line-body);
+  text-rendering: optimizelegibility;
+}
+
+main {
+  display: block;
+}
+
+a {
+  color: var(--link);
+  font-family: var(--font-link);
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.16em;
+}
+
+a:hover,
+a:active {
+  color: var(--link-hover);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  max-width: var(--measure-heading);
+  font-family: var(--font-heading);
+  font-weight: 600;
+  line-height: var(--line-heading);
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: var(--text-h1);
+}
+
+h2 {
+  font-size: var(--text-h2);
+}
+
+h3 {
+  font-size: var(--text-h3);
+}
+
+p,
+li,
+dd {
+  max-width: var(--measure-readable);
+}
+
+ul,
+ol {
+  padding-left: var(--space-5);
+}
+
+blockquote {
+  padding-left: var(--space-5);
+  border-left: 2px solid var(--border-subtle);
+  font-style: italic;
+}
+
+figure {
+  gap: var(--space-3);
+}
+
+figcaption,
+label,
+small,
+input,
+textarea,
+button,
+select {
+  font-family: var(--font-ui);
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  padding: var(--space-4);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-1);
+  background: var(--content-bg);
+  color: var(--text);
+  transition: border-color 0.2s ease;
+}
+
+input:invalid:not(:placeholder-shown, :focus),
+textarea:invalid:not(:placeholder-shown, :focus) {
+  border-color: var(--border);
+  border-width: 2px;
+}
+
+textarea {
+  min-height: 9rem;
+  resize: vertical;
+}
+
+button {
+  cursor: pointer;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--border-subtle);
+}
+
+/* Lucide Icons — 19-assets-strategy */
+.icon {
+  width: 1.2rem;
+  height: 1.2rem;
+  stroke: currentcolor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+  flex-shrink: 0;
+}
+
+/* Iconos decorativos — acentos visuales, uso moderado */
+.icon-large {
+  width: 5rem;
+  height: 5rem;
+  stroke: currentcolor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+  opacity: 0.28;
+  pointer-events: none;
+}
+
+.icon-decorative {
+  width: 7.5rem;
+  height: 7.5rem;
+  stroke: currentcolor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+  opacity: 0.12;
+  pointer-events: none;
+}
+
+.icon-bg {
+  width: 20rem;
+  height: 20rem;
+  stroke: currentcolor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+  opacity: 0.06;
+  position: absolute;
+  pointer-events: none;
+}
+
+.icon-quote {
+  width: 3.5rem;
+  height: 3.5rem;
+  stroke: currentcolor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+  opacity: 0.7;
+}
+
+/* Open Doodles — 19-assets-strategy */
+.illustration {
+  max-width: 420px;
+  height: auto;
+}

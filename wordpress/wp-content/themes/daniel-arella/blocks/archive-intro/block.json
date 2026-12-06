@@ -1,0 +1,48 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "danielarella/archive-intro",
+	"title": "Presentación del listado",
+	"category": "theme",
+	"description": "Antetítulo, título y descripción de un archivo, o el nombre del término o de la búsqueda.",
+	"textdomain": "daniel-arella",
+	"attributes": {
+		"kicker": {
+			"type": "string",
+			"default": ""
+		},
+		"title": {
+			"type": "string",
+			"default": ""
+		},
+		"description": {
+			"type": "string",
+			"default": ""
+		},
+		"variant": {
+			"type": "string",
+			"enum": [
+				"plain",
+				"illustrated",
+				"layout",
+				"term"
+			],
+			"default": "plain"
+		},
+		"illustration": {
+			"type": "string",
+			"enum": [
+				"",
+				"reading",
+				"sitting-reading"
+			],
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"reusable": false,
+		"inserter": false
+	},
+	"editorScript": "daniel-arella-blocks-editor"
+}

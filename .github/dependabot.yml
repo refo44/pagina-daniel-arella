@@ -1,6 +1,5 @@
-# Weekly update PRs for the root npm lockfile and GitHub Actions.
+# Weekly update PRs for the root npm and Composer lockfiles and GitHub Actions.
 # Opens pull requests only. No auto-merge. Does not deploy.
-# Composer is added when composer.json exists.
 version: 2
 updates:
   - package-ecosystem: npm
@@ -10,6 +9,12 @@ updates:
     open-pull-requests-limit: 5
 
   - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+
+  - package-ecosystem: composer
     directory: /
     schedule:
       interval: weekly

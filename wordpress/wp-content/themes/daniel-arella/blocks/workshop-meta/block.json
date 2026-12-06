@@ -1,0 +1,19 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "danielarella/workshop-meta",
+	"title": "Datos del taller",
+	"category": "theme",
+	"description": "Inscripción, fecha, modalidad, estado y programa del taller.",
+	"textdomain": "daniel-arella",
+	"usesContext": [
+		"postId",
+		"postType"
+	],
+	"supports": {
+		"html": false,
+		"reusable": false,
+		"inserter": false
+	},
+	"editorScript": "daniel-arella-blocks-editor"
+}

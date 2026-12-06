@@ -1,0 +1,19 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "danielarella/chess-notation",
+	"title": "Notación de ajedrez",
+	"category": "text",
+	"description": "Jugadas en notación algebraica.",
+	"textdomain": "daniel-arella",
+	"attributes": {
+		"notation": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false
+	},
+	"editorScript": "daniel-arella-blocks-editor"
+}

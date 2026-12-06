@@ -66,3 +66,19 @@ wp-config.php
 
 # Node.js
 node_modules
+# Local WordPress bench (docker-compose.yml)
+.env
+/vendor/
+.phpunit.result.cache
+*.zip
+# Only the first-party theme and plugin live under wordpress/. Core,
+# uploads, other themes and plugins stay in the Docker volume.
+/wordpress/*
+!/wordpress/wp-content/
+/wordpress/wp-content/*
+!/wordpress/wp-content/themes/
+!/wordpress/wp-content/plugins/
+/wordpress/wp-content/themes/*
+!/wordpress/wp-content/themes/daniel-arella/
+/wordpress/wp-content/plugins/*
+!/wordpress/wp-content/plugins/daniel-arella-core/

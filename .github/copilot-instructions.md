@@ -18,8 +18,8 @@ Copilot leaves a comment. It does not approve, and it does not block the merge.
 - Required approving reviews. A pull request is required. Approvals stay at 0.
 - Auto-merging Dependabot. It opens pull requests only (ADR 0020). Branches named `dependabot/*` are expected.
 - A `develop` branch or any long-lived branch besides `main`. Changes enter through a pull request into `main` (ADR 0021).
-- A deploy job in CI. The required checks are `Stylelint` and `Markdownlint`. Unit tests join `.github/workflows/ci.yml` when `composer.json` exists.
-- Treating the archive filter in `assets/js/main.js` as the WordPress search. Full Site Editing queries the database (ADR 0022).
+- A deploy job in CI. The required checks are `Stylelint`, `Markdownlint` and `Composer test`. `composer test:wp` needs Docker and stays out of CI.
+- Treating the archive filter in `static/assets/js/main.js` as the WordPress search. Full Site Editing queries the database (ADR 0022).
 - Unregistering posts, pages, categories, or tags, or hiding those admin screens. A new taxonomy is plugin code written into docs/04, not a taxonomy-builder plugin (ADR 0023).
 - A static `llms.txt`, `llms-full.txt`, or another repository’s catalog. `/llms.txt` is generated from this site’s published works (ADR 0024).
 - Contact Form 7, an author CPT, album URLs, a generated article PDF, DOI or ORCID fields, a deploy workflow, or a cookie analytics tag. Those belong to the other repositories, not to this one.

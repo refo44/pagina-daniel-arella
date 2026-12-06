@@ -1,0 +1,813 @@
+{
+    "schema": 1,
+    "source": "static/",
+    "items": [
+        {
+            "key": "page:archivo",
+            "type": "page",
+            "slug": "archivo",
+            "route": "/archivo/",
+            "source": "archivo/index.html",
+            "source_hash": "49089c2a5ce7df648fb11d1d5a0bfe0271f04a91bac61a862832702c50d51639",
+            "title": "Archivo",
+            "excerpt": "",
+            "date": "",
+            "html": "<section class=\"archive-intro archive-intro--watermark\">\n      <img class=\"archive-intro__watermark\" src=\"/assets/illustrations/sitting-reading.svg\" alt=\"\" width=\"1024\" height=\"768\" loading=\"lazy\">\n      <div class=\"o-container archive-intro__layout\">\n        <div class=\"o-stack\">\n          <p class=\"content-kicker\">Archivo</p>\n          <h1>Explorar la obra como biblioteca.</h1>\n          <p class=\"u-max-readable\">Explora poemas, ensayos, relatos y artículos por tema y periodo.</p>\n          <form class=\"form-grid u-max-readable\" action=\"\" method=\"get\" data-archive-search>\n            <div class=\"form-field\">\n              <label for=\"search-archive\">Buscar en el archivo</label>\n              <input id=\"search-archive\" name=\"q\" type=\"search\" placeholder=\"Buscar en el archivo\">\n            </div>\n            <div class=\"button-row\">\n              <button class=\"button\" type=\"submit\">Buscar</button>\n            </div>\n          </form>\n        </div>\n        <aside class=\"content-panel o-stack\" id=\"archive-filters\">\n          <div>\n            <p class=\"archive-filter__label\">Filtros</p>\n            <div class=\"archive-filter\">\n              <a class=\"archive-filter__chip\" href=\"/poem/\">Poemas</a>\n              <a class=\"archive-filter__chip\" href=\"/blog/\">Artículos</a>\n              <a class=\"archive-filter__chip\" href=\"/essay/\">Ensayos</a>\n              <a class=\"archive-filter__chip\" href=\"/story/\">Relatos</a>\n              <a class=\"archive-filter__chip\" href=\"/tema/ciencia-ficcion/\">Ciencia ficción</a>\n              <a class=\"archive-filter__chip\" href=\"/tema/ajedrez/\">Ajedrez</a>\n              <a class=\"archive-filter__chip\" href=\"/periodo/2015-2018/\">2015-2018</a>\n              <a class=\"archive-filter__chip\" href=\"/periodo/2019-2024/\">2019-2024</a>\n              <a class=\"archive-filter__chip\" href=\"/periodo/2020-2023/\">2020-2023</a>\n              <a class=\"archive-filter__chip\" href=\"/periodo/2020/\">2020</a>\n              <a class=\"archive-filter__chip\" href=\"/periodo/2024/\">2024</a>\n            </div>\n          </div>\n          <p class=\"status-note\">Puedes buscar por título, tema o periodo.</p>\n        </aside>\n      </div>\n    </section>",
+            "meta": [],
+            "terms": [],
+            "featured_image": null,
+            "media": []
+        },
+        {
+            "key": "post:ciencia-ficcion-latinoamericana",
+            "type": "post",
+            "slug": "ciencia-ficcion-latinoamericana",
+            "route": "/blog/ciencia-ficcion-latinoamericana/",
+            "source": "blog/ciencia-ficcion-latinoamericana/index.html",
+            "source_hash": "bb2f5abd3e214545d2c68c6bc31d704054a093100b8c8134016a8d8275b1abe4",
+            "title": "La ciencia ficción latinoamericana antes de Asimov",
+            "excerpt": "En Latinoamérica se escribía ciencia ficción antes de que Asimov pensara en escribir su Fundación. Fragmento del prólogo a la antología.",
+            "date": "2015-01-01",
+            "html": "<figure class=\"content-body\">\n        <img src=\"/assets/images/relatos-pioneros-ciencia-ficcion-latinoamericana-cover.jpg\" alt=\"Portada del libro Relatos pioneros de la ciencia ficción latinoamericana.\" width=\"798\" height=\"1243\" loading=\"lazy\">\n      </figure>\n      <div class=\"content-body content-body--reading o-flow\">\n        <blockquote>\n          <p>En Latinoamérica se escribía \"ciencia ficción\" antes de que Asimov pensara siquiera en escribir su <em>Fundación</em>.</p>\n        </blockquote>\n        <p>La antología <em>Relatos pioneros de la ciencia ficción latinoamericana</em>, preparada en 2015, reúne textos tempranos de autores como Amado Nervo, Rubén Darío, Leopoldo Lugones, Horacio Quiroga y Julio Cortázar, entre otros. El volumen ordena la lectura en cinco núcleos: modernistas extraterrestres, distopías líricas, corporeidades póstumas, parodias apocalípticas y mundos paralelos.</p>\n        <p>El prólogo y las notas que acompañan cada sección buscan situar estos relatos en su contexto de producción y mostrar cómo la ciencia ficción latinoamericana tiene una tradición propia, anterior a la consolidación del género en el ámbito anglosajón.</p>\n      </div>",
+            "meta": [],
+            "terms": {
+                "category": [
+                    "Nota editorial"
+                ]
+            },
+            "featured_image": {
+                "src": "assets/images/relatos-pioneros-ciencia-ficcion-latinoamericana-cover.jpg",
+                "alt": "Portada de Relatos pioneros de la ciencia ficción latinoamericana."
+            },
+            "media": [
+                "assets/images/relatos-pioneros-ciencia-ficcion-latinoamericana-cover.jpg"
+            ]
+        },
+        {
+            "key": "post:desde-el-inframundo-del-lenguaje",
+            "type": "post",
+            "slug": "desde-el-inframundo-del-lenguaje",
+            "route": "/blog/desde-el-inframundo-del-lenguaje/",
+            "source": "blog/desde-el-inframundo-del-lenguaje/index.html",
+            "source_hash": "811601dce99ac3df9c1f4ec968568f9a4617ad22089f37e7ad6851efc8e02a4e",
+            "title": "Desde el inframundo del lenguaje",
+            "excerpt": "Mención honrosa en el I Premio de Ensayo sobre la obra de Ida Gramcko. Reflexión sobre el lenguaje y la escritura.",
+            "date": "2024-01-01",
+            "html": "<figure class=\"content-body\">\n        <img src=\"/assets/images/press-39.jpeg\" alt=\"Diploma de mención honrosa para Daniel Arella.\" width=\"800\" height=\"563\" loading=\"lazy\">\n      </figure>\n      <div class=\"content-body content-body--reading o-flow\">\n        <p>Este ensayo obtuvo la mención honrosa en el I Premio de Ensayo sobre la obra de Ida Gramcko, convocado por LP5 Editora en 2024. El jurado reconoció el trabajo de reflexión en torno a la obra de la poeta y ensayista venezolana.</p>\n        <p>La ceremonia de premiación tuvo lugar en Santiago de Chile el 21 de septiembre de 2024. El ensayo explora las relaciones entre lenguaje, memoria y escritura desde la perspectiva de la obra gramckiana.</p>\n      </div>",
+            "meta": [],
+            "terms": {
+                "category": [
+                    "Ensayo"
+                ]
+            },
+            "featured_image": {
+                "src": "assets/images/daniel-arella-02.jpg",
+                "alt": "Retrato de Daniel Arella."
+            },
+            "media": [
+                "assets/images/press-39.jpeg",
+                "assets/images/daniel-arella-02.jpg"
+            ]
+        },
+        {
+            "key": "post:la-clavada-en-ajedrez",
+            "type": "post",
+            "slug": "la-clavada-en-ajedrez",
+            "route": "/blog/la-clavada-en-ajedrez/",
+            "source": "blog/la-clavada-en-ajedrez/index.html",
+            "source_hash": "5185c7735d416e96f15205bd722d9792e47863c244b5062bbe556cd3da723b8d",
+            "title": "La clavada: cómo inmovilizar sin capturar",
+            "excerpt": "Qué es una clavada, cómo reconocerla en el tablero y por qué inmoviliza una pieza sin necesidad de capturarla.",
+            "date": "",
+            "html": "<div class=\"content-body content-body--reading o-flow\">\n        <p>Una clavada ocurre cuando una pieza de largo alcance —dama, torre o alfil— ataca a una pieza enemiga que no puede moverse sin exponer a otra pieza más valiosa detrás de ella. La pieza clavada queda inmovilizada no porque algo la sujete físicamente, sino porque moverla sería peor que dejarla quieta.</p>\n        <p>Hay dos tipos. La <strong>clavada absoluta</strong> inmoviliza una pieza porque detrás está el rey: mover esa pieza sería dejar al propio rey en jaque, y eso ninguna regla lo permite. La <strong>clavada relativa</strong> inmoviliza una pieza porque detrás hay algo valioso —una dama, una torre— aunque mover la pieza sea legal; simplemente sale caro.</p>\n        <p>El diagrama siguiente muestra una clavada absoluta construida para ilustrar la idea con la mayor claridad posible.</p>\n        <figure class=\"chess-diagram\">\n          <img src=\"/assets/images/ajedrez/concepto-clavada.svg\" alt=\"Posición de ajedrez: alfil blanco en g5 ataca al caballo negro en f6; detrás del caballo, en la misma diagonal, está la dama negra en d8 y el rey negro en e8. La casilla e7 está vacía.\" width=\"480\" height=\"480\" loading=\"lazy\">\n          <figcaption>El alfil en g5 clava el caballo en f6: si el caballo se mueve, la diagonal queda abierta hacia la dama y el rey negros.</figcaption>\n        </figure>\n        <p>El caballo en <strong>f6</strong> no puede capturar ni alejarse sin dejar la diagonal g5–d8 abierta hacia la dama negra. Aunque técnicamente el caballo sí podría moverse sin poner al rey en jaque directo (la dama no es el rey), hacerlo regalaría la dama al alfil blanco, así que en la práctica el caballo queda tan quieto como si estuviera clavado al rey.</p>\n        <p>La consecuencia práctica de una clavada casi nunca es \"ganar la pieza clavada\" de inmediato. Es más sutil: mientras la pieza siga clavada, no defiende, no ataca y no participa del juego. Eso basta para ganar tiempo, sumar más atacantes sobre ella o preparar una jugada que la pieza clavada ya no puede impedir.</p>\n        <p class=\"chess-notation\">Ejemplo de apertura donde surge esta idea: 1. e4 e5 2. Nf3 Nc6 3. Bb5</p>\n        <p>Aquí el alfil ataca al caballo en c6, pero <em>no</em> es todavía una clavada real: la casilla d7 tiene un peón negro que bloquea la diagonal hacia el rey en e8. Es un error común llamar \"clavada\" a esta posición inicial de la apertura española; en rigor, es solo una amenaza sobre la diagonal, no una clavada consumada.</p>\n      </div>",
+            "meta": [],
+            "terms": {
+                "category": [
+                    "Ajedrez"
+                ]
+            },
+            "featured_image": {
+                "src": "assets/images/ajedrez/concepto-clavada.svg",
+                "alt": "Diagrama de ajedrez: alfil blanco clavando un caballo negro contra la dama y el rey."
+            },
+            "media": [
+                "assets/images/ajedrez/concepto-clavada.svg"
+            ]
+        },
+        {
+            "key": "post:mate-del-pastor-una-partida-modelo",
+            "type": "post",
+            "slug": "mate-del-pastor-una-partida-modelo",
+            "route": "/blog/mate-del-pastor-una-partida-modelo/",
+            "source": "blog/mate-del-pastor-una-partida-modelo/index.html",
+            "source_hash": "4a75588f2a99d5aa20926a4396bbe469756b866d95cea703fc467e495ac22d19",
+            "title": "El mate del pastor: una partida modelo comentada",
+            "excerpt": "Cuatro movimientos comentados uno por uno: apertura, error, castigo y mate.",
+            "date": "",
+            "html": "<div class=\"content-body content-body--reading o-flow\">\n        <p>El \"mate del pastor\" es la trampa de apertura más conocida del ajedrez: en solo cuatro movimientos, castiga a quien descuida el desarrollo de sus piezas por salir a cazar peones con la dama. No es una partida real de torneo — es una línea modelo, la misma que aparece en prácticamente todo manual de iniciación, y sirve mejor que ninguna otra para mostrar qué significa \"una partida completa\" en pocos movimientos: apertura, error, castigo y mate, todo encadenado.</p>\n        <p class=\"chess-notation\">1. e4 e5 2. Dh5 Cc6 3. Ac4 Cf6?? 4. Dxf7#</p>\n        <p>Vayamos movimiento a movimiento.</p>\n        <p><strong>1. e4 e5</strong> — Ambos bandos ocupan el centro con el peón de rey. Hasta aquí, la apertura más común y más sana que existe.</p>\n        <p><strong>2. Dh5</strong> — La dama blanca sale muy pronto. No es un buen movimiento en términos generales —expone a la dama antes de desarrollar el resto de las piezas—, pero plantea una amenaza concreta: atacar el peón f7, la casilla más débil del bando negro, defendida únicamente por el rey.</p>\n        <p><strong>2… Cc6</strong> — Negras desarrollan con naturalidad, defendiendo el peón e5. Un movimiento razonable que, sin embargo, no atiende la amenaza que se está gestando sobre f7.</p>\n        <p><strong>3. Ac4</strong> — El alfil blanco apunta a la misma casilla débil desde el otro lado. Ahora dos piezas blancas —dama y alfil— atacan f7, que solo el rey defiende.</p>\n        <figure class=\"chess-diagram\">\n          <img src=\"/assets/images/ajedrez/scholars-mate-antes.svg\" alt=\"Posición de ajedrez tras 3 movimientos: dama blanca en h5 y alfil blanco en c4 apuntan ambos hacia f7, defendido solo por el rey negro en e8. Negras acaban de jugar el caballo de g8 a f6, sin defender f7.\" width=\"480\" height=\"480\" loading=\"lazy\">\n          <figcaption>Posición después de 3...Cf6??: dos piezas blancas atacan f7, defendido solo por el rey.</figcaption>\n        </figure>\n        <p><strong>3… Cf6??</strong> — El error decisivo. Negras desarrollan otra pieza con buena intención, pero ignoran la amenaza doble sobre f7. Con dos atacantes contra un defensor, la casilla ya no se sostiene.</p>\n        <p><strong>4. Dxf7#</strong> — Jaque mate. La dama captura el peón f7 con jaque; el alfil en c4 la protege, así que el rey no puede recapturar. El rey no tiene casilla de escape: d8 está ocupado por su propia dama, e7 está controlado por la dama blanca, y d7 está ocupado por su propio peón.</p>\n        <figure class=\"chess-diagram\">\n          <img src=\"/assets/images/ajedrez/scholars-mate-final.svg\" alt=\"Posición final de jaque mate: dama blanca en f7, defendida por el alfil en c4, da jaque al rey negro en e8. El rey no tiene casillas de escape: d8 ocupado por la dama negra, d7 por un peón propio, y e7 controlado por la dama blanca.\" width=\"480\" height=\"480\" loading=\"lazy\">\n          <figcaption>4. Dxf7#. Mate del pastor completo.</figcaption>\n        </figure>\n        <p>La lección no es \"salir con la dama temprano funciona\". Funciona aquí porque negras cometieron dos errores seguidos: no defendió f7 a tiempo y desarrolló una pieza sin mirar la amenaza concreta sobre el tablero. Contra cualquier jugador que conozca esta trampa, 2. Dh5 no logra nada — negras simplemente juega 2...Cc6 y luego 3...g6, ganando tiempo al atacar la dama mientras desarrolla. El valor real de estudiar esta partida no es aprender la trampa: es aprender a preguntarse, en cada movimiento del rival, qué está amenazando.</p>\n      </div>",
+            "meta": [],
+            "terms": {
+                "category": [
+                    "Ajedrez"
+                ]
+            },
+            "featured_image": {
+                "src": "assets/images/ajedrez/scholars-mate-final.svg",
+                "alt": "Diagrama de ajedrez: posición final del mate del pastor."
+            },
+            "media": [
+                "assets/images/ajedrez/scholars-mate-antes.svg",
+                "assets/images/ajedrez/scholars-mate-final.svg"
+            ]
+        },
+        {
+            "key": "post:tres-ejercicios-de-ajedrez",
+            "type": "post",
+            "slug": "tres-ejercicios-de-ajedrez",
+            "route": "/blog/tres-ejercicios-de-ajedrez/",
+            "source": "blog/tres-ejercicios-de-ajedrez/index.html",
+            "source_hash": "a94429db1dfbe2ccbea1b12cb8a5dfb1aa659d837ebead8c8336ecd4b28f8a2d",
+            "title": "Tres ejercicios de ajedrez, de principiante a avanzado",
+            "excerpt": "Tres retos de dificultad creciente, con solución oculta: mate directo, táctica y final de dama.",
+            "date": "",
+            "html": "<div class=\"content-body content-body--reading o-flow\">\n        <p>Tres posiciones construidas para practicar tres ideas distintas: un mate directo, una combinación que gana material, y una técnica de conversión básica que todo jugador necesita tarde o temprano. La dificultad no está solo en la longitud de la solución, sino en qué tan visible es la idea.</p>\n        <div class=\"chess-exercise\">\n          <p class=\"chess-exercise__level\">Nivel: Principiante</p>\n          <p class=\"chess-exercise__prompt\">Las blancas juegan y dan mate en un movimiento. El rey negro está encerrado por sus propios peones.</p>\n          <figure class=\"chess-diagram\">\n            <img src=\"/assets/images/ajedrez/ejercicio-principiante.svg\" alt=\"Posición de ajedrez: rey blanco en g2, dama blanca en d1. Rey negro en h8, peones negros propios en f7, g7 y h7 sin moverse.\" width=\"480\" height=\"480\" loading=\"lazy\">\n            <figcaption>Blancas juegan y dan mate en 1.</figcaption>\n          </figure>\n          <details class=\"chess-exercise__solution\">\n            <summary>Ver solución</summary>\n            <p class=\"chess-notation\">1. Dd8#</p>\n            <p>La dama llega a la octava fila con jaque. El rey no puede huir: g8 y f8 están controlados por la propia dama a lo largo de la fila, y f7, g7, h7 están ocupados por sus propios peones. Ningún peón negro puede interponerse, porque los peones negros avanzan hacia la primera fila, no hacia la octava.</p>\n          </details>\n        </div>\n        <div class=\"chess-exercise\">\n          <p class=\"chess-exercise__level\">Nivel: Intermedio</p>\n          <p class=\"chess-exercise__prompt\">Las blancas juegan y ganan la dama negra en dos movimientos.</p>\n          <figure class=\"chess-diagram\">\n            <img src=\"/assets/images/ajedrez/ejercicio-intermedio.svg\" alt=\"Posición de ajedrez: rey blanco en g1, caballo blanco en e4. Rey negro en g8, dama negra en h7.\" width=\"480\" height=\"480\" loading=\"lazy\">\n            <figcaption>Blancas juegan y ganan material.</figcaption>\n          </figure>\n          <details class=\"chess-exercise__solution\">\n            <summary>Ver solución</summary>\n            <p class=\"chess-notation\">1. Cf6+ Rh8 (o Rf8) 2. Cxh7</p>\n            <p>El caballo salta a f6 dando jaque al rey y atacando la dama al mismo tiempo — una horquilla. La dama en h7 no puede capturar el caballo (f6 no está a distancia de dama desde h7 en línea recta ni diagonal), así que el rey debe moverse primero. Hecho eso, el caballo captura la dama en la jugada siguiente.</p>\n          </details>\n        </div>\n        <div class=\"chess-exercise\">\n          <p class=\"chess-exercise__level\">Nivel: Avanzado</p>\n          <p class=\"chess-exercise__prompt\">Solo quedan los reyes y la dama blanca. Blancas juegan y dan mate en un movimiento: encuentra la única casilla que funciona.</p>\n          <figure class=\"chess-diagram\">\n            <img src=\"/assets/images/ajedrez/ejercicio-avanzado.svg\" alt=\"Posición de ajedrez: rey blanco en f7, dama blanca en d1. Rey negro solo, en h8, sin peones ni otras piezas.\" width=\"480\" height=\"480\" loading=\"lazy\">\n            <figcaption>Final de dama y rey contra rey solo.</figcaption>\n          </figure>\n          <details class=\"chess-exercise__solution\">\n            <summary>Ver solución</summary>\n            <p class=\"chess-notation\">1. Dh1#</p>\n            <p>La dama da jaque a lo largo de la columna h. El rey negro no puede capturarla (está demasiado lejos) ni moverse a g8 o g7: ambas casillas están controladas por el rey blanco en f7. Esta es la técnica base de mate con dama y rey — el rey propio hace la mitad del trabajo, cortando las casillas de escape, mientras la dama entrega el jaque final desde una distancia segura. Un error frecuente en este final es dar jaque demasiado pronto sin haber acercado antes el rey, lo que solo empuja al rey rival sin lograr el mate.</p>\n          </details>\n        </div>\n      </div>",
+            "meta": [],
+            "terms": {
+                "category": [
+                    "Ajedrez"
+                ]
+            },
+            "featured_image": {
+                "src": "assets/images/ajedrez/ejercicio-intermedio.svg",
+                "alt": "Diagrama de ajedrez: posición de un ejercicio táctico."
+            },
+            "media": [
+                "assets/images/ajedrez/ejercicio-principiante.svg",
+                "assets/images/ajedrez/ejercicio-intermedio.svg",
+                "assets/images/ajedrez/ejercicio-avanzado.svg"
+            ]
+        },
+        {
+            "key": "book:al-fondo-de-la-transparencia",
+            "type": "book",
+            "slug": "al-fondo-de-la-transparencia",
+            "route": "/book/al-fondo-de-la-transparencia/",
+            "source": "book/al-fondo-de-la-transparencia.html",
+            "source_hash": "1523f5caa0f1c2384550304589fe4bc3ff27f8b2aa6cbd81af53a67584f3ec0f",
+            "title": "Al fondo de la transparencia",
+            "excerpt": "Primer libro de poesía de Daniel Arella, publicado en 2009.",
+            "date": "",
+            "html": "<p><em>Al fondo de la transparencia</em> es el primer libro de poesía de Daniel Arella, publicado en 2009.</p>\n<aside class=\"content-panel o-stack\">\n        <div>\n          \n          \n          \n          \n          <p class=\"content-meta\">Género: poesía</p>\n        </div>\n        <div>\n          <h2>Disponibilidad</h2>\n          <p class=\"content-meta\">Este título no ofrece descarga digital ni enlaces de compra en este sitio.</p>\n        </div>\n      </aside>",
+            "meta": {
+                "book_editions": [
+                    {
+                        "edition_publisher": "Fundación Editorial El perro y la rana / Ediciones Caminos de Altair",
+                        "edition_year": "2009"
+                    }
+                ]
+            },
+            "terms": [],
+            "featured_image": {
+                "src": "assets/images/portada-al-fondo-de-la-transparencia.png",
+                "alt": "Portada del libro Al fondo de la transparencia, de Daniel Arella, con ilustración abstracta en azul y blanco."
+            },
+            "media": [
+                "assets/images/portada-al-fondo-de-la-transparencia.png"
+            ]
+        },
+        {
+            "key": "book:espacios-gelindo-casasola",
+            "type": "book",
+            "slug": "espacios-gelindo-casasola",
+            "route": "/book/espacios-gelindo-casasola/",
+            "source": "book/espacios-gelindo-casasola.html",
+            "source_hash": "41d64a677d486d728b6f36b769acb79c1419202445c79740e0cd328378c212f9",
+            "title": "Espacios",
+            "excerpt": "Edición compilada por Daniel Arella y Stephen Marsh Planchart sobre la obra de Gelindo Casasola, disponible con descarga gratuita en PDF.",
+            "date": "",
+            "html": "<p><em>Espacios</em> recupera la obra de Gelindo Casasola en una edición compilada por Daniel Arella y Stephen Marsh Planchart para la colección Poesía Venezolana Contemporáneos.</p>\n        <p>La edición está disponible para descarga gratuita en PDF desde esta página.</p>\n        <p>Más que una reedición aislada, el volumen devuelve a circulación una voz poética de intensidad extrema y la sitúa de nuevo dentro del mapa de la poesía venezolana contemporánea.</p>\n<aside class=\"content-panel o-stack\">\n        <div class=\"button-row\">\n          <a class=\"button\" href=\"/assets/pdf/espacios-gelindo-casasola-daniel-arella.pdf\" download>Descargar PDF</a>\n        </div>\n        <div>\n          <h2>Nota editorial</h2>\n          <p class=\"content-meta\">La contraportada presenta a Gelindo Casasola como una voz de depuración radical y sitúa esta compilación como gesto de recuperación y circulación crítica.</p>\n        </div>\n        <figure class=\"quote-block\">\n  <svg class=\"icon-quote\" aria-hidden=\"true\">\n    <use href=\"/assets/icons/quote.svg#icon\"></use>\n  </svg>\n  <blockquote class=\"quote-block__quote\">\n    <p>Casasola llevó hasta las últimas consecuencias la contención del decir poético en la musicalidad del verso y en la vida.</p>\n  </blockquote>\n  <figcaption class=\"quote-block__attribution\">Texto de contraportada, atribuido a Daniel Arella.</figcaption>\n</figure>\n        <div>\n          \n          <p class=\"content-meta\">Autor: Gelindo Casasola</p>\n          <p class=\"content-meta\">Compiladores: Stephen Marsh Planchart y Daniel Arella</p>\n          \n          <p class=\"content-meta\">Colección: Poesía Venezolana Contemporáneos</p>\n          \n          \n          <p class=\"content-meta\">Depósito legal: lf40220148001639</p>\n        </div>\n        <div>\n          <h2>Descarga</h2>\n          <p class=\"content-meta\">Este título puede descargarse gratuitamente desde esta página.</p>\n        </div>\n      </aside>",
+            "meta": {
+                "book_editions": [
+                    {
+                        "edition_publisher": "Fundación Editorial El perro y la rana",
+                        "edition_year": "2014",
+                        "edition_isbn": "978-980-14-2836-7"
+                    }
+                ]
+            },
+            "terms": [],
+            "featured_image": {
+                "src": "assets/images/espacios-gelindo-casasola-portada.jpg",
+                "alt": "Portada interior de Espacios, de Gelindo Casasola, compilado por Stephen Marsh Planchart y Daniel Arella."
+            },
+            "media": [
+                "assets/pdf/espacios-gelindo-casasola-daniel-arella.pdf",
+                "assets/images/espacios-gelindo-casasola-portada.jpg"
+            ]
+        },
+        {
+            "key": "book:relatos-pioneros-ciencia-ficcion-latinoamericana",
+            "type": "book",
+            "slug": "relatos-pioneros-ciencia-ficcion-latinoamericana",
+            "route": "/book/relatos-pioneros-ciencia-ficcion-latinoamericana/",
+            "source": "book/relatos-pioneros-ciencia-ficcion-latinoamericana.html",
+            "source_hash": "71426cd65dcab5def98456fe7095c8c7331f05ca968087ad342d6330496c0e5d",
+            "title": "Relatos pioneros de la ciencia ficción latinoamericana",
+            "excerpt": "Selección y prólogo de Daniel Arella.",
+            "date": "",
+            "html": "<p>Conjunto de relatos que muestra cómo, desde múltiples propuestas y autores, confluyen diversas lecturas y escrituras en la ciencia ficción latinoamericana. El volumen reúne piezas pioneras y notas que acompañan la vida y obra de sus autores.</p>\n        <p>Antología preparada por Daniel Arella con ilustraciones de Rebeca Roca.</p>\n        <p>Reúne relatos tempranos de la ciencia ficción latinoamericana y los ordena en cinco núcleos de lectura: modernistas extraterrestres, distopías líricas, corporeidades póstumas, parodias apocalípticas y mundos paralelos, simultáneos o interplanetarios.</p>\n<aside class=\"content-panel o-stack\">\n        <figure class=\"quote-block\">\n  <svg class=\"icon-quote\" aria-hidden=\"true\">\n    <use href=\"/assets/icons/quote.svg#icon\"></use>\n  </svg>\n  <blockquote class=\"quote-block__quote\">\n    <p>En Latinoamérica se escribía \"ciencia ficción\" antes de que Asimov pensara siquiera en escribir su <em>Fundación</em>.</p>\n  </blockquote>\n  <figcaption class=\"quote-block__attribution\">Daniel Arella, prólogo de <cite>Relatos pioneros de la ciencia ficción latinoamericana</cite>.</figcaption>\n</figure>\n        <div>\n          \n          \n          <p class=\"content-meta\">Ciudad: Caracas</p>\n          <p class=\"content-meta\">Rol de Daniel Arella: selección, prólogo y notas</p>\n          <p class=\"content-meta\">Ilustraciones: Rebeca Roca</p>\n          \n          <p class=\"content-meta\">Registro bibliográfico impreso: 2019</p>\n          <p class=\"content-meta\">Extensión: 333 p.; 21 cm</p>\n          \n          <p class=\"content-meta\">Depósito legal: lf 4022015800251</p>\n        </div>\n        <div class=\"book-index\">\n          <h2>Índice</h2>\n          <ul class=\"book-index__list\">\n            <li class=\"book-index__item\">\n              <strong>Modernistas extraterrestres</strong>\n              <span class=\"content-meta\">Amado Nervo, Rubén Darío, Clemente Palma y Leopoldo Lugones.</span>\n            </li>\n            <li class=\"book-index__item\">\n              <strong>Distopías líricas</strong>\n              <span class=\"content-meta\">José Asunción Silva, Eugenio Alarco, Hans Arp y Vicente Huidobro.</span>\n            </li>\n            <li class=\"book-index__item\">\n              <strong>Corporeidades póstumas</strong>\n              <span class=\"content-meta\">Horacio Quiroga, Eduardo Ladislao Holmberg, Pablo Palacio, Juan José Arreola y Alejandro Jodorowsky.</span>\n            </li>\n            <li class=\"book-index__item\">\n              <strong>Parodias apocalípticas</strong>\n              <span class=\"content-meta\">Julio Garmendia, Felisberto Hernández, Héctor Velarde y Roberto Arlt.</span>\n            </li>\n            <li class=\"book-index__item\">\n              <strong>Mundos paralelos, simultáneos o interplanetarios</strong>\n              <span class=\"content-meta\">Jorge Luis Borges, Julio Cortázar, Adolfo Bioy Casares y Carlos Octavio Bunge.</span>\n            </li>\n          </ul>\n        </div>\n        <div>\n          <h2>Dónde encontrar el libro</h2>\n          <ul class=\"link-list\">\n            <li><a href=\"http://www.rettalibros.com/shop/catalogs/show_material_details/75494\" target=\"_blank\" rel=\"noopener noreferrer\">Ver disponibilidad en RettaLibros</a></li>\n          </ul>\n        </div>\n        <aside class=\"goodreads-link\" aria-label=\"Goodreads\">\n          <a class=\"goodreads-link__anchor\" href=\"https://www.goodreads.com/book/show/27217123-relatos-pioneros-de-la-ciencia-ficci-n-latinoamericana\" target=\"_blank\" rel=\"noopener noreferrer\">\n            <span class=\"goodreads-link__icon\" aria-hidden=\"true\"></span>\n            Ver libro en Goodreads\n          </a>\n        </aside>\n        <div>\n          <h2>Prensa y referencias</h2>\n          <ul class=\"link-list\">\n            <li><a href=\"/prensa/\">Presentación en prensa</a></li>\n            <li><a href=\"http://erevistas.saber.ula.ve/index.php/bordes/article/view/8026/7976\" target=\"_blank\" rel=\"noopener noreferrer\">Bordes: Revista de Estudios Culturales</a></li>\n            <li><a href=\"https://cosmocapsula.wordpress.com/2015/11/10/relatos-pioneros-de-la-ciencia-ficcion-latinoamericana/\" target=\"_blank\" rel=\"noopener noreferrer\">Revista Cosmocápsula</a></li>\n          </ul>\n        </div>\n      </aside>",
+            "meta": {
+                "book_editions": [
+                    {
+                        "edition_publisher": "El perro y la rana",
+                        "edition_year": "2015",
+                        "edition_isbn": "978-980-14-2972-2"
+                    }
+                ]
+            },
+            "terms": [],
+            "featured_image": {
+                "src": "assets/images/relatos-pioneros-ciencia-ficcion-latinoamericana-cover.jpg",
+                "alt": "Portada del libro Relatos pioneros de la ciencia ficción latinoamericana, con ilustración en blanco y negro de una figura con sombrero y elementos mecánicos."
+            },
+            "media": [
+                "assets/images/relatos-pioneros-ciencia-ficcion-latinoamericana-cover.jpg"
+            ]
+        },
+        {
+            "key": "page:contacto",
+            "type": "page",
+            "slug": "contacto",
+            "route": "/contacto/",
+            "source": "contacto/index.html",
+            "source_hash": "9007df901961cc61e77c70198fde437dc90012c15b45569898d750cee79d032c",
+            "title": "Contacto",
+            "excerpt": "",
+            "date": "",
+            "html": "<p class=\"content-kicker\">Contacto</p>\n        <h1>Para prensa, edición o lecturas.</h1>\n        <p>Este formulario reúne solicitudes relacionadas con prensa, edición, lecturas públicas, servicios editoriales y talleres.</p>\n        <div class=\"button-row\">\n          <a class=\"button-link\" href=\"/servicios-editoriales/\">Ver servicios editoriales</a>\n        </div>",
+            "meta": [],
+            "terms": [],
+            "featured_image": null,
+            "media": []
+        },
+        {
+            "key": "page:correspondencia",
+            "type": "page",
+            "slug": "correspondencia",
+            "route": "/correspondencia/",
+            "source": "correspondencia/index.html",
+            "source_hash": "e5c4354445f5ce9504a64e83b36b5fc9e62a4d76e65b34fa8e8462dc743129d9",
+            "title": "Correspondencia",
+            "excerpt": "",
+            "date": "",
+            "html": "<div class=\"o-container form-panel\">\n      <div class=\"o-flow\">\n        <p class=\"content-kicker\">Correspondencia</p>\n        <h1>Recibir nuevos textos.</h1>\n        <p class=\"u-max-readable\">Un correo ocasional con poemas, ensayos y notas editoriales nuevos, sin ruido ni frecuencia fija. Sin boletines de noticias generales ni contenido promocional.</p>\n      </div>\n      <form class=\"form-grid\" data-static-form data-success-message=\"Listo. Ya estás en la lista.\">\n        <div class=\"form-field\">\n          <label for=\"correspondencia-email\">Correo</label>\n          <input id=\"correspondencia-email\" name=\"email\" type=\"email\" autocomplete=\"email\" placeholder=\"Tu correo\" required>\n        </div>\n        <div class=\"button-row\">\n          <button class=\"button\" type=\"submit\">Recibir nuevos textos</button>\n          <a class=\"button-link\" href=\"/sobre-el-autor/\">Volver</a>\n        </div>\n      </form>\n      <p class=\"form-status\" data-form-status aria-live=\"polite\"></p>\n    </div>",
+            "meta": [],
+            "terms": [],
+            "featured_image": null,
+            "media": []
+        },
+        {
+            "key": "page:derechos",
+            "type": "page",
+            "slug": "derechos",
+            "route": "/derechos/",
+            "source": "derechos/index.html",
+            "source_hash": "9608594d6fe8973820ef96666a58abbf17cc9e4d9fbeb7b428a7ad13a4207e35",
+            "title": "Derechos y permisos",
+            "excerpt": "",
+            "date": "",
+            "html": "<article class=\"o-container o-flow\">\n        <p class=\"content-kicker\">Derechos</p>\n        <h1>Uso de la obra y permisos</h1>\n      <div class=\"content-body content-body--reading o-flow\">\n        <section class=\"o-flow\">\n          <h2>Propiedad del contenido</h2>\n          <p>Los textos, imágenes y materiales editoriales de este sitio son propiedad de Daniel Arella. Forman parte de una obra viva. La reproducción, traducción, adaptación o circulación parcial o total requiere autorización previa del autor.</p>\n        </section>\n        <section class=\"o-flow\">\n          <h2>Cómo citar</h2>\n          <p>Se permite citar fragmentos con fines críticos, académicos o divulgativos, siempre con atribución clara al autor y a la fuente. Los ejemplos siguientes siguen la <strong>norma APA 7.ª edición</strong> (American Psychological Association), habitual en humanidades y ciencias sociales; puedes adaptarlos a MLA, Chicago o ISO 690 según exija tu publicación.</p>\n        <h3>Obra en libro (poema, ensayo, relato)</h3>\n        <p>Arella, D. (Año). Título del poema/ensayo/relato. En <em>Título del libro</em> (pp. X–Y). Editorial.</p>\n        <h3>Texto solo en web (poema, ensayo, relato)</h3>\n        <p>Arella, D. (Año). Título del texto. <em>Daniel Arella — Sitio editorial</em>. URL</p>\n        <h3>Artículo o entrada de blog</h3>\n        <p>Arella, D. (Año, día mes). Título del artículo. <em>Daniel Arella — Sitio editorial</em>. URL</p>\n        <p>En notas al pie o bibliografía se puede abreviar tras la primera mención (p. ej. Arella, 2020, p. 12).</p>\n        <h3>Descargar BibTeX</h3>\n        <p>Puedes descargar un archivo BibTeX con la referencia general del sitio para usar en LaTeX, Zotero o Mendeley. Para citar una obra concreta, utiliza sus datos bibliográficos.</p>\n        </section>\n        <section class=\"o-flow\">\n          <h2>Permisos</h2>\n          <p>Para solicitudes de edición, permisos de lectura pública, reproducción en medios, antologías, traducción o prensa, es necesario contactar al autor. Indica en tu mensaje el texto o material que deseas usar, el medio o publicación y el alcance previsto.</p>\n        </section>\n      </div>\n      <div class=\"button-row\">\n        <a class=\"button-link\" href=\"/assets/bib/daniel-arella-sitio.bib\" download>Descargar BibTeX (.bib)</a>\n        <a class=\"button\" href=\"/contacto/\">Solicitar permisos o información</a>\n      </div>\n    </article>",
+            "meta": [],
+            "terms": [],
+            "featured_image": null,
+            "media": [
+                "assets/bib/daniel-arella-sitio.bib"
+            ]
+        },
+        {
+            "key": "essay:la-leyenda-del-grano-de-trigo",
+            "type": "essay",
+            "slug": "la-leyenda-del-grano-de-trigo",
+            "route": "/essay/la-leyenda-del-grano-de-trigo/",
+            "source": "essay/la-leyenda-del-grano-de-trigo.html",
+            "source_hash": "b544b957eb24dfcf45fb48f99b68ff7fc677b17ab5930bb3d6722dd43e129f66",
+            "title": "El grano de trigo infinito: sobre la leyenda del ajedrez",
+            "excerpt": "Una reflexión sobre la leyenda del inventor del tablero, la recompensa que nadie pudo pagar, y la distancia entre lo que empieza despacio y lo que termina inmenso.",
+            "date": "",
+            "html": "<div class=\"content-body content-body--reading o-flow\">\n        <p>Cuenta una de las versiones más antiguas de la leyenda que un sabio —a veces llamado Sissa, a veces Sessa, según el idioma y el siglo que la repite— presentó ante su rey un juego nuevo: un tablero de sesenta y cuatro casillas donde dos ejércitos se enfrentaban sin más ruido que el de la madera contra la madera. El rey, deslumbrado, quiso recompensarlo con oro, tierras, un título. El sabio pidió, en cambio, algo que sonaba modesto: trigo. Un grano en la primera casilla del tablero, dos en la segunda, cuatro en la tercera, y así, doblando la cantidad en cada casilla siguiente, hasta llegar a la sesenta y cuatro.</p>\n        <p>El rey se rió. Ordenó a sus contadores que trajeran unos sacos de trigo y saldaran la deuda antes del mediodía. No hay registro de en qué momento exacto la risa se le heló, pero cualquiera que haga la cuenta puede imaginarlo: hacia la casilla veinte ya no bastaba un puñado, hacia la treinta hacía falta un granero, y para llegar a la sesenta y cuatro el reino entero, con todas sus cosechas pasadas y futuras, no habría alcanzado. El total —dos elevado a la sesenta y cuatro, menos uno— es 18.446.744.073.709.551.615 granos de trigo. Una cifra que no cabe en la imaginación aunque quepa perfectamente en una operación aritmética de bachillerato.</p>\n        <p>Me interesa menos la cifra que el instante exacto en que el rey se equivoca. No se equivoca al calcular —no calcula nada, esa es la cuestión—; se equivoca al <em>suponer</em> que ya sabe de qué tamaño es la petición, solo por haber escuchado el principio. Un grano, dos granos, cuatro granos: el arranque de la serie es tan pequeño, tan de sentido común, que el rey da por descontado el final sin haberlo visto. Ahí está el verdadero mecanismo de la leyenda, y no es sobre el trigo: es sobre la distancia entre lo que empieza despacio y lo que termina inmenso, y sobre lo mal que los seres humanos —reyes o no— calibramos esa distancia.</p>\n        <p>Duplicar es una operación humilde. No hay en \"multiplicar por dos\" nada que suene a catástrofe. Y sin embargo baste con hacerlo sesenta y tres veces seguidas para que el resultado deje de tener nombre en la vida cotidiana y empiece a necesitar notación científica. Entre la casilla uno y la casilla sesenta y cuatro no cambia la regla ni una sola vez —siempre es el doble de lo anterior—, y aun así el paisaje que separa a ambas casillas es el que va de un grano suelto en la palma de la mano a una cantidad que no existe en ningún granero del planeta. Lo que cambia no es la operación. Es nuestra capacidad de sostenerla en la cabeza durante sesenta y cuatro pasos seguidos.</p>\n        <p>Hay algo del oficio de escribir en esta leyenda, aunque no hable de escritura. Un poema tampoco crece por saltos violentos: crece verso a verso, cada uno apoyado con modestia sobre el anterior, y solo al llegar al final —a veces solo al releerlo meses después— se nota la distancia recorrida entre el primer verso y el último. La misma economía de lo pequeño repetido rige la paciencia de escribir un libro, la de aprender un oficio, la de sostener cualquier trabajo que no ofrece recompensa visible en la primera casilla del tablero. Se empieza siempre por un grano.</p>\n        <p>Pero la leyenda no es solo una parábola sobre la paciencia o sobre el crecimiento exponencial. Es también, y quizás sobre todo, una parábola sobre el poder y sus límites. El rey de la historia gobierna un territorio entero, dispone de ejércitos y de graneros, y sin embargo hay una petición modesta en apariencia que su reino entero no puede satisfacer. El sabio no lo derrota con un arma ni con un ejército: lo derrota con una progresión aritmética que el rey mismo autorizó sin entenderla. Es una de las pocas leyendas donde el poder cae no por la fuerza, sino por no haber sabido leer una serie de números hasta el final.</p>\n        <p>Algunas versiones de la leyenda cierran con el rey furioso, que manda ejecutar al sabio por haberlo avergonzado delante de la corte. Otras son más generosas: el rey, admirado por la lección, lo nombra su consejero principal, porque entiende que alguien capaz de diseñar una trampa aritmética tan elegante vale más gobernando a su lado que enterrado bajo ella. Prefiero esta segunda versión, no porque sea la más probable —ninguna de las dos tiene, en rigor, respaldo histórico firme; es leyenda, no crónica—, sino porque cierra el relato con la misma pieza con la que empezó: un juego de estrategia inventado para enseñar, entre otras cosas, que ganar no siempre requiere ser más fuerte que el adversario. A veces alcanza con ver, antes que el rey, hasta dónde llega realmente el tablero.</p>\n        <p>Ese es, creo, el motivo por el que la leyenda sigue contándose siglos después de que cualquier posible rey haya desaparecido: no habla de un rey ni de un sabio en particular, sino de un límite que todos compartimos, coronados o no. Nadie sostiene con facilidad en la imaginación una progresión de sesenta y cuatro pasos. Lo que sí podemos hacer, como el sabio del tablero, es confiar en la regla aunque no veamos el final —seguir doblando el grano, seguir escribiendo el verso siguiente— y dejar que sea el tiempo, no la imaginación, quien complete la cuenta.</p>\n      </div>",
+            "meta": [],
+            "terms": [],
+            "featured_image": null,
+            "media": []
+        },
+        {
+            "key": "event:festival-internacional-poesia-quito",
+            "type": "event",
+            "slug": "festival-internacional-poesia-quito",
+            "route": "/eventos/festival-internacional-poesia-quito/",
+            "source": "eventos/festival-internacional-poesia-quito.html",
+            "source_hash": "2b2ca8d01072aeb48cf52539e52babc6c6b53af638175fbb7b0754bbc591b470",
+            "title": "Festival Internacional de Poesía de Quito",
+            "excerpt": "Participación como invitado internacional, con ficha de contexto e instituciones de la convocatoria.",
+            "date": "",
+            "html": "<p>Daniel Arella participó como invitado internacional en el Festival Internacional de Poesía de Quito, dentro del programa Kaníbal.</p>\n<aside class=\"content-panel o-stack\">\n        <div class=\"button-row\">\n          \n          <a class=\"button-link\" href=\"/sobre-el-autor/\">Sobre el autor</a>\n        </div>\n        \n        <div>\n          <h2>Instituciones visibles</h2>\n          <p class=\"content-meta\">Organiza: Murcielagario</p>\n          <p class=\"content-meta\">Auspicia: Centro Cultural Benjamín Carrión</p>\n          <p class=\"content-meta\">Colaboran: Universidad Andina y otras instituciones mencionadas en el cartel</p>\n        </div>      </aside>",
+            "meta": {
+                "event_place": "Quito",
+                "event_role": "invitado internacional",
+                "event_program": "Kaníbal"
+            },
+            "terms": [],
+            "featured_image": null,
+            "media": []
+        },
+        {
+            "key": "event:poesia-sci-fi",
+            "type": "event",
+            "slug": "poesia-sci-fi",
+            "route": "/eventos/poesia-sci-fi/",
+            "source": "eventos/poesia-sci-fi.html",
+            "source_hash": "04f40cfd1b5bda928c19151d8e0521ead89dfc6004b23314dd24746b6e4776d5",
+            "title": "Poesía Sci-Fi",
+            "excerpt": "Lectura y conversación literaria con datos de fecha, horario, anfitriones y contexto del encuentro.",
+            "date": "",
+            "html": "<p>Poesía Sci-Fi reunió una lectura y conversación literaria en torno a los versos de Latinoamérica, con Daniel Arella como invitado central del encuentro.</p>\n<aside class=\"content-panel o-stack\">\n        \n        <div>\n          \n          \n          <p class=\"content-meta\">Hora publicada: 13:00 hrs MX / 15:00 hrs VEN</p>\n          <p class=\"content-meta\">Formato: lectura y conversación</p>\n          \n        </div>\n        <div>\n          <h2>Contexto</h2>\n          <p class=\"content-meta\">Difusión: Anaquel Literario, Anagnel Literario, Basarides</p>\n        </div>      </aside>",
+            "meta": {
+                "event_start_date": "2024-09-29",
+                "event_role": "Daniel Arella"
+            },
+            "terms": [],
+            "featured_image": {
+                "src": "assets/images/press-33.jpeg",
+                "alt": "Cartel del evento Poesía Sci-Fi con foto de Daniel Arella y horarios de México y Venezuela."
+            },
+            "media": [
+                "assets/images/press-33.jpeg"
+            ]
+        },
+        {
+            "key": "event:presentacion-relatos-pioneros-filbo",
+            "type": "event",
+            "slug": "presentacion-relatos-pioneros-filbo",
+            "route": "/eventos/presentacion-relatos-pioneros-filbo/",
+            "source": "eventos/presentacion-relatos-pioneros-filbo.html",
+            "source_hash": "19bb8860fd76e6c7ad22a2571470fb584cca35812c9e335eabb507c997d13be8",
+            "title": "Presentación «Relatos pioneros» en la FILBo",
+            "excerpt": "Presentación del libro en la Feria Internacional del Libro de Bogotá, con detalles de fecha, lugar, sello editorial y libro relacionado.",
+            "date": "",
+            "html": "<p>Esta presentación reunió el libro <em>Relatos pioneros de la ciencia ficción latinoamericana</em> dentro de la programación de la Feria Internacional del Libro de Bogotá.</p>\n<aside class=\"content-panel o-stack\">\n        <div class=\"button-row\">\n          \n          <a class=\"button-link\" href=\"/book/relatos-pioneros-ciencia-ficcion-latinoamericana/\">Ver libro presentado</a>\n        </div>\n        <div>\n          \n          <p class=\"content-meta\">Feria: FILBo 30</p>\n          \n          <p class=\"content-meta\">Hora: 1:00 p.m.</p>\n          \n        </div>\n        <div>\n          <h2>En esta presentación</h2>\n          <p class=\"content-meta\">Obra presentada: Relatos pioneros de la ciencia ficción latinoamericana</p>\n          <p class=\"content-meta\">Participan: Daniel Arella y Rebeca Roca</p>\n          <p class=\"content-meta\">Sellos visibles: Venezuela, Monte Ávila, El perro y la rana</p>\n        </div>      </aside>",
+            "meta": {
+                "event_start_date": "2020-04-24",
+                "event_place": "Sala Jorge Isaacs"
+            },
+            "terms": [],
+            "featured_image": {
+                "src": "assets/images/press-23.jpeg",
+                "alt": "Cartel de presentación de Relatos pioneros de la ciencia ficción latinoamericana en la FILBo."
+            },
+            "media": [
+                "assets/images/press-23.jpeg"
+            ]
+        },
+        {
+            "key": "page:galeria",
+            "type": "page",
+            "slug": "galeria",
+            "route": "/galeria/",
+            "source": "galeria/index.html",
+            "source_hash": "76ca3780688c69668d08bf170b435200df78a1230fc67e80756ea22302e6ff6e",
+            "title": "Galería",
+            "excerpt": "",
+            "date": "",
+            "html": "<section class=\"archive-intro\">\n      <div class=\"o-container\">\n        <p class=\"content-kicker\">Archivo visual</p>\n        <h1>Galería</h1>\n        <p class=\"u-max-readable\">Retratos del autor, carteles de eventos, referencias de prensa e ilustraciones.</p>\n      </div>\n    </section>\n    <!--da:gallery-->\n    <section class=\"section-panel\">\n      <div class=\"o-container\">\n        <div class=\"button-row\">\n          <a class=\"button-link\" href=\"/eventos/\">Ver eventos</a>\n          <a class=\"button-link\" href=\"/\">Volver al inicio</a>\n        </div>\n      </div>\n    </section>",
+            "meta": [],
+            "terms": [],
+            "featured_image": null,
+            "media": [
+                "assets/images/daniel-arella-12.jpg",
+                "assets/images/daniel-arella-02.jpg",
+                "assets/images/relatos-pioneros-ciencia-ficcion-latinoamericana-cover.jpg",
+                "assets/images/press-02.jpeg",
+                "assets/images/press-23.jpeg",
+                "assets/images/press-33.jpeg",
+                "assets/images/press-39.jpeg",
+                "assets/images/arthur-rimbaud.jpg",
+                "assets/images/franz-kafka-1.jpg",
+                "assets/images/lewis-carroll-1.jpg",
+                "assets/images/man-ray.jpg"
+            ],
+            "gallery": [
+                {
+                    "src": "assets/images/daniel-arella-12.jpg",
+                    "alt": "Retrato de Daniel Arella"
+                },
+                {
+                    "src": "assets/images/daniel-arella-02.jpg",
+                    "alt": "Retrato de Daniel Arella con gafas y bufanda"
+                },
+                {
+                    "src": "assets/images/relatos-pioneros-ciencia-ficcion-latinoamericana-cover.jpg",
+                    "alt": "Portada del libro Relatos pioneros de la ciencia ficción latinoamericana"
+                },
+                {
+                    "src": "assets/images/press-02.jpeg",
+                    "alt": "Cartel del taller Con el rayo en la sien: curso intensivo de ensayo breve"
+                },
+                {
+                    "src": "assets/images/press-23.jpeg",
+                    "alt": "Cartel de presentación en la FILBo"
+                },
+                {
+                    "src": "assets/images/press-33.jpeg",
+                    "alt": "Cartel del evento Poesía Sci-Fi"
+                },
+                {
+                    "src": "assets/images/press-39.jpeg",
+                    "alt": "Diploma mención honrosa Ida Gramcko"
+                },
+                {
+                    "src": "assets/images/arthur-rimbaud.jpg",
+                    "alt": "Dibujo de Arthur Rimbaud"
+                },
+                {
+                    "src": "assets/images/franz-kafka-1.jpg",
+                    "alt": "Dibujo de Franz Kafka"
+                },
+                {
+                    "src": "assets/images/lewis-carroll-1.jpg",
+                    "alt": "Dibujo de Lewis Carroll"
+                },
+                {
+                    "src": "assets/images/man-ray.jpg",
+                    "alt": "Dibujo de Man Ray"
+                }
+            ]
+        },
+        {
+            "key": "page:inicio",
+            "type": "page",
+            "slug": "inicio",
+            "route": "/",
+            "source": "index.html",
+            "source_hash": "f9f843a328fc9649bdc60e741edbedafdef4e4b9a73f0279d23aed4839a112b5",
+            "title": "Inicio",
+            "excerpt": "",
+            "date": "",
+            "html": "<section class=\"hero-home\" aria-labelledby=\"hero-carousel-title\">\n      <div class=\"o-container hero-carousel\" data-carousel>\n        <div class=\"hero-carousel__intro\">\n          <p class=\"hero-home__eyebrow\">Biblioteca de autor</p>\n          <h1 id=\"hero-carousel-title\">Daniel Arella</h1>\n          <p class=\"hero-home__tagline\">Cuaderno de las fulminaciones</p>\n          <p class=\"hero-home__lede\">Poesía, ensayo, narrativa, eventos y trabajo editorial reunidos en una portada de lectura y recorrido.</p>\n        </div>\n        <div class=\"hero-carousel__viewport\">\n          <button class=\"hero-carousel__arrow hero-carousel__arrow--prev\" type=\"button\" data-carousel-prev aria-label=\"Ver destacado anterior\">\n            <svg class=\"icon\" aria-hidden=\"true\">\n              <use href=\"/assets/icons/arrow-left.svg#icon\"></use>\n            </svg>\n            <span class=\"u-visually-hidden\">Anterior</span>\n          </button>\n          <article class=\"hero-slide is-active\" data-carousel-slide id=\"hero-slide-book\" aria-labelledby=\"hero-slide-book-title\">\n            <figure class=\"hero-slide__media\">\n              <img src=\"/assets/images/relatos-pioneros-ciencia-ficcion-latinoamericana-cover.jpg\" alt=\"Portada del libro Relatos pioneros de la ciencia ficción latinoamericana.\" width=\"399\" height=\"622\" fetchpriority=\"high\">\n            </figure>\n            <div class=\"hero-slide__panel\">\n              <p class=\"hero-slide__eyebrow\">Libro</p>\n              <h2 id=\"hero-slide-book-title\">Relatos pioneros de la ciencia ficción latinoamericana</h2>\n              <p class=\"hero-slide__text\">Una antología preparada por Daniel Arella que abre un recorrido crítico por las escrituras tempranas de la ciencia ficción latinoamericana.</p>\n              <div class=\"hero-slide__actions\">\n                <a class=\"button\" href=\"/book/relatos-pioneros-ciencia-ficcion-latinoamericana/\">Abrir el libro</a>\n                <a class=\"button-link\" href=\"/book/\">Ver libros</a>\n              </div>\n            </div>\n          </article>\n          <article class=\"hero-slide\" data-carousel-slide id=\"hero-slide-event\" aria-labelledby=\"hero-slide-event-title\" hidden>\n            <figure class=\"hero-slide__media\">\n              <img src=\"/assets/images/press-33.jpeg\" alt=\"Cartel del evento Poesía Sci-Fi.\" width=\"640\" height=\"360\" loading=\"lazy\">\n            </figure>\n            <div class=\"hero-slide__panel\">\n              <p class=\"hero-slide__eyebrow\">Evento</p>\n              <h2 id=\"hero-slide-event-title\">Poesía Sci-Fi</h2>\n              <p class=\"hero-slide__text\">Lectura y conversación literaria con Daniel Arella, celebrada el 29 de septiembre de 2024.</p>\n              <div class=\"hero-slide__actions\">\n                <a class=\"button\" href=\"/eventos/poesia-sci-fi/\">Abrir evento</a>\n                <a class=\"button-link\" href=\"/eventos/\">Ver eventos</a>\n              </div>\n            </div>\n          </article>\n          <article class=\"hero-slide\" data-carousel-slide id=\"hero-slide-article\" aria-labelledby=\"hero-slide-article-title\" hidden>\n            <figure class=\"hero-slide__media\">\n              <img src=\"/assets/images/daniel-arella-02.jpg\" alt=\"Retrato de Daniel Arella para el artículo Desde el inframundo del lenguaje.\" width=\"384\" height=\"512\" loading=\"lazy\">\n            </figure>\n            <div class=\"hero-slide__panel\">\n              <p class=\"hero-slide__eyebrow\">Artículo</p>\n              <h2 id=\"hero-slide-article-title\">Desde el inframundo del lenguaje</h2>\n              <p class=\"hero-slide__text\">Ensayo con mención honrosa sobre la obra de Ida Gramcko.</p>\n              <div class=\"hero-slide__actions\">\n                <a class=\"button\" href=\"/blog/desde-el-inframundo-del-lenguaje/\">Leer el artículo</a>\n                <a class=\"button-link\" href=\"/blog/\">Abrir blog</a>\n              </div>\n            </div>\n          </article>\n          <article class=\"hero-slide\" data-carousel-slide id=\"hero-slide-services\" aria-labelledby=\"hero-slide-services-title\" hidden>\n            <figure class=\"hero-slide__media\">\n              <img src=\"/assets/images/daniel-arella-14.jpeg\" alt=\"Daniel Arella frente a una biblioteca, en una imagen asociada a sus servicios editoriales.\" width=\"1600\" height=\"900\" loading=\"lazy\">\n            </figure>\n            <div class=\"hero-slide__panel\">\n              <p class=\"hero-slide__eyebrow\">Servicios editoriales</p>\n              <h2 id=\"hero-slide-services-title\">Edición, corrección y lectura crítica</h2>\n              <p class=\"hero-slide__text\">Edición, corrección y lectura crítica de manuscritos con atención personalizada para cada proyecto.</p>\n              <div class=\"hero-slide__actions\">\n                <a class=\"button\" href=\"/servicios-editoriales/\">Abrir servicios</a>\n                <a class=\"button-link\" href=\"/contacto/\">Solicitar información</a>\n              </div>\n            </div>\n          </article>\n          <button class=\"hero-carousel__arrow hero-carousel__arrow--next\" type=\"button\" data-carousel-next aria-label=\"Ver siguiente destacado\">\n            <span class=\"u-visually-hidden\">Siguiente</span>\n            <svg class=\"icon\" aria-hidden=\"true\">\n              <use href=\"/assets/icons/arrow-right.svg#icon\"></use>\n            </svg>\n          </button>\n        </div>\n      </div>\n    </section>\n    <section class=\"section-panel\">\n      <div class=\"o-container\">\n        <div class=\"section-heading\">\n          <p class=\"section-heading__eyebrow\">Selección editorial</p>\n          <h2 class=\"section-heading__title\">\n            <svg class=\"icon-large\" aria-hidden=\"true\">\n              <use href=\"/assets/icons/book.svg#icon\"></use>\n            </svg>\n            Recomendaciones\n          </h2>\n        </div>\n        <div class=\"card-grid card-grid--compact\">\n          <article class=\"card card--featured\">\n            <img class=\"card__cover\" src=\"/assets/images/arthur-rimbaud.jpg\" alt=\"Ilustración de Arthur Rimbaud, referencia literaria.\" width=\"400\" height=\"541\" loading=\"lazy\">\n            <div class=\"card__body\">\n              <p class=\"card__meta\">Poema destacado</p>\n              <h3 class=\"card__title\">Rostro de nadie</h3>\n              <p class=\"card__excerpt\">Poema incluido en la selección de Archivo Venezuela 2024 y también presente en el libro del mismo nombre.</p>\n              <div class=\"card__actions\">\n                <a class=\"button\" href=\"/poem/rostro-de-nadie/\">Leer el poema</a>\n              </div>\n            </div>\n          </article>\n          <article class=\"card card--featured\">\n            <img class=\"card__cover card__cover--book\" src=\"/assets/images/relatos-pioneros-ciencia-ficcion-latinoamericana-cover.jpg\" alt=\"Portada del libro Relatos pioneros de la ciencia ficción latinoamericana.\" width=\"399\" height=\"622\" loading=\"lazy\">\n            <div class=\"card__body\">\n              <p class=\"card__meta\">Antología y crítica</p>\n              <h3 class=\"card__title\">Relatos pioneros de la ciencia ficción latinoamericana</h3>\n              <p class=\"card__excerpt\">Selección y prólogo de Daniel Arella en una antología sobre la ciencia ficción latinoamericana temprana.</p>\n              <div class=\"card__actions\">\n                <a class=\"button\" href=\"/book/relatos-pioneros-ciencia-ficcion-latinoamericana/\">Abrir el libro</a>\n              </div>\n            </div>\n          </article>\n          <article class=\"card card--featured\">\n            <img class=\"card__cover card__cover--portrait\" src=\"/assets/images/daniel-arella-02.jpg\" alt=\"Retrato de Daniel Arella con gafas y bufanda.\" width=\"384\" height=\"512\" loading=\"lazy\">\n            <div class=\"card__body\">\n              <p class=\"card__meta\">Sobre el autor</p>\n              <h3 class=\"card__title\">Trayectoria, premios y trabajo editorial</h3>\n              <p class=\"card__excerpt\">Biografía, formación, premios y participación en revistas, congresos y talleres.</p>\n              <div class=\"card__actions\">\n                <a class=\"button\" href=\"/sobre-el-autor/\">Abrir perfil</a>\n                <a class=\"button-link\" href=\"/servicios-editoriales/\">Servicios editoriales</a>\n              </div>\n            </div>\n          </article>\n        </div>\n      </div>\n    </section>\n    <section class=\"section-panel\">\n      <div class=\"o-container\">\n        <div class=\"section-heading\">\n          <p class=\"section-heading__eyebrow\">Artículos recientes</p>\n          <h2 class=\"section-heading__title\">Blog</h2>\n        </div>\n        <ul class=\"card-grid card-grid--compact\" role=\"list\">\n          <li>\n            <article class=\"card\">\n              <a class=\"card__link\" href=\"/blog/desde-el-inframundo-del-lenguaje/\">\n                <img class=\"card__cover card__cover--portrait\" src=\"/assets/images/daniel-arella-02.jpg\" alt=\"Retrato de Daniel Arella.\" width=\"384\" height=\"512\" loading=\"lazy\">\n                <div class=\"card__body\">\n                  <p class=\"card__meta\">Ensayo · 2024</p>\n                  <h3 class=\"card__title\">Desde el inframundo del lenguaje</h3>\n                  <p class=\"card__excerpt\">Mención honrosa en el I Premio de Ensayo sobre la obra de Ida Gramcko. Reflexión sobre el lenguaje y la escritura.</p>\n                </div>\n              </a>\n            </article>\n          </li>\n          <li>\n            <article class=\"card\">\n              <a class=\"card__link\" href=\"/blog/ciencia-ficcion-latinoamericana/\">\n                <img class=\"card__cover card__cover--book\" src=\"/assets/images/relatos-pioneros-ciencia-ficcion-latinoamericana-cover.jpg\" alt=\"Portada de Relatos pioneros de la ciencia ficción latinoamericana.\" width=\"399\" height=\"622\" loading=\"lazy\">\n                <div class=\"card__body\">\n                  <p class=\"card__meta\">Nota editorial · 2015</p>\n                  <h3 class=\"card__title\">La ciencia ficción latinoamericana antes de Asimov</h3>\n                  <p class=\"card__excerpt\">En Latinoamérica se escribía ciencia ficción antes de que Asimov pensara en escribir su Fundación. Fragmento del prólogo a la antología.</p>\n                </div>\n              </a>\n            </article>\n          </li>\n        </ul>\n        <div class=\"button-row\">\n          <a class=\"button-link\" href=\"/blog/\">Ver todo el blog</a>\n        </div>\n      </div>\n    </section>\n    <section class=\"section-panel\">\n      <div class=\"o-container\">\n        <div class=\"section-heading\">\n          <p class=\"section-heading__eyebrow\">Notas y referencias</p>\n          <h2 class=\"section-heading__title\">Prensa</h2>\n        </div>\n        <ul class=\"card-grid card-grid--compact\" role=\"list\">\n          <li>\n            <article class=\"card\">\n              <p class=\"card__meta\">Bordes</p>\n              <h3 class=\"card__title\">Bordes: Revista de Estudios Culturales</h3>\n              <p class=\"card__excerpt\">Referencia editorial externa sobre <em>Relatos pioneros de la ciencia ficción latinoamericana</em>.</p>\n              <div class=\"card__actions\">\n                <a class=\"button-link\" href=\"http://erevistas.saber.ula.ve/index.php/bordes/article/view/8026/7976\" target=\"_blank\" rel=\"noopener noreferrer\">Abrir sitio</a>\n              </div>\n            </article>\n          </li>\n          <li>\n            <article class=\"card\">\n              <p class=\"card__meta\">Revista Cosmocápsula</p>\n              <h3 class=\"card__title\">Nota sobre Relatos pioneros</h3>\n              <p class=\"card__excerpt\">Nota sobre <em>Relatos pioneros de la ciencia ficción latinoamericana</em> en Cosmocápsula.</p>\n              <div class=\"card__actions\">\n                <a class=\"button-link\" href=\"https://cosmocapsula.wordpress.com/2015/11/10/relatos-pioneros-de-la-ciencia-ficcion-latinoamericana/\" target=\"_blank\" rel=\"noopener noreferrer\">Abrir sitio</a>\n              </div>\n            </article>\n          </li>\n          <li>\n            <article class=\"card\">\n              <p class=\"card__meta\">Alba Ciudad 96.3 FM · 2016</p>\n              <h3 class=\"card__title\">Filven Mérida 2016 proyecta obras literarias de escritores nacionales e internacionales</h3>\n              <p class=\"card__excerpt\">Noticia de Alba Ciudad 96.3 FM sobre la Filven Mérida 2016, con mención a Daniel Arella.</p>\n              <div class=\"card__actions\">\n                <a class=\"button-link\" href=\"https://albaciudad.org/2016/05/filven-merida-2016-proyecta-obras-literarias-de-escritores-nacionales-e-internacionales/\" target=\"_blank\" rel=\"noopener noreferrer\">Abrir sitio</a>\n              </div>\n            </article>\n          </li>\n        </ul>\n        <div class=\"button-row\">\n          <a class=\"button-link\" href=\"/prensa/\">Ver toda la prensa</a>\n        </div>\n      </div>\n    </section>\n    <section class=\"section-panel\">\n      <div class=\"o-container o-sidebar\">\n        <div class=\"o-stack\">\n          <div class=\"section-heading\">\n            <p class=\"section-heading__eyebrow\">Archivo</p>\n            <h2 class=\"section-heading__title\">\n              <svg class=\"icon-large\" aria-hidden=\"true\">\n                <use href=\"/assets/icons/archive.svg#icon\"></use>\n              </svg>\n              La obra como biblioteca\n            </h2>\n          </div>\n          <p class=\"u-max-readable\">Una biblioteca de libros, poemas, artículos, eventos, prensa y recorridos temáticos por la obra de Daniel Arella.</p>\n          <div class=\"button-row\">\n            <a class=\"button\" href=\"/archivo/\">Explorar archivo</a>\n            <a class=\"button-link\" href=\"/poem/\">Poemas</a>\n            <a class=\"button-link\" href=\"/book/\">Libros</a>\n            <a class=\"button-link\" href=\"/eventos/\">Eventos</a>\n            <a class=\"button-link\" href=\"/prensa/\">Prensa</a>\n            <a class=\"button-link\" href=\"/sobre-el-autor/\">Sobre el autor</a>\n            <a class=\"button-link\" href=\"/correspondencia/\">Recibir nuevos textos</a>\n          </div>\n        </div>\n        <aside class=\"quote-panel quote-panel--with-image\">\n          <svg class=\"icon-quote\" aria-hidden=\"true\">\n            <use href=\"/assets/icons/quote.svg#icon\"></use>\n          </svg>\n          <figure class=\"quote-panel__figure\">\n            <img src=\"/assets/images/franz-kafka-1.jpg\" alt=\"Dibujo de Franz Kafka.\" width=\"320\" height=\"433\" loading=\"lazy\">\n          </figure>\n          <p>“Poeta, ensayista, narrador y editor.”</p>\n        </aside>\n      </div>\n    </section>",
+            "meta": [],
+            "terms": [],
+            "featured_image": null,
+            "media": [
+                "assets/images/relatos-pioneros-ciencia-ficcion-latinoamericana-cover.jpg",
+                "assets/images/press-33.jpeg",
+                "assets/images/daniel-arella-02.jpg",
+                "assets/images/daniel-arella-14.jpeg",
+                "assets/images/arthur-rimbaud.jpg",
+                "assets/images/franz-kafka-1.jpg"
+            ]
+        },
+        {
+            "key": "page:multimedia",
+            "type": "page",
+            "slug": "multimedia",
+            "route": "/multimedia/",
+            "source": "multimedia/index.html",
+            "source_hash": "db2e8558b9bc6fd191b4931f6d24e1c392a0c4db6dc421badb754b6ad66fff67",
+            "title": "Videos, audios y reels",
+            "excerpt": "",
+            "date": "",
+            "html": "<section class=\"archive-intro\">\n      <div class=\"o-container\">\n        <p class=\"content-kicker\">Archivo audiovisual</p>\n        <h1 class=\"archive-intro__title\">\n          <svg class=\"archive-intro__icon icon-large\" aria-hidden=\"true\">\n            <use href=\"/assets/icons/video.svg#icon\"></use>\n          </svg>\n          Videos, audios y reels\n        </h1>\n        <p class=\"archive-intro__desc u-max-readable\">Poemas leídos, conferencias, piezas sonoras y piezas breves de video.</p>\n      </div>\n    </section>\n    <div class=\"multimedia-layout o-container\">\n      <div class=\"multimedia-layout__main\">\n        <section id=\"videos\" class=\"section-panel\">\n          <div class=\"section-heading\">\n            <p class=\"section-heading__eyebrow\">Videoteca</p>\n            <h2>Videos</h2>\n          </div>\n          <div class=\"media-grid media-grid--video media-grid--paged\" data-media-grid>\n            <article class=\"media-card media-card--video\">\n              <div class=\"media-card__embed\">\n                <iframe src=\"https://www.youtube-nocookie.com/embed/sv6NjG2DJJY\" title=\"Daniel Arella lee La Puerta Oculta del Sol\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen loading=\"lazy\" width=\"560\" height=\"315\"></iframe>\n              </div>\n              <div class=\"media-card__body\">\n                <p class=\"media-card__meta\">Videopoesía · 2016</p>\n                <h3 class=\"media-card__title\">La Puerta Oculta del Sol</h3>\n                <p class=\"media-card__excerpt\">Lectura de Daniel Arella en el XVI Festival Internacional de Poesía de Cali.</p>\n                <div class=\"card__actions\">\n                  <a class=\"button-link\" href=\"/poem/la-puerta-oculta-del-sol/\">Leer el poema</a>\n                </div>\n              </div>\n            </article>\n            <article class=\"media-card media-card--video\">\n              <div class=\"media-card__embed\">\n                <iframe src=\"https://www.youtube.com/embed/SS0S-qBW4tY\" title=\"Presentación de Relatos pioneros de la ciencia ficción latinoamericana — FILBo 2023\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen width=\"560\" height=\"315\"></iframe>\n              </div>\n              <div class=\"media-card__body\">\n                <p class=\"media-card__meta\">FILBo 2023</p>\n                <h3 class=\"media-card__title\">Presentación de «Relatos pioneros de la ciencia ficción latinoamericana»</h3>\n                <p class=\"media-card__excerpt\">Presentación del libro en la Feria Internacional del Libro de Bogotá.</p>\n              </div>\n            </article>\n            <article class=\"media-card media-card--video\">\n              <div class=\"media-card__embed\">\n                <iframe src=\"https://www.youtube.com/embed/xt0sSEPsGmc\" title=\"Encuentro con Daniel Arella\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen width=\"560\" height=\"315\"></iframe>\n              </div>\n              <div class=\"media-card__body\">\n                <p class=\"media-card__meta\">Encuentro</p>\n                <h3 class=\"media-card__title\">Encuentro con Daniel Arella</h3>\n                <p class=\"media-card__excerpt\">Conversación y lectura con el autor.</p>\n              </div>\n            </article>\n            <article class=\"media-card media-card--video\">\n              <div class=\"media-card__embed\">\n                <iframe src=\"https://www.youtube.com/embed/35KW3RwO_ac\" title=\"Ciencia Ficción y Fantasía en América Latina con el Lic Daniel Arella\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen width=\"560\" height=\"315\"></iframe>\n              </div>\n              <div class=\"media-card__body\">\n                <p class=\"media-card__meta\">Conferencia</p>\n                <h3 class=\"media-card__title\">Ciencia Ficción y Fantasía en América Latina</h3>\n                <p class=\"media-card__excerpt\">Conferencia con el Lic. Daniel Arella sobre ciencia ficción y fantasía en América Latina.</p>\n              </div>\n            </article>\n          </div>\n        </section>\n        <section id=\"audios\" class=\"section-panel\">\n          <div class=\"section-heading\">\n            <p class=\"section-heading__eyebrow\">Biblioteca de audio</p>\n            <svg class=\"section-heading__icon section-heading__icon--above\" aria-hidden=\"true\">\n              <use href=\"/assets/icons/headphones.svg#icon\"></use>\n            </svg>\n            <h2>Audios</h2>\n          </div>\n          <section class=\"state-panel o-flow\">\n            <p>Todavía no hay audios publicados en esta sección.</p>\n          </section>\n        </section>\n      </div>\n      <aside id=\"reels\" class=\"reels-rail section-panel\" aria-label=\"Reels\">\n        <div class=\"reels-rail__heading\">\n          <svg class=\"reels-rail__icon icon-large\" aria-hidden=\"true\">\n            <use href=\"/assets/icons/video.svg#icon\"></use>\n          </svg>\n          <h2 class=\"reels-rail__title\">Reels</h2>\n          <p class=\"section-heading__desc\">Reels de <a href=\"https://www.instagram.com/dadaniarella/\" target=\"_blank\" rel=\"noopener noreferrer\">@dadaniarella</a> en Instagram.</p>\n        </div>\n        <div class=\"reels-rail__scroll\" tabindex=\"0\">\n          <div class=\"media-grid media-grid--reel media-grid--reel-vertical\">\n            <article class=\"media-card media-card--reel\">\n              <a class=\"media-card__cover-link\" href=\"https://www.instagram.com/p/DOgWRhCiSyrStFr3EycEacUU-3fGsvQjrUZvlg0/\" target=\"_blank\" rel=\"noopener noreferrer\">\n                <img class=\"media-card__cover\" src=\"/assets/images/daniel-arella-12.jpg\" alt=\"Reel de Daniel Arella en Instagram\" width=\"540\" height=\"960\" loading=\"lazy\">\n                <span class=\"media-card__play-icon\" aria-hidden=\"true\"></span>\n              </a>\n              <div class=\"media-card__body\">\n                <p class=\"media-card__meta\">Reel</p>\n                <h3 class=\"media-card__title\">Ver en Instagram</h3>\n                <p class=\"media-card__excerpt\">Abre el reel en Instagram para ver el video.</p>\n              </div>\n            </article>\n            <article class=\"media-card media-card--reel\">\n              <a class=\"media-card__cover-link\" href=\"https://www.instagram.com/reel/CwppDkpuxUVbfy8QtPvC5L-9hoxLbLRvcq1BxE0/\" target=\"_blank\" rel=\"noopener noreferrer\">\n                <img class=\"media-card__cover\" src=\"/assets/images/press-33.jpeg\" alt=\"Reel de Daniel Arella en Instagram\" width=\"640\" height=\"360\" loading=\"lazy\">\n                <span class=\"media-card__play-icon\" aria-hidden=\"true\"></span>\n              </a>\n              <div class=\"media-card__body\">\n                <p class=\"media-card__meta\">Reel</p>\n                <h3 class=\"media-card__title\">Ver en Instagram</h3>\n                <p class=\"media-card__excerpt\">Abre el reel en Instagram para ver el video.</p>\n              </div>\n            </article>\n            <article class=\"media-card media-card--reel\">\n              <a class=\"media-card__cover-link\" href=\"https://www.instagram.com/reel/DCWbWKXN58zaZa_LzXUyM5oeou4dUHvhCYCIv00/\" target=\"_blank\" rel=\"noopener noreferrer\">\n                <img class=\"media-card__cover\" src=\"/assets/images/press-23.jpeg\" alt=\"Reel de Daniel Arella en Instagram\" width=\"540\" height=\"675\" loading=\"lazy\">\n                <span class=\"media-card__play-icon\" aria-hidden=\"true\"></span>\n              </a>\n              <div class=\"media-card__body\">\n                <p class=\"media-card__meta\">Reel</p>\n                <h3 class=\"media-card__title\">Ver en Instagram</h3>\n                <p class=\"media-card__excerpt\">Abre el reel en Instagram para ver el video.</p>\n              </div>\n            </article>\n          </div>\n        </div>\n        <div class=\"reels-rail__footer\">\n          <a class=\"button-link\" href=\"https://www.instagram.com/dadaniarella/\" target=\"_blank\" rel=\"noopener noreferrer\">Ver perfil @dadaniarella</a>\n        </div>\n      </aside>\n    </div>\n    <section class=\"section-panel\">\n      <div class=\"o-container\">\n        <div class=\"button-row\">\n          <a class=\"button-link\" href=\"/archivo/\">Explorar archivo</a>\n          <a class=\"button-link\" href=\"/\">Volver al inicio</a>\n        </div>\n      </div>\n    </section>",
+            "meta": [],
+            "terms": [],
+            "featured_image": null,
+            "media": [
+                "assets/images/daniel-arella-12.jpg",
+                "assets/images/press-33.jpeg",
+                "assets/images/press-23.jpeg"
+            ]
+        },
+        {
+            "key": "poem:carta-abierta-de-despedida-a-la-poesia",
+            "type": "poem",
+            "slug": "carta-abierta-de-despedida-a-la-poesia",
+            "route": "/poem/carta-abierta-de-despedida-a-la-poesia/",
+            "source": "poem/carta-abierta-de-despedida-a-la-poesia.html",
+            "source_hash": "1a7185ccce06c2ece22af4bd3d0ae18ffa20ea839ccc7c5c6ea827bd743ef83e",
+            "title": "Carta abierta de despedida a la poesía",
+            "excerpt": "Poema extenso en el que la lentitud, la pérdida y la intemperie se convierten en forma de lectura.",
+            "date": "",
+            "html": "<div class=\"content-body content-body--reading content-body--poem o-flow\">\n      <p>Desde que usted se fue camino más lento</p>\n      <p>Lo supe cuando una niña caminando a mi lado<br>me alcanzó y me miró como diciendo que ella era más rápida</p>\n      <p>Cada paso que doy es un sonido seco que ocurre en otro lugar<br>y de pronto descubro que es el eco<br>y entro en cuenta que nunca he movido un pie</p>\n      <p>Desde que usted se fue leo más lento</p>\n      <p>Cualquier insecto es una explicación<br>y ahora ya no leo ni escribo<br>como el mendigo que piensa que el mundo es su mano</p>\n      <p>Recojo cosas de la calle para salvarme:<br>semillas, lazos, plumas, botones, piedras, frascos, gomas, balines, barajas.<br>Intuyo que son poemas insustituibles que traduce el azar.</p>\n      <p>Desde que te fuiste soy más lento, como caracolado por tu adiós:<br>cada letra una hora<br>cada palabra un día<br>cada semana un verso<br>de este poema último<br>lento<br>casi inmóvil<br>que te espera<br>sin morir</p>\n      </div>",
+            "meta": [],
+            "terms": [],
+            "featured_image": null,
+            "media": []
+        },
+        {
+            "key": "poem:la-puerta-oculta-del-sol",
+            "type": "poem",
+            "slug": "la-puerta-oculta-del-sol",
+            "route": "/poem/la-puerta-oculta-del-sol/",
+            "source": "poem/la-puerta-oculta-del-sol.html",
+            "source_hash": "4e6415a66d299a30460ab8c393c7d9560cd27844537aa331f32be19c236dba02",
+            "title": "La Puerta Oculta del Sol",
+            "excerpt": "Poema sobre el lenguaje, la memoria y una presencia que emerge desde el fondo de las máscaras.",
+            "date": "2016-08-29",
+            "html": "<div class=\"content-body content-body--reading content-body--poem o-flow\">\n        <p>Véala sorteando sobre la línea descalza que desnuda la calle<br>Viene carcomiendo la distancia entre el humo y la ventana roja por la espera<br>No se detiene / empuja los destellos de la puerta contra mi carne venerada<br>No termina de encender los pasos inventados de la lluvia que desmayo<br>Allí embiste el furor de sus abejas nacidas por la imperfección de mi ternura<br>Mi ternura cicatriz de palabra detenida en el beso bajo los pinos oscuros<br>Regresas del fin con el girasol de la muerte manchando el espacio que mis ojos consuelan<br>Ven, que la visita ausentó la casa dentro del viento / no hay nadie que se acueste sobre las puertas</p>\n        <p>Mi imaginación es el parto de la oscuridad del sonido<br>A mí las palabras me las dibuja la sangre de la luz<br>A mí las palabras me las dibuja la sangre de la luz que resucita<br>No las invoco, perfecciono la penumbra con el filo de la piel en su última desidia<br>Escribí desde pequeño porque no me veía con el silencio delante de los otros<br>Delante de los otros atravesados por sus silencios me permití no tener corazón<br>Pero ella llegaba del fondo de las máscaras a reclamar mi rostro para que gritara su desnudez</p>\n        <p>Mil personas en mi mano me guiaron por los mapas de las cruces, tomé el sol oculto de los dados<br>Agarré el orgullo por su cuerpo y lo vacié de monedas gigantes; mírenla: allí está mi país, cagado por las sedas, sediento de orugas, reclamado por el día que sustituye sin piedad, el día entre los nudillos de las piedras, las piedras que sostienen las puertas<br>Para que no entre ella desde la esquina pesada de los párpados<br>Asomada por el autobús sosteniendo mi nombre como un paraguas<br>Sosteniendo mi sed entre sus piernas como un animal presentido, tremendo para arder</p>\n        <p>Véala, véala sorteando sobre la línea descalza que desnuda la calle<br>Una sola duda para lavar las heridas, para reventar<br>y ese chorro de lenguaje amanecido porque no importa tanta muerte para mí que sufro como si el sufrimiento fuera el invento más hermoso de la natación</p>\n        <p>Hablo porque sé amanecer mañana dentro de lo invisible.<br>Caminando a tres pies ahíto, como el maniquí de los compulsos, los que arremeten contra todos los imperdonables<br>La línea de la luna desenvainando trámites ilesos.<br>No hay garantía, sugerir los vientos aleccionadores de la pregunta, morder la sangre congelada de los escarmientos<br>El odio me visitó temprano, alto, vertical entre las puertas<br>De espaldas coincidió con la metamorfosis del ángel en el péndulo<br>volveremos a ser nosotros los que han cantado, los que cantaron bajo las olas, bajo las cárdenas<br>De ella en ella habitará la contracorriente de los sentidos fundiéndose en el amor puro de saberte así<br>Al fondo de las máscaras de las personas del mundo un grito cede maldiciendo a los que vienen<br>Tú te acercas arrastrándote desde el fin como una cosa desaparecida que confiesa<br>al nuevo ayer que golpea la cabeza<br>Y permite el perdón / silencio blanco el perdón / silencio negro el perdón / perdón de quién la altura<br>De donde caes amaneciendo<br>sobre las piedras toda tu desnudez</p>\n        <p>Hablo porque sé, mañana amaneceré dentro de lo invisible<br>Y no me hallaré por ningún lado</p>\n        <p>Me buscarás siempre en cada línea que desnuda la calle.</p>\n      </div>\n      <section class=\"content-panel o-stack\" aria-labelledby=\"poem-video-heading\">\n        <div>\n          <h2 id=\"poem-video-heading\">Ver la lectura</h2>\n          <p>Daniel Arella lee el poema durante el recital de videopoesía <em>El mundo a través de la pantalla</em>, realizado en el XVI Festival Internacional de Poesía de Cali.</p>\n        </div>\n        <div class=\"media-card__embed\">\n          <iframe src=\"https://www.youtube-nocookie.com/embed/sv6NjG2DJJY\" title=\"Daniel Arella lee La Puerta Oculta del Sol\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen loading=\"lazy\" width=\"560\" height=\"315\"></iframe>\n        </div>\n        <div class=\"button-row\">\n          <a class=\"button-link\" href=\"https://www.youtube.com/watch?v=sv6NjG2DJJY\" target=\"_blank\" rel=\"noopener noreferrer\">Ver en YouTube<span class=\"u-visually-hidden\"> (abre en nueva pestaña)</span></a>\n        </div>\n      </section>\n      <aside class=\"content-panel\">\n        <p>Este poema hizo parte del recital de videopoesía <em>El mundo a través de la pantalla</em>, en el marco del XVI Festival Internacional de Poesía de Cali.</p>\n      </aside>",
+            "meta": [],
+            "terms": [],
+            "featured_image": null,
+            "media": []
+        },
+        {
+            "key": "poem:rostro-de-nadie",
+            "type": "poem",
+            "slug": "rostro-de-nadie",
+            "route": "/poem/rostro-de-nadie/",
+            "source": "poem/rostro-de-nadie.html",
+            "source_hash": "59bb4ad525a8ffa7c6db0799f004345dce5b8d2d625e3020db9e64549d75b165",
+            "title": "Rostro de nadie",
+            "excerpt": "Poema incluido en la selección publicada por Círculo de Poesía y relacionado con el libro homónimo disponible en PDF.",
+            "date": "",
+            "html": "<div class=\"content-body content-body--reading content-body--poem o-flow\">\n      <p>Escribir poemas es dar la cara<br>pero un poema no es todavía un rostro<br>Y si es verdad que al loco lo traiciona el rostro<br>al poema lo traiciona la cara<br>y al loco lo traiciona el poema<br>y el poema los traiciona a todos</p>\n      <p>El poema es cara o cara, no hay azar, eso es todo<br>Cada arruga de ese rostro es un verso de ese poema<br>Cada cicatriz de ese rostro en un verso de ese poema<br>Cada marca de dolor de ese rostro es un verso de ese poema<br>Cada cortada de ese rostro es un verso de este poema</p>\n      <p>La nada no es la resignación perfecta<br>La nada es la perfecta responsabilidad<br>Nada de blanca ceniza<br>nube de amor sin soledad<br>perdida en la miel<br>es luz anterior a la luz<br>no es ausencia<br>una colmena de relámpagos<br>un cielo hecho de tierra<br>es el espíritu que se hizo cuerpo y memoria para esperarte</p>\n      </div>\n      <aside class=\"content-panel\">\n        <p>Publicado en <em>Archivo Venezuela</em> por Círculo de Poesía en 2024.</p>\n      </aside>",
+            "meta": [],
+            "terms": [],
+            "featured_image": null,
+            "media": []
+        },
+        {
+            "key": "page:prensa",
+            "type": "page",
+            "slug": "prensa",
+            "route": "/prensa/",
+            "source": "prensa/index.html",
+            "source_hash": "d468981baba2b31398623c795259507ee34b6181d6246400f397e530f969b402",
+            "title": "Prensa",
+            "excerpt": "",
+            "date": "",
+            "html": "<div class=\"o-container o-stack\">\n      <div class=\"section-heading\">\n        <p class=\"section-heading__eyebrow\">Prensa</p>\n        <h1>Prensa</h1>\n      </div>\n      <div class=\"card-grid card-grid--archive\">\n        <article class=\"card\">\n          <p class=\"card__meta\">Bordes</p>\n          <h2 class=\"card__title\">Bordes: Revista de Estudios Culturales</h2>\n          <p class=\"card__excerpt\">Referencia editorial externa sobre <em>Relatos pioneros de la ciencia ficción latinoamericana</em>.</p>\n          <div class=\"card__actions\">\n            <a class=\"button-link\" href=\"http://erevistas.saber.ula.ve/index.php/bordes/article/view/8026/7976\" target=\"_blank\" rel=\"noopener noreferrer\">Abrir sitio</a>\n          </div>\n        </article>\n        <article class=\"card\">\n          <p class=\"card__meta\">Revista Cosmocápsula</p>\n          <h2 class=\"card__title\">Nota sobre Relatos pioneros</h2>\n          <p class=\"card__excerpt\">Nota sobre <em>Relatos pioneros de la ciencia ficción latinoamericana</em> en Cosmocápsula.</p>\n          <div class=\"card__actions\">\n            <a class=\"button-link\" href=\"https://cosmocapsula.wordpress.com/2015/11/10/relatos-pioneros-de-la-ciencia-ficcion-latinoamericana/\" target=\"_blank\" rel=\"noopener noreferrer\">Abrir sitio</a>\n          </div>\n        </article>\n        <article class=\"card\">\n          <p class=\"card__meta\">Alba Ciudad 96.3 FM · 2016</p>\n          <h2 class=\"card__title\">Filven Mérida 2016 proyecta obras literarias de escritores nacionales e internacionales</h2>\n          <p class=\"card__excerpt\">Noticia de Alba Ciudad 96.3 FM sobre la Filven Mérida 2016, con mención a Daniel Arella.</p>\n          <div class=\"card__actions\">\n            <a class=\"button-link\" href=\"https://albaciudad.org/2016/05/filven-merida-2016-proyecta-obras-literarias-de-escritores-nacionales-e-internacionales/\" target=\"_blank\" rel=\"noopener noreferrer\">Abrir sitio</a>\n          </div>\n        </article>\n      </div>\n    </div>",
+            "meta": [],
+            "terms": [],
+            "featured_image": null,
+            "media": []
+        },
+        {
+            "key": "page:servicios-editoriales",
+            "type": "page",
+            "slug": "servicios-editoriales",
+            "route": "/servicios-editoriales/",
+            "source": "servicios-editoriales/index.html",
+            "source_hash": "f03d4b8a193d2f524b22e0a33258abcdf742db2b35449b5075b527d67a94137a",
+            "title": "Servicios editoriales",
+            "excerpt": "",
+            "date": "",
+            "html": "<div class=\"o-container o-sidebar\">\n      <article class=\"o-flow\">\n        <p class=\"content-kicker\">Servicios editoriales</p>\n        <h1>Edición, corrección y lectura crítica de manuscritos.</h1>\n        <p>Este espacio reúne una forma de trabajo ligada a la lectura atenta, la claridad del texto y el acompañamiento editorial de proyectos en proceso.</p>\n        <p>Los servicios no se presentan como paquetes cerrados ni con tarifas públicas. Cada consulta parte del manuscrito, del momento en que se encuentra y del tipo de trabajo que necesita.</p>\n        <div class=\"content-panel o-flow\">\n          <h2>Servicios</h2>\n          <p><strong>Edición literaria.</strong> Trabajo de estructura, ritmo, enfoque, consistencia de voz y construcción general del manuscrito.</p>\n          <p><strong>Corrección de estilo.</strong> Revisión de sintaxis, puntuación, precisión verbal y legibilidad sin borrar la voz del texto.</p>\n          <p><strong>Lectura crítica.</strong> Devolución argumentada sobre fortalezas, problemas y posibilidades de desarrollo de una obra.</p>\n          <p><strong>Acompañamiento de manuscritos.</strong> Seguimiento por etapas para libros de poesía, ensayo, narrativa o proyectos híbridos.</p>\n        </div>\n        <div class=\"content-panel o-flow\">\n          <h2>Para quién está dirigido</h2>\n          <p>Para autores, investigadores, lectores, editores o equipos que necesiten una lectura exigente y una intervención editorial sobria, sin sobreactuación promocional ni recetas prefabricadas.</p>\n        </div>\n      </article>\n      <aside class=\"content-panel o-stack\">\n        <div class=\"button-row\">\n          <a class=\"button\" href=\"/contacto/\">Solicitar información</a>\n          <a class=\"button-link\" href=\"/sobre-el-autor/\">Sobre el autor</a>\n        </div>\n        <div>\n          <h2>Trayectoria</h2>\n          <p class=\"content-meta\">Poeta, ensayista, narrador y editor.</p>\n          <p class=\"content-meta\">Trabajo en poesía, ensayo, crítica literaria y ciencia ficción latinoamericana.</p>\n          <p class=\"content-meta\">Experiencia en edición, lectura crítica, talleres y acompañamiento de procesos de escritura.</p>\n        </div>\n        <div>\n          <h2>Modo de contacto</h2>\n          <p class=\"content-meta\">La consulta se canaliza desde la página de contacto.</p>\n          <p class=\"content-meta\">Puedes escribir indicando tipo de manuscrito, estado del proyecto y necesidad principal.</p>\n        </div>      </aside>\n    </div>",
+            "meta": [],
+            "terms": [],
+            "featured_image": null,
+            "media": []
+        },
+        {
+            "key": "page:sitemap",
+            "type": "page",
+            "slug": "sitemap",
+            "route": "/sitemap/",
+            "source": "sitemap.html",
+            "source_hash": "dea0951b29e739a3a096f6c0d532e8412ca8709e41b911bcbcf11b250f41ef8a",
+            "title": "Mapa del sitio",
+            "excerpt": "",
+            "date": "",
+            "html": "<section class=\"archive-intro\">\n      <div class=\"o-container\">\n        <p class=\"content-kicker\">Orientación</p>\n        <h1>Mapa del sitio</h1>\n        <p class=\"u-max-readable\">Todas las secciones del sitio, agrupadas por función editorial.</p>\n      </div>\n    </section>\n    <section class=\"section-panel\">\n      <div class=\"o-container\">\n        <div class=\"sitemap-grid\">\n          <div class=\"sitemap-group\">\n            <h2 class=\"sitemap-group__title\">Obra</h2>\n            <ul class=\"sitemap-group__list\">\n              <li><a href=\"/archivo/\">Archivo general</a></li>\n              <li><a href=\"/poem/\">Poemas</a></li>\n              <li><a href=\"/book/\">Libros</a></li>\n              <li><a href=\"/essay/\">Ensayos</a></li>\n              <li><a href=\"/story/\">Relatos</a></li>\n              <li><a href=\"/blog/\">Blog</a></li>\n            </ul>\n          </div>\n          <div class=\"sitemap-group\">\n            <h2 class=\"sitemap-group__title\">Recorridos del archivo</h2>\n            <ul class=\"sitemap-group__list\">\n              <li><a href=\"/tema/ciencia-ficcion/\">Tema: ciencia ficción</a></li>\n              <li><a href=\"/tema/ajedrez/\">Tema: ajedrez</a></li>\n              <li><a href=\"/tema/memoria/\">Tema: memoria</a></li>\n              <li><a href=\"/periodo/2015-2018/\">Periodo 2015–2018</a></li>\n              <li><a href=\"/periodo/2019-2024/\">Periodo 2019–2024</a></li>\n              <li><a href=\"/periodo/2020-2023/\">Periodo 2020–2023</a></li>\n              <li><a href=\"/periodo/2020/\">Periodo 2020</a></li>\n              <li><a href=\"/periodo/2024/\">Periodo 2024</a></li>\n              <li><a href=\"/forma/poema-en-prosa/\">Forma: poema en prosa</a></li>\n            </ul>\n          </div>\n          <div class=\"sitemap-group\">\n            <h2 class=\"sitemap-group__title\">Autor y actividad</h2>\n            <ul class=\"sitemap-group__list\">\n              <li><a href=\"/sobre-el-autor/\">Sobre el autor</a></li>\n              <li><a href=\"/talleres/\">Talleres</a></li>\n              <li><a href=\"/eventos/\">Eventos</a></li>\n              <li><a href=\"/servicios-editoriales/\">Servicios editoriales</a></li>\n            </ul>\n          </div>\n          <div class=\"sitemap-group\">\n            <h2 class=\"sitemap-group__title\">Multimedia</h2>\n            <ul class=\"sitemap-group__list\">\n              <li><a href=\"/galeria/\">Galería</a></li>\n              <li><a href=\"/multimedia/\">Videos y audios</a></li>\n            </ul>\n          </div>\n          <div class=\"sitemap-group\">\n            <h2 class=\"sitemap-group__title\">Referencias</h2>\n            <ul class=\"sitemap-group__list\">\n              <li><a href=\"/prensa/\">Prensa</a></li>\n              <li><a href=\"/derechos/\">Derechos y permisos</a></li>\n            </ul>\n          </div>\n          <div class=\"sitemap-group\">\n            <h2 class=\"sitemap-group__title\">Correspondencia</h2>\n            <ul class=\"sitemap-group__list\">\n              <li><a href=\"/correspondencia/\">Recibir nuevos textos</a></li>\n              <li><a href=\"/contacto/\">Contacto</a></li>\n            </ul>\n          </div>\n        </div>\n      </div>\n    </section>",
+            "meta": [],
+            "terms": [],
+            "featured_image": null,
+            "media": []
+        },
+        {
+            "key": "page:sobre-el-autor",
+            "type": "page",
+            "slug": "sobre-el-autor",
+            "route": "/sobre-el-autor/",
+            "source": "sobre-el-autor/index.html",
+            "source_hash": "0c4ba4a8a9869f0e26f31b290387b6cb20a3ccd61f24f5e21570e763bdb73490",
+            "title": "Sobre el autor",
+            "excerpt": "",
+            "date": "",
+            "html": "<div class=\"o-container author-layout\">\n      <figure class=\"author-layout__portrait\">\n        <img src=\"/assets/images/daniel-arella-12.jpg\" alt=\"Hombre con cabello oscuro y rizado, camisa oscura abotonada y dos collares. Retrato de pecho de Daniel Arella con mirada directa.\" width=\"1080\" height=\"1350\">\n        <figcaption class=\"u-muted\">Retrato de Daniel Arella.</figcaption>\n      </figure>\n      <article class=\"o-flow\">\n          <p class=\"content-kicker\">Sobre el autor</p>\n          <h1>Daniel Arella</h1>\n        <div class=\"content-body content-body--reading o-flow\">\n          <p><strong>Daniel Arella</strong> (Caracas, 2 de julio de 1988) es poeta, ensayista, narrador y editor. Es licenciado en literatura hispanoamericana y venezolana, magíster en filosofía por la Universidad de Los Andes y cursa el Doctorado de Letras en la misma universidad.</p>\n          <p>Ha publicado los libros de poesía <em>Al fondo de la transparencia</em> (2009), <em>El andrógino ebrio en el Haitón</em> (2017), <em>Anatomía del grito</em> (2020) y <em>El Arcángel</em> (2022). Como compilador y crítico literario ha preparado, entre otras obras, <em>Espacios</em>, de Gelindo Casasola, y <em>Los relatos pioneros de la ciencia ficción latinoamericana</em>.</p>\n          <p>Ha desarrollado una trayectoria que cruza poesía, ensayo, narrativa, edición y trabajo crítico en diálogo con la literatura latinoamericana contemporánea.</p>\n          <p>Es miembro del consejo redactor de la revista <em>POESÍA</em> de la Universidad de Carabobo, editor de la revista de géneros fantásticos <em>IO</em> y ha impartido talleres de literatura en la Casa Nacional de las Letras Andrés Bello, en espacios psiquiátricos y penitenciarios, además de seminarios y encuentros en Venezuela, Colombia y Ecuador.</p>\n        </div>\n        <div class=\"content-panel o-flow\">\n          <h2>Premios y reconocimientos</h2>\n          <p>Recibió los Premios Estudiantiles DAES en Narrativa de la ULA en 2009, 2010 y 2016; el XIX Premio Latinoamericano de Poesía Ciro Mendía por <em>Anatomía del grito</em>; y el Premio de Ensayo Goethe Institut en 2020.</p>\n          <p>También fue seleccionado en el Premio Rey David de Poesía Bíblica con <em>El Arcángel</em> y obtuvo mención honrosa en el I Premio de Ensayo sobre la obra de Ida Gramcko por <em>Desde el inframundo del lenguaje</em>.</p>\n        </div>\n        <div class=\"content-panel o-flow\">\n          <h2>Datos de contacto y formación</h2>\n          <p><strong>Correo:</strong> <a href=\"mailto:dadaniarella@gmail.com\">dadaniarella@gmail.com</a></p>\n          <p><strong>Educación:</strong> Licenciado en Letras (ULA, 2013) y Magister Scientiae en Filosofía (ULA, 2020).</p>\n          <p><strong>Líneas de trabajo:</strong> poesía, ensayo, ciencia ficción latinoamericana, crítica literaria y edición.</p>\n        </div>\n        <div class=\"button-row\">\n          <a class=\"button\" href=\"/correspondencia/\">Recibir nuevos textos</a>\n          <a class=\"button-link\" href=\"/contacto/\">Contactar</a>\n          <a class=\"button-link\" href=\"/servicios-editoriales/\">Servicios editoriales</a>\n          <a class=\"button-link\" href=\"/book/\">Abrir libros</a>\n        </div>\n      </article>\n    </div>",
+            "meta": [],
+            "terms": [],
+            "featured_image": null,
+            "media": [
+                "assets/images/daniel-arella-12.jpg"
+            ]
+        },
+        {
+            "key": "workshop:ciencia-ficcion-venezolana-2024",
+            "type": "workshop",
+            "slug": "ciencia-ficcion-venezolana-2024",
+            "route": "/talleres/ciencia-ficcion-venezolana-2024/",
+            "source": "talleres/ciencia-ficcion-venezolana-2024.html",
+            "source_hash": "91a1d898b18c0668834bd49c200658f9d759d2b3c37e51c134fb6f84d7658249",
+            "title": "Ciencia ficción venezolana",
+            "excerpt": "Siete sesiones en línea sobre la historia oculta de un género resurrecto, facilitadas por Daniel Arella.",
+            "date": "2024-05-07",
+            "html": "<div class=\"content-body content-body--reading o-flow\">\n          <p><em>Historia oculta de un género resurrecto</em> fue un seminario-taller dedicado a la ciencia ficción venezolana, facilitado por Daniel Arella durante mayo de 2024.</p>\n          <p>El programa se desarrolló en siete sesiones en línea, con dos alternativas semanales y dos horarios disponibles. La convocatoria estuvo limitada a doce participantes.</p>\n        </div>\n        <section class=\"content-body content-body--reading o-flow\" aria-labelledby=\"programa-taller\">\n          <h2 id=\"programa-taller\">Programa del seminario-taller</h2>\n          <div class=\"o-flow\">\n            <h3>Objetivo general</h3>\n            <p>Reconocer las principales líneas históricas, estéticas y temáticas de la ciencia ficción venezolana, y convertir esa lectura crítica en herramientas para la creación de textos propios.</p>\n          </div>\n          <div class=\"o-flow\">\n            <h3>Sesiones</h3>\n            <ol>\n              <li><strong>Genealogías y precursores.</strong> Orígenes del género, antecedentes fantásticos y primeras formas de imaginación científica en Venezuela.</li>\n              <li><strong>Utopía, distopía y modernidad.</strong> Relaciones entre progreso, crisis, poder y representación del futuro en la tradición venezolana.</li>\n              <li><strong>Territorio, ciudad y tecnología.</strong> El petróleo, la transformación urbana, la máquina y los imaginarios tecnológicos como materiales narrativos.</li>\n              <li><strong>Voces y obras del siglo XX.</strong> Lectura crítica de autores, relatos y tendencias que consolidaron el género en el país.</li>\n              <li><strong>Panorama contemporáneo.</strong> Nuevas sensibilidades, cruces con otros géneros y desafíos de la ciencia ficción venezolana actual.</li>\n              <li><strong>Laboratorio de escritura.</strong> Diseño de mundos, conflicto, perspectiva y construcción de una pieza breve a partir de ejercicios guiados.</li>\n              <li><strong>Lectura y revisión.</strong> Presentación de textos, conversación colectiva y orientaciones para su reescritura.</li>\n            </ol>\n          </div>\n          <div class=\"o-flow\">\n            <h3>Metodología</h3>\n            <p>Lecturas comentadas, exposición del facilitador, discusión de materiales, ejercicios de escritura y revisión colectiva.</p>\n          </div>\n          <div class=\"o-flow\">\n            <h3>Materiales</h3>\n            <p>Selección de textos de consulta, guía de lecturas y ejercicios preparados para cada sesión.</p>\n          </div>\n          <div class=\"button-row\">\n            <a class=\"button\" href=\"/assets/pdf/programa-ciencia-ficcion-venezolana-2024.pdf\" type=\"application/pdf\" download>Descargar programa (PDF)</a>\n          </div>\n        </section>\n<aside class=\"content-panel o-stack\">\n        \n        <div>\n          \n          \n          \n          <p class=\"content-meta\">Duración: 7 sesiones durante mayo</p>\n          \n          <p class=\"content-meta\">Cupo: 12 participantes</p>\n        </div>\n        <div>\n          <h2>Opciones de asistencia</h2>\n          <p class=\"content-meta\">Primera opción: martes y jueves</p>\n          <p class=\"content-meta\">Segunda opción: lunes y miércoles</p>\n          <p class=\"content-meta\">Horarios: 7:00 p. m. a 8:30 p. m. o 6:00 p. m. a 7:30 p. m.</p>\n          <p class=\"content-meta\">Hora de Venezuela</p>\n        </div>\n        <div>\n          <h2>Precio de promoción</h2>\n          <p class=\"content-meta\">Residentes en Venezuela: 20 USD</p>\n          <p class=\"content-meta\">Residentes en el extranjero: 30 USD</p>\n          <p class=\"content-meta\">Pago anunciado: transferencia bancaria en bolívares o PayPal</p>\n        </div>\n        <div>\n          <h2>Contacto de la convocatoria</h2>\n          <p class=\"content-meta\"><a href=\"mailto:dadaniarella11@gmail.com\">dadaniarella11@gmail.com</a></p>\n          <p class=\"content-meta\"><a href=\"tel:+584147042150\">+58 414-704-2150</a></p>\n        </div>      </aside>",
+            "meta": {
+                "workshop_start_date": "2024-05-07",
+                "workshop_place": "en línea por Google Meet",
+                "workshop_status": "finalizado"
+            },
+            "terms": [],
+            "featured_image": {
+                "src": "assets/images/taller-ciencia-ficcion-venezolana-2024.png",
+                "alt": "Cartel en blanco y negro del seminario-taller Ciencia ficción venezolana, ilustrado con una máquina de escribir en forma de revólver."
+            },
+            "media": [
+                "assets/pdf/programa-ciencia-ficcion-venezolana-2024.pdf",
+                "assets/images/taller-ciencia-ficcion-venezolana-2024.png"
+            ]
+        },
+        {
+            "key": "workshop:con-el-rayo-en-la-sien",
+            "type": "workshop",
+            "slug": "con-el-rayo-en-la-sien",
+            "route": "/talleres/con-el-rayo-en-la-sien/",
+            "source": "talleres/con-el-rayo-en-la-sien.html",
+            "source_hash": "e580d150373560592a36545840644671db3956dfec2e3d303ec228c9f4e31d0a",
+            "title": "Con el rayo en la sien: curso intensivo de ensayo breve",
+            "excerpt": "Cinco días por Zoom, WhatsApp y correo para llevar una idea suelta hasta convertirla en ensayo breve.",
+            "date": "",
+            "html": "<p>Un recorrido intensivo de cinco días por el ensayo breve: de la idea suelta a una forma cerrada, sin dilatar el pensamiento más de lo que el pensamiento pide.</p>\n        <p>El taller se sostiene por videollamada, con acompañamiento por WhatsApp y correo durante todo el proceso, para revisar avances entre sesión y sesión.</p>\n        <p>Dirigido a quienes ya escriben y quieren afilar una idea hasta convertirla en ensayo, no a quienes buscan una introducción general al género.</p>\n<aside class=\"content-panel o-stack\">\n        \n        <div>\n          \n          <p class=\"content-meta\">Duración: 5 días</p>\n          <p class=\"content-meta\">Soporte: Zoom, WhatsApp y correo</p>\n          \n          <p class=\"content-meta\">Contacto directo: <a href=\"tel:+584147562790\">+58 414-756-2790</a></p>\n        </div>      </aside>",
+            "meta": {
+                "workshop_start_date": "2027-12-11"
+            },
+            "terms": [],
+            "featured_image": {
+                "src": "assets/images/press-02.jpeg",
+                "alt": "Cartel del taller Con el rayo en la sien: curso intensivo de ensayo breve, con Daniel Arella."
+            },
+            "media": [
+                "assets/images/press-02.jpeg"
+            ]
+        },
+        {
+            "key": "workshop:heteronimia-porno-erotica-2020",
+            "type": "workshop",
+            "slug": "heteronimia-porno-erotica-2020",
+            "route": "/talleres/heteronimia-porno-erotica-2020/",
+            "source": "talleres/heteronimia-porno-erotica-2020.html",
+            "source_hash": "53dca3316c6892246829a14aa7f24e454dfd38bc420fea50ca9fb4613ab672d8",
+            "title": "Heteronimia porno-erótica",
+            "excerpt": "Una semana de lecturas, escritura trans-verbal y tutoría por WhatsApp y correo con Daniel Arella.",
+            "date": "2020-04-28",
+            "html": "<div class=\"content-body content-body--reading o-flow\">\n          <p>Este módulo del taller de escritura trans-verbal propuso un recorrido por la literatura erótica y la producción de textos propios mediante tutoría durante las sesiones.</p>\n          <section class=\"o-flow\" aria-labelledby=\"lecturas-taller\">\n            <h2 id=\"lecturas-taller\">Lecturas y autores</h2>\n            <p>El programa reunió obras y correspondencia de Georges Bataille, Guillaume Apollinaire, Albert de Routisie, Gonzalo Rojas, Anaïs Nin, Alejandra Pizarnik, Henry Miller, James Joyce, Franz Kafka y Antonin Artaud.</p>\n          </section>\n          <section class=\"o-flow\" aria-labelledby=\"metodo-taller\">\n            <h2 id=\"metodo-taller\">Escritura y acompañamiento</h2>\n            <p>Las sesiones incorporaron el método de escritura incógnita de <em>Anatomía del Grito — Espacio Trans-Verbal</em>. Los textos producidos se destinaron a un proyecto heterónimo intercontinental coordinado por Daniel Arella.</p>\n          </section>\n        </div>\n<aside class=\"content-panel o-stack\">\n        \n        <div>\n          \n          \n          \n          <p class=\"content-meta\">Duración: una semana</p>\n          \n          <p class=\"content-meta\">Valor anunciado: 15 USD</p>\n        </div>\n        <div>\n          <h2>Contacto de la convocatoria</h2>\n          <p class=\"content-meta\"><a href=\"tel:+584147562790\">+58 414-756-2790</a></p>\n          <p class=\"content-meta\"><a href=\"mailto:anatomiadelgrito@gmail.com\">anatomiadelgrito@gmail.com</a></p>\n        </div>      </aside>",
+            "meta": {
+                "workshop_start_date": "2020-04-28",
+                "workshop_end_date": "2020-05-05",
+                "workshop_place": "en línea por WhatsApp y correo",
+                "workshop_status": "finalizado"
+            },
+            "terms": [],
+            "featured_image": {
+                "src": "assets/images/taller-heteronimia-porno-erotica-2020.png",
+                "alt": "Cartel del módulo 2 del taller Heteronimia porno-erótica, con una ilustración en blanco y negro y una cita de Georges Bataille."
+            },
+            "media": [
+                "assets/images/taller-heteronimia-porno-erotica-2020.png"
+            ]
+        },
+        {
+            "key": "workshop:heteronimia-salvaje",
+            "type": "workshop",
+            "slug": "heteronimia-salvaje",
+            "route": "/talleres/heteronimia-salvaje/",
+            "source": "talleres/heteronimia-salvaje.html",
+            "source_hash": "26ff1181f7990f96875160e109825d8ba19edb860913e6a13012692946a7bd90",
+            "title": "Heteronimia salvaje: taller de escritura trans-verbal",
+            "excerpt": "Cinco días para construir un heterónimo propio y explorar nuevas voces mediante ejercicios guiados, tutoría y escritura poética o narrativa.",
+            "date": "",
+            "html": "<div class=\"content-body content-body--reading o-flow\">\n          <p>Ante la grata insistencia de varias personas que me han escrito estos últimos meses, abro las inscripciones de mi taller en línea de escritura trans-verbal: <strong>Heteronimia salvaje</strong>. Una experiencia que permitirá cifrar las voces sin nombre en tu interior para propiciar el encuentro entre el lenguaje y lo desconocido.</p>\n          <p>El poeta lisboeta Fernando Pessoa es el inventor de la heteronimia, un método literario autónomo de potente escritura original. Este taller versará sobre la construcción de un heterónimo propio, opcionalmente de distinto sexo al de quien participa, con el objetivo de abrir el horizonte de la creatividad, el erotismo y la autoexploración psicológica y espiritual.</p>\n          <p>A partir de ejercicios guiados, material de consulta y tutoría atenta, durante las sesiones se producirán textos poéticos o narrativos que serán antologados y publicados en el proyecto experimental <em>Anatomía del Grito — Espacio Trans-Verbal</em>.</p>\n          <p>Te espero. Haz de este tiempo una oportunidad para escribir más allá de ti mismo.</p>\n        </div>\n<aside class=\"content-panel o-stack\">\n        \n        <div>\n          \n          <p class=\"content-meta\">Duración: 5 días</p>\n          \n          \n          <p class=\"content-meta\">Contacto directo: <a href=\"tel:+584147562790\">+58 414-756-2790</a></p>\n          <p class=\"content-meta\">Correo: <a href=\"mailto:anatomiadelgrito@gmail.com\">anatomiadelgrito@gmail.com</a></p>\n        </div>      </aside>",
+            "meta": {
+                "workshop_start_date": "2027-04-07",
+                "workshop_place": "en línea"
+            },
+            "terms": [],
+            "featured_image": {
+                "src": "assets/images/taller-heteronimia-salvaje.png",
+                "alt": "Cartel azul y rojo del taller en línea Heteronimia salvaje con Daniel Arella, ilustrado con una figura inspirada en Fernando Pessoa."
+            },
+            "media": [
+                "assets/images/taller-heteronimia-salvaje.png"
+            ]
+        },
+        {
+            "key": "workshop:microficcion-distopica-filven-2025",
+            "type": "workshop",
+            "slug": "microficcion-distopica-filven-2025",
+            "route": "/talleres/microficcion-distopica-filven-2025/",
+            "source": "talleres/microficcion-distopica-filven-2025.html",
+            "source_hash": "f2766cfd87a9794b512421bb1d77d1eb4b05afc637e6cfd24d16fc112d543fad",
+            "title": "Taller de microficción distópica",
+            "excerpt": "Taller facilitado por Daniel Arella durante la 21.ª Feria Internacional del Libro de Venezuela.",
+            "date": "2025-07-07",
+            "html": "<div class=\"content-body content-body--reading o-flow\">\n          <p>El taller de microficción distópica formó parte de la programación de la 21.ª Feria Internacional del Libro de Venezuela, celebrada del 3 al 13 de julio de 2025.</p>\n          <p>Daniel Arella facilitó la sesión dedicada a la escritura breve y a la imaginación de futuros distópicos.</p>\n        </div>\n<aside class=\"content-panel o-stack\">\n        \n        <div>\n          \n          \n          \n          <p class=\"content-meta\">Horario: 10:00 a. m. a 12:45 p. m.</p>\n          \n          <p class=\"content-meta\">Evento: 21.ª FILVEN</p>\n        </div>      </aside>",
+            "meta": {
+                "workshop_start_date": "2025-07-07",
+                "workshop_place": "Sala Jean Marc Sellier de Civrieux",
+                "workshop_status": "finalizado"
+            },
+            "terms": [],
+            "featured_image": {
+                "src": "assets/images/taller-microficcion-distopica-filven-2025.png",
+                "alt": "Cartel del taller Microficción distópica de la FILVEN 2025, con una ciudad futurista cubierta de vegetación."
+            },
+            "media": [
+                "assets/images/taller-microficcion-distopica-filven-2025.png"
+            ]
+        }
+    ],
+    "terms": [
+        {
+            "taxonomy": "topic",
+            "slug": "ajedrez",
+            "name": "Ajedrez",
+            "members": [
+                "essay:la-leyenda-del-grano-de-trigo",
+                "post:la-clavada-en-ajedrez",
+                "post:mate-del-pastor-una-partida-modelo",
+                "post:tres-ejercicios-de-ajedrez"
+            ]
+        },
+        {
+            "taxonomy": "topic",
+            "slug": "ciencia-ficcion",
+            "name": "Ciencia ficción",
+            "members": [
+                "book:relatos-pioneros-ciencia-ficcion-latinoamericana",
+                "post:ciencia-ficcion-latinoamericana",
+                "event:poesia-sci-fi"
+            ]
+        },
+        {
+            "taxonomy": "topic",
+            "slug": "memoria",
+            "name": "Memoria",
+            "members": [
+                "poem:rostro-de-nadie",
+                "poem:carta-abierta-de-despedida-a-la-poesia",
+                "page:sobre-el-autor",
+                "page:galeria"
+            ]
+        },
+        {
+            "taxonomy": "period",
+            "slug": "2015-2018",
+            "name": "2015-2018",
+            "members": [
+                "book:espacios-gelindo-casasola"
+            ]
+        },
+        {
+            "taxonomy": "period",
+            "slug": "2019-2024",
+            "name": "2019-2024",
+            "members": [
+                "book:relatos-pioneros-ciencia-ficcion-latinoamericana",
+                "event:poesia-sci-fi",
+                "page:sobre-el-autor",
+                "post:desde-el-inframundo-del-lenguaje"
+            ]
+        },
+        {
+            "taxonomy": "period",
+            "slug": "2020-2023",
+            "name": "2020-2023",
+            "members": [
+                "book:relatos-pioneros-ciencia-ficcion-latinoamericana",
+                "post:ciencia-ficcion-latinoamericana"
+            ]
+        },
+        {
+            "taxonomy": "period",
+            "slug": "2020",
+            "name": "2020",
+            "members": [
+                "book:relatos-pioneros-ciencia-ficcion-latinoamericana"
+            ]
+        },
+        {
+            "taxonomy": "period",
+            "slug": "2024",
+            "name": "2024",
+            "members": [
+                "poem:rostro-de-nadie",
+                "event:poesia-sci-fi",
+                "post:desde-el-inframundo-del-lenguaje"
+            ]
+        },
+        {
+            "taxonomy": "form",
+            "slug": "poema-en-prosa",
+            "name": "Poema en prosa",
+            "members": []
+        }
+    ]
+}

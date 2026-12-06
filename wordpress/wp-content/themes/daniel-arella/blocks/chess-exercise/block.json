@@ -1,0 +1,36 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "danielarella/chess-exercise",
+	"title": "Ejercicio de ajedrez",
+	"category": "text",
+	"description": "Nivel, enunciado, diagrama opcional y solución desplegable.",
+	"textdomain": "daniel-arella",
+	"attributes": {
+		"level": {
+			"type": "string",
+			"enum": [
+				"Principiante",
+				"Intermedio",
+				"Avanzado"
+			],
+			"default": "Principiante"
+		},
+		"prompt": {
+			"type": "string",
+			"default": ""
+		},
+		"solutionNotation": {
+			"type": "string",
+			"default": ""
+		},
+		"solutionText": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false
+	},
+	"editorScript": "daniel-arella-blocks-editor"
+}

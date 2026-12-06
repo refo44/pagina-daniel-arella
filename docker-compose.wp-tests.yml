@@ -1,0 +1,14 @@
+# Override for the EPHEMERAL wp-phpunit harness only, used by
+# tools/run-phpunit-wp.sh under the compose project da-wp-phpunit
+# (own volumes, own port from tools/wp-tests.env, `down -v` on exit).
+#
+# Compose replaces list fields instead of merging them, so every base wpcli
+# volume is repeated here next to the repo mount the harness needs.
+services:
+  wpcli:
+    working_dir: /repo
+    volumes:
+      - wp_data:/var/www/html
+      - ./wordpress/wp-content/themes/daniel-arella:/var/www/html/wp-content/themes/daniel-arella
+      - ./wordpress/wp-content/plugins/daniel-arella-core:/var/www/html/wp-content/plugins/daniel-arella-core
+      - .:/repo

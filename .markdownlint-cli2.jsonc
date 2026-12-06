@@ -1,6 +1,6 @@
 {
   "globs": ["**/*.md"],
-  "ignores": ["node_modules/**", "content-source/**"],
+  "ignores": ["node_modules/**", "vendor/**", "content-source/**"],
   "config": {
     // Spanish prose and version stamps are not wrapped to 80 columns,
     // and a bold version line is not a heading. Tables mix tight rules

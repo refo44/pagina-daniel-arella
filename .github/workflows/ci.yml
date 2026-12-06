@@ -53,3 +53,25 @@ jobs:
 
       - name: Lint Markdown
         run: npm run lint:md
+
+  php:
+    name: Composer test
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Setup PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          tools: composer:v2
+          coverage: none
+
+      - name: Install dev tooling from the lockfile
+        run: composer install --no-interaction --no-progress --prefer-dist
+
+      # Lint, PHPCS, dependency audit and the unit suite. The wp-phpunit
+      # suite (composer test:wp) needs Docker and stays local.
+      - name: Composer test
+        run: composer test
