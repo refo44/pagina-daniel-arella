@@ -1,0 +1,10 @@
+# Weekly update PRs for the root npm lockfile.
+# Opens pull requests only. No auto-merge. Does not deploy.
+# Composer and GitHub Actions are added when those files exist.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
