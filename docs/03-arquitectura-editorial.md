@@ -1,6 +1,6 @@
 # Daniel Arella — Arquitectura editorial
 
-**Versión 3.2**
+**Versión 3.3**
 
 Esta capa se apoya en la identidad corporativa y en el plan maestro (`01-plataforma-autor-plan`). No la reemplaza. La vuelve operativa.
 
@@ -179,6 +179,8 @@ El archivo funciona como una biblioteca. Se puede recorrer por:
 - Periodo
 
 Nunca solo por fecha. Los filtros son pocos, visibles y claros.
+
+En WordPress, buscar no filtra la página ya dibujada. El formulario de Archivo envía `q` y el plugin consulta la base de datos (ADR 0022): poemas, ensayos, relatos y artículos publicados, por título, tema o periodo.
 
 `Libros` conserva su propio listado editorial y su acceso directo desde navegación principal. No se presenta como subnivel de `Archivo`.
 

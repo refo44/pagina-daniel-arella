@@ -211,4 +211,3 @@ Si un texto suena a:
 **Está mal.**
 
 Debe sonar como: **Una editorial pequeña, seria y viva.**
-

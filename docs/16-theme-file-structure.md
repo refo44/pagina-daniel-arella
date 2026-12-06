@@ -1,7 +1,7 @@
 # Daniel Arella — Theme File Structure
 
 **Estructura de archivos del theme WordPress**  
-**Versión 2.2**
+**Versión 2.3**
 
 Este documento define la arquitectura de archivos del theme: qué plantillas existen, qué URLs sirven y qué piezas se reutilizan. Es el punto donde la arquitectura editorial se vuelve código sin que WordPress imponga un modelo de blog.
 
@@ -113,7 +113,7 @@ No tienen URL propia. Son respuestas a una ruta.
 | Archivo vacío | Dentro del parcial del archivo |
 | Búsqueda del sistema | `templates/search.html` |
 
-La búsqueda editorial vive en Archivo. `templates/search.html` es el respaldo de la búsqueda nativa. El texto y los enlaces de salida se toman de `10-ui-copy-sheet` y `14-arquitectura-informacion-navegacion`.
+La búsqueda editorial vive en Archivo. El bloque de listado de esa página imprime lo que devuelve el plugin al consultar la base de datos con `q` (ADR 0022). No filtra en el navegador el HTML de la maqueta. `templates/search.html` es solo el respaldo de la búsqueda nativa. El texto y los enlaces de salida se toman de `10-ui-copy-sheet` y `14-arquitectura-informacion-navegacion`.
 
 ---
 
@@ -166,7 +166,7 @@ Las plantillas de bloque pasan el texto por `wptexturize`. Los parciales de obra
 
 ## 7. Árbol real del theme
 
-```
+```text
 wordpress/wp-content/themes/daniel-arella/
 ├── style.css
 ├── theme.json

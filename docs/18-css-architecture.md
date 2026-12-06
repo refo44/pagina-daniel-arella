@@ -58,7 +58,7 @@ La misma estructura sirve para la maqueta estática y para el theme (donde todo 
 
 En la maqueta estática, `main.css` importa el resto mediante `@import`. En WordPress, puede mantenerse igual o concatenarse en un único `style.css`.
 
-```
+```text
 css/
 ├── settings.css     Variables, fuentes, colores, espaciados
 ├── generic.css      Reset / normalize
@@ -290,7 +290,7 @@ Crear `.stylelintrc.json` (o `stylelint.config.js`) en la raíz del proyecto:
 
 ### Archivos a lintear
 
-```
+```text
 css/**/*.css
 ```
 
@@ -355,4 +355,3 @@ Al implementar, verificar:
 - Motion: en páginas de texto, cero animaciones decorativas; solo focus y hover. Las transiciones deben limitarse a `color`, `background-color`, `border-color`, `opacity`, `outline` y `box-shadow` (solo con `--shadow-soft`, y solo en hover/focus de tarjetas — nunca como sombra permanente en reposo).
 - Respetar `prefers-reduced-motion` para usuarios que lo prefieran.
 - `:focus-visible` visible (p. ej. outline con `--focus`).
-

@@ -30,7 +30,7 @@ Este documento define qué assets existen, dónde viven y cómo se usan en la ma
 
 **assets/** (media: lo que el navegador carga como recurso estático) y **js/** (código: scripts) van al mismo nivel en la raíz del proyecto y del theme. Así se separa código de media.
 
-```
+```text
 assets/
 ├── icons/          Iconos de interfaz y marcas externas (SVG)
 ├── illustrations/  Open Doodles (SVG) para hero, secciones y estados vacíos
@@ -69,7 +69,7 @@ Las marcas externas, como Goodreads, usan su símbolo reconocible en un SVG loca
 
 ### Estructura de archivos (iconos)
 
-```
+```text
 assets/icons/
   book.svg
   book-open.svg
@@ -241,7 +241,7 @@ Open Doodles incluye escenas de personas leyendo, escribiendo, pensando, trabaja
 
 ### Estructura de archivos (ilustraciones)
 
-```
+```text
 assets/illustrations/
   reading.svg
   writing.svg
@@ -319,7 +319,7 @@ Con CSS nativo, lo coherente es autohospedar y declarar con `@font-face`. Las fa
 
 ### Estructura
 
-```
+```text
 assets/fonts/
   fraunces/
     fraunces-regular.woff2
@@ -338,7 +338,7 @@ Formato: **woff2**. Los nombres de archivo deben estar en kebab-case. Declaraci�
 
 El isotipo oficial y sus reglas visuales se definen en `02-identidad-corporativa`. Los SVG son los archivos maestros; los PNG existen para exportación y contextos sin soporte vectorial.
 
-```
+```text
 assets/logo/
   logo-mark-tinta.svg
   logo-mark-pergamino.svg
@@ -365,7 +365,7 @@ Hacerlo bien una vez y no tocarlo.
 
 ### Estructura
 
-```
+```text
 assets/favicon/
   favicon.ico
   favicon.svg
@@ -406,7 +406,7 @@ Solo scripts que cumplan una de estas funciones:
 
 ### Ejemplos de archivos válidos
 
-```
+```text
 js/
 ├── main.js            (puede agrupar todo)
 ├── navigation.js
@@ -459,4 +459,3 @@ Así el sitio se mantiene silencioso, estable y portable entre HTML estático y 
 - **Estructura de archivos:** `17-static-file-structure` incluye `assets/` (images, icons, fonts, favicon) y `js/` en la raíz; este documento detalla iconos, fuentes, favicon y reglas para JS.
 - **Identidad:** `02-identidad-corporativa` define tipografías y paleta; las fuentes listadas aquí son las que se autohospedan para esa identidad.
 - **CSS:** `18-css-architecture` define variables de fuente (`--font-body`, `--font-heading`, `--font-meta`) que apuntan a las fuentes en `assets/fonts/`. Las fuentes declaradas aquí se referencian mediante variables CSS definidas en `18-css-architecture`.
-

@@ -2,7 +2,7 @@
 
 ## Estado
 
-Aceptada
+Aceptada. La puerta de la pull request, mientras no exista `composer.json`, es Stylelint y Markdownlint → [0021](0021-tronco-e-integracion-continua.md)
 
 ## Fecha
 

@@ -53,23 +53,70 @@ const bindStaticForms = () => {
   });
 };
 
+const normalizeSearchText = (value) =>
+  value.normalize("NFD").replace(/\p{M}/gu, "").toLocaleLowerCase("es");
+
 const bindArchiveSearch = () => {
+  // Static mock only. WordPress queries the database (ADR 0022).
   document.querySelectorAll("[data-archive-search]").forEach((form) => {
-    const targetId = form.getAttribute("data-search-target");
-    const target = targetId ? document.getElementById(targetId) : null;
+    if (!(form instanceof HTMLFormElement)) {
+      return;
+    }
 
-    form.addEventListener("submit", (event) => {
-      event.preventDefault();
+    const input = form.querySelector('input[type="search"]');
+    const root = form.closest("main") ?? document;
+    const rows = Array.from(root.querySelectorAll(".archive-row"));
+    const chips = Array.from(root.querySelectorAll(".archive-filter__chip"));
+    const filterGroup = root.querySelector(".archive-filter");
+    const empty = root.querySelector("[data-archive-empty]");
+    const back = root.querySelector("[data-archive-back]");
 
-      if (!(target instanceof HTMLElement)) {
-        return;
+    if (!(input instanceof HTMLInputElement)) {
+      return;
+    }
+
+    const applyQuery = (rawQuery) => {
+      const tokens = normalizeSearchText(rawQuery).split(/\s+/).filter(Boolean);
+      const hasQuery = tokens.length > 0;
+      let rowMatches = 0;
+      let chipMatches = 0;
+
+      const matchesTokens = (element) =>
+        tokens.every((token) => normalizeSearchText(element.textContent ?? "").includes(token));
+
+      rows.forEach((row) => {
+        const matches = !hasQuery || matchesTokens(row);
+        row.hidden = !matches;
+        if (matches) {
+          rowMatches += 1;
+        }
+      });
+
+      chips.forEach((chip) => {
+        const matches = !hasQuery || matchesTokens(chip);
+        chip.hidden = !matches;
+        if (hasQuery && matches) {
+          chipMatches += 1;
+        }
+      });
+
+      if (filterGroup instanceof HTMLElement) {
+        filterGroup.hidden = hasQuery && chipMatches === 0;
       }
 
-      target.scrollIntoView({ behavior: "smooth", block: "center" });
-      target.classList.add("is-highlighted");
-      window.setTimeout(() => {
-        target.classList.remove("is-highlighted");
-      }, 2000);
+      if (empty instanceof HTMLElement) {
+        empty.hidden = !(hasQuery && rowMatches === 0 && chipMatches === 0);
+      }
+    };
+
+    input.value = new URLSearchParams(window.location.search).get("q") ?? "";
+    applyQuery(input.value);
+
+    back?.addEventListener("click", (event) => {
+      if (window.history.length > 1) {
+        event.preventDefault();
+        window.history.back();
+      }
     });
   });
 };

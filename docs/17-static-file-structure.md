@@ -46,7 +46,7 @@ Todas las rutas usan trailing slash cuando corresponden a carpetas.
 
 ## 3. Árbol de archivos estáticos
 
-```
+```text
 daniel-arella-static/
 ├── index.html
 ├── 404.html

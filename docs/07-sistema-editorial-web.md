@@ -323,4 +323,3 @@ Antes de publicar:
 7. ¿Los fragmentos o citas indican claramente si el texto está incompleto?
 
 **Si la respuesta es sí, el texto pertenece a este territorio.**
-
