@@ -1,7 +1,7 @@
 # Daniel Arella — Estrategia de assets
 
 **Iconos, fuentes, favicon y scripts: reglas y estructura**  
-**Versión 1.2**
+**Versión 1.3**
 
 Este documento define qué assets existen, dónde viven y cómo se usan en la maqueta estática y en el theme WordPress. Las decisiones se toman en la maqueta y se migran tal cual; no se rediseña después. **JS vive en la raíz del proyecto** (`js/`), no dentro de `assets/`: código (CSS, JS) separado de media (imágenes, iconos, fuentes, favicon).
 
@@ -385,7 +385,7 @@ assets/favicon/
 - [x] icon-192.png e icon-512.png
 - [x] site.webmanifest con name, short_name, icons y colores de marca
 
-En HTML: `<link rel="icon">`, `<link rel="apple-touch-icon">` y referencia al manifest según estándar. En WordPress se encolan o se referencian desde el theme con las mismas rutas relativas a la raíz del sitio.
+En HTML de la maqueta: `<link rel="icon">`, `<link rel="apple-touch-icon">` y referencia al manifest según el estándar de esa maqueta. En WordPress el theme conserva los favicon y no enlaza `site.webmanifest`, no registra un service worker y no ofrece instalar el sitio (ADR 0025). La galería del theme usa el lightbox del núcleo y no porta `gallery.js` (ADR 0027).
 
 ---
 

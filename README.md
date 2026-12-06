@@ -37,7 +37,7 @@ npm run lint:css
 
 El **código fuente** de este proyecto está disponible bajo [MIT License](https://opensource.org/licenses/MIT).
 
-El **contenido** del sitio (textos e imágenes) es propiedad de Daniel Arella. Se permite citar fragmentos con atribución al autor.
+El **contenido** del sitio (textos e imágenes) es propiedad de Daniel Arella. Derechos reservados. Se permite citar fragmentos con atribución al autor.
 
 ## Créditos
 

@@ -2,7 +2,7 @@
 
 ## Estado
 
-Aceptada
+Aceptada. Categorías y etiquetas nativas siguen disponibles para el artículo → [0023](0023-escritorio-wordpress-nativo.md)
 
 ## Fecha
 

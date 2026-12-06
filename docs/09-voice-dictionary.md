@@ -1,7 +1,7 @@
 # Daniel Arella — Voice Dictionary
 
 **Léxico editorial y UX del sistema**  
-**Versión 2.3**
+**Versión 2.4**
 
 Este diccionario define qué palabras existen dentro del territorio editorial de Daniel Arella y cuáles no pueden existir jamás. No es un diccionario literario. Es el léxico del espacio donde vive la obra.
 
@@ -128,6 +128,8 @@ El sistema no tiene newsletters. Tiene correspondencia.
 | Video library | Videoteca |
 
 **Nunca:** dashboard, feed, profile, store, shop, portal.
+
+El aviso del pie incluye «Derechos reservados», dentro de «© 2026 Daniel Arella. Derechos reservados.» No se omite ni se escribe en inglés (ADR 0028).
 
 ---
 

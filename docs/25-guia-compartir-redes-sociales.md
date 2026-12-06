@@ -49,7 +49,11 @@ Cada página compartible debe tener título, descripción, URL canónica e image
 <meta name="twitter:description" content="Descripción breve y específica.">
 <meta name="twitter:image" content="https://example.com/assets/social/mi-articulo.jpg">
 <meta name="twitter:image:alt" content="Descripción de la imagen">
+
+<meta name="copyright" content="© 2026 Daniel Arella. Derechos reservados.">
 ```
+
+En este sitio el valor de `copyright` es fijo (ADR 0028). No se traduce ni se omite.
 
 Aunque Twitter ahora se llama X, los nombres `twitter:card`, `twitter:title` y relacionados siguen siendo los metadatos compatibles.
 
