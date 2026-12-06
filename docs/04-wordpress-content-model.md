@@ -1,6 +1,6 @@
 # Daniel Arella — WordPress Content Model
 
-**Versión 3.0**
+**Versión 3.1**
 
 Modelo mínimo de contenido para la plataforma de autor. Claves técnicas en inglés, etiquetas visibles traducidas vía i18n. Suficiente para desarrollo, legible para el autor.
 
@@ -184,6 +184,8 @@ La ficha de libro imprime varias ediciones en la misma página: cubierta, ficha 
 La ficha de libro y la de artículo incluyen siempre la acción de compartir. La ficha de taller y la de evento la incluyen solo cuando la fecha de inicio mantiene la actividad en el grupo de próximas.
 
 Los archivos de topic, period y form son vistas propias de taxonomía, no páginas sueltas. El inventario de archivos del theme está en el documento de estructura del theme. Esas vistas son plantillas de bloque. No hay archivos `single-*.php` ni `front-page.php`.
+
+La búsqueda de Archivo no es la búsqueda nativa. El formulario hace GET a `/archivo/?q=`. El plugin resuelve `q` con `WP_Query` sobre `poem`, `essay`, `story` y `post` publicados, comparando título y nombres de `topic` y `period` (ADR 0022). El theme solo imprime ese resultado. `templates/search.html` no sustituye esa consulta.
 
 ---
 

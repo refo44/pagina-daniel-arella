@@ -68,5 +68,6 @@ Estructura: Estado, Fecha, Contexto, Decisión, Alternativas consideradas, Conse
 | [0019](0019-revision-copilot-y-sonar.md) | Copilot comenta cada pull request. SonarQube Cloud sigue en Automatic Analysis | Aceptada |
 | [0020](0020-dependabot.md) | Dependabot abre pull requests de npm y de seguridad, y no las mergea | Aceptada |
 | [0021](0021-tronco-e-integracion-continua.md) | `main` es el tronco. Cada pull request debe pasar Stylelint | Aceptada |
+| [0022](0022-busqueda-archivo-consulta-base-de-datos.md) | La búsqueda de Archivo consulta la base de datos | Aceptada |
 
 El hosting y el plugin de traducción se deciden cuando existan un dominio y la necesidad de inglés. Hasta entonces no hay workflow de deploy ni prefijo de idioma.

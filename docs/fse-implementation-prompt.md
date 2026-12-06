@@ -24,7 +24,7 @@ Do not commit, push, merge, tag, or deploy unless the owner asks in this chat. C
 
 Read these, in order, and follow them. Do not invent screens, entities, routes, or copy.
 
-1. docs/adr/README.md and every accepted ADR, especially 0001, 0002, 0003, 0004, 0005, 0010, 0012, 0014, 0015, 0016, 0017, 0018, 0019, 0020, 0021. Do not auto-merge Dependabot. Add Composer to `.github/dependabot.yml` only when `composer.json` exists.
+1. docs/adr/README.md and every accepted ADR, especially 0001, 0002, 0003, 0004, 0005, 0010, 0012, 0014, 0015, 0016, 0017, 0018, 0019, 0020, 0021, 0022. Do not auto-merge Dependabot. Add Composer to `.github/dependabot.yml` only when `composer.json` exists.
 2. docs/16-theme-file-structure.md. This is the file tree.
 3. docs/15-arbol-urls-final.md. If a URL is not here, it does not exist.
 4. docs/04-wordpress-content-model.md and docs/03-arquitectura-editorial.md.
@@ -161,7 +161,7 @@ Gate: composer test and the new WordPress tests pass. A request to `/poem/` and 
 
 Add every templates/*.html file listed in docs/16. Each one is header part, main#main, the blocks from docs/16 section 6, footer part. Page templates contain core/post-content. single-book contains the editions block. single-book and single contain the comments call. archive-event contains the event listing block, not a Page. home.html is the blog listing. taxonomy-topic.html, taxonomy-period.html, and taxonomy-form.html exist. 404 and search exist and are not editorial routes.
 
-Listing, edition, share, event meta, workshop meta, and contact blocks are dynamic blocks with block.json and a render_callback. Contact renders a mailto or the visible fallback from the mock. It does not store a shortcode. Chess blocks (danielarella/chess-notation, chess-diagram, chess-exercise) match docs/04 section 7, including required alt on the diagram and a native details element for the solution. They are editor blocks inside essay and post content, not CPTs.
+Listing, edition, share, event meta, workshop meta, and contact blocks are dynamic blocks with block.json and a render_callback. The Archivo listing block calls the plugin search (ADR 0022). A GET to `/archivo/?q=` runs `WP_Query` for published `poem`, `essay`, `story`, and `post`, matching title or `topic`/`period` term names, accent-insensitive. It does not filter the rendered HTML and it does not submit to `/?s=`. Books, workshops, events, and pages stay out. Empty `q` lists that corpus. No matches render the empty copy from docs/10. A WordPress test publishes a poem with a topic and a period, a book, and an unpublished poem, and asserts those three cases. `templates/search.html` stays the native fallback only. Contact renders a mailto or the visible fallback from the mock. It does not store a shortcode. Chess blocks (danielarella/chess-notation, chess-diagram, chess-exercise) match docs/04 section 7, including required alt on the diagram and a native details element for the solution. They are editor blocks inside essay and post content, not CPTs.
 
 Gate: a test lists every template filename, asserts each has header, #main, and footer, and asserts no forbidden PHP view exists. Render one archive and one single in wp-phpunit and compare the class names to the matching file in static/.
 
