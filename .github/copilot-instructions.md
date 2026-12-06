@@ -17,3 +17,5 @@ Copilot leaves a comment. It does not approve, and it does not block the merge.
 - `sonar-project.properties` or a Sonar scanner in CI while Automatic Analysis is on. Scope is `.sonarcloud.properties`. Coverage at 0.0% is expected.
 - Required approving reviews. A pull request is required. Approvals stay at 0.
 - Auto-merging Dependabot. It opens pull requests only (ADR 0020). Branches named `dependabot/*` are expected.
+- A `develop` branch or any long-lived branch besides `main`. Changes enter through a pull request into `main` (ADR 0021).
+- A deploy job in CI. The required check is `Stylelint`. Unit tests join `.github/workflows/ci.yml` when `composer.json` exists.

@@ -14,6 +14,8 @@ Do not redesign. Do not copy slugs, CPTs, hosts, deploy workflows, or domain mod
 
 This run is local only (ADR 0016). There is no domain and no hosting. Do not deploy the static mock and do not add a deploy workflow. The site runs at 127.0.0.1:8090.
 
+`main` is the only long-lived branch (ADR 0021). Open a short-lived branch and a pull request into `main`. `.github/workflows/ci.yml` must pass. Today the required check is `Stylelint`. When you add `composer.json`, add `composer test` to that same workflow and to the required checks. Do not add `composer test:wp` to CI. Do not create a `develop` branch.
+
 This run is Spanish only, with no language prefix (ADR 0017). Public URLs match the mock: `/`, `/poem/`, `/book/`, `/contacto/`, and the rest, with a trailing slash. The root serves the Spanish home. Do not publish `/es/` or `/en/`. Do not install a translation plugin.
 
 Do not commit, push, merge, tag, or deploy unless the owner asks in this chat. Copilot reviews pull requests and SonarQube Cloud uses Automatic Analysis (ADR 0019). Do not add `sonar-project.properties` or a Sonar scanner in CI. When `wordpress/` exists, set `sonar.sources` in `.sonarcloud.properties` to the plugin and the theme only. Do not install a paid plugin. Akismet is rejected (ADR 0018). Do not install a third-party plugin. Contact Form 7, Polylang, and any SEO or fields plugin are not approved. If a step needs a free plugin, stop and write a proposed ADR. Do not activate it. Comments on books and articles stay in the native moderation queue.
@@ -22,7 +24,7 @@ Do not commit, push, merge, tag, or deploy unless the owner asks in this chat. C
 
 Read these, in order, and follow them. Do not invent screens, entities, routes, or copy.
 
-1. docs/adr/README.md and every accepted ADR, especially 0001, 0002, 0003, 0004, 0005, 0010, 0012, 0014, 0015, 0016, 0017, 0018, 0019, 0020. Do not auto-merge Dependabot. Add Composer or GitHub Actions to `.github/dependabot.yml` only when those files exist.
+1. docs/adr/README.md and every accepted ADR, especially 0001, 0002, 0003, 0004, 0005, 0010, 0012, 0014, 0015, 0016, 0017, 0018, 0019, 0020, 0021. Do not auto-merge Dependabot. Add Composer to `.github/dependabot.yml` only when `composer.json` exists.
 2. docs/16-theme-file-structure.md. This is the file tree.
 3. docs/15-arbol-urls-final.md. If a URL is not here, it does not exist.
 4. docs/04-wordpress-content-model.md and docs/03-arquitectura-editorial.md.

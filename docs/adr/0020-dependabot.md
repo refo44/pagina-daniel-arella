@@ -2,7 +2,7 @@
 
 ## Estado
 
-Aceptada
+Aceptada. El ecosistema `github-actions` se añadió con el workflow de CI → [0021](0021-tronco-e-integracion-continua.md)
 
 ## Fecha
 
