@@ -64,10 +64,13 @@
           <p class="content-kicker">Archivo</p>
           <h1>Explorar la obra como biblioteca.</h1>
           <p class="u-max-readable">Explora poemas, ensayos, relatos y artículos por tema y periodo.</p>
-          <form class="form-grid u-max-readable" data-archive-search data-search-target="archive-filters">
+          <form class="form-grid u-max-readable" action="" method="get" data-archive-search>
             <div class="form-field">
               <label for="search-archive">Buscar en el archivo</label>
               <input id="search-archive" name="q" type="search" placeholder="Buscar en el archivo">
+            </div>
+            <div class="button-row">
+              <button class="button" type="submit">Buscar</button>
             </div>
           </form>
         </div>
@@ -96,6 +99,13 @@
 
     <section class="section-panel">
       <div class="o-container archive-list">
+        <div class="state-panel o-flow" data-archive-empty hidden>
+          <p>No hay textos que coincidan con la búsqueda.</p>
+          <div class="button-row">
+            <a class="button" href="./">Explorar archivo</a>
+            <a class="button-link" href="../" data-archive-back>Volver</a>
+          </div>
+        </div>
         <article class="archive-row">
           <p class="archive-row__meta">Poema · Archivo Venezuela 2024</p>
           <h2 class="archive-row__title">Rostro de nadie</h2>
