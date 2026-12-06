@@ -57,6 +57,7 @@ const normalizeSearchText = (value) =>
   value.normalize("NFD").replace(/\p{M}/gu, "").toLocaleLowerCase("es");
 
 const bindArchiveSearch = () => {
+  // Static mock only. WordPress queries the database (ADR 0022).
   document.querySelectorAll("[data-archive-search]").forEach((form) => {
     if (!(form instanceof HTMLFormElement)) {
       return;
