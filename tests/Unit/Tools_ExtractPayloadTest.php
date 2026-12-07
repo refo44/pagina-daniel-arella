@@ -134,7 +134,9 @@ final class Tools_ExtractPayloadTest extends TestCase {
 		$this->assertStringContainsString( '<aside class="content-panel o-stack">', $html );
 		$this->assertStringContainsString( 'Género: poesía', $html );
 		$this->assertStringContainsString( '<h2>Disponibilidad</h2>', $html );
-		foreach ( array( 'Ficha bibliográfica', 'Autor: Daniel Arella', 'Editorial:', 'Año:' ) as $needle ) {
+		// No field holds the author: the mock's line stays with the content.
+		$this->assertStringContainsString( 'Autor: Daniel Arella', $html );
+		foreach ( array( 'Ficha bibliográfica', 'Editorial:', 'Año:' ) as $needle ) {
 			$this->assertStringNotContainsString( $needle, $html );
 		}
 	}
@@ -166,7 +168,7 @@ final class Tools_ExtractPayloadTest extends TestCase {
 		$this->assertSame( '978-980-14-2836-7', $espacios['meta']['book_editions'][0]['edition_isbn'] );
 		$this->assertStringContainsString( 'href="/assets/pdf/espacios-gelindo-casasola-daniel-arella.pdf"', $espacios['html'] );
 		$this->assertContains( 'assets/pdf/espacios-gelindo-casasola-daniel-arella.pdf', $espacios['media'] );
-		// Another author is kept: the editions block names Daniel Arella.
+		// The compilation keeps its own author.
 		$this->assertStringContainsString( 'Autor: Gelindo Casasola', $espacios['html'] );
 		$this->assertStringContainsString( '<h2>Nota editorial</h2>', $espacios['html'] );
 	}

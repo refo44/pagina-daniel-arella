@@ -428,6 +428,9 @@ final class Theme_RenderTest extends WP_UnitTestCase {
 		$this->assertStringContainsString( '<aside class="content-panel o-stack">', $main );
 		$this->assertStringContainsString( '<h2>Ficha bibliográfica</h2>', $main );
 		$this->assertStringContainsString( 'Fundación Editorial El perro y la rana', $main );
+		// The book model has no author field (docs/04): the record names
+		// none, so a compilation of another author is never misattributed.
+		$this->assertStringNotContainsString( 'Autor:', $main );
 		$this->assertStringContainsString( 'href="https://example.org/libro"', $main );
 		$this->assertStringContainsString( 'data-share', $main );
 		$this->assertStringContainsString( '>Explorar libros</a>', $main );

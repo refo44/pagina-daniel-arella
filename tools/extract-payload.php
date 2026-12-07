@@ -516,10 +516,6 @@ function extract_payload_meta( string $type, array $lines, string $date, ?array 
 		if ( $edition ) {
 			$meta['book_editions'] = array( $edition );
 		}
-		// The editions block names the site's author; another author stays.
-		if ( 'Daniel Arella' === ( $lines['Autor'] ?? '' ) ) {
-			$used[] = 'Autor';
-		}
 	}
 	return $meta;
 }

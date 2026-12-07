@@ -295,7 +295,6 @@ function daniel_arella_render_editions( array $attributes, string $content = '',
 	$panels = '';
 	if ( $main ) {
 		$panels .= '<div><h2>' . esc_html__( 'Ficha bibliográfica', 'daniel-arella' ) . '</h2>'
-			. daniel_arella_labelled( __( 'Autor', 'daniel-arella' ), esc_html( daniel_arella_author() ) )
 			. daniel_arella_labelled( __( 'Editorial', 'daniel-arella' ), esc_html( $field( 'edition_publisher' ) ) )
 			. daniel_arella_labelled( __( 'Año', 'daniel-arella' ), esc_html( $field( 'edition_year' ) ) )
 			. daniel_arella_labelled( __( 'Edición', 'daniel-arella' ), esc_html( $field( 'edition_label' ) ) )
