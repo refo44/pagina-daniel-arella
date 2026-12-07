@@ -1,0 +1,132 @@
+{
+	"$schema": "https://schemas.wp.org/wp/7.1/theme.json",
+	"version": 3,
+	"settings": {
+		"appearanceTools": false,
+		"useRootPaddingAwareAlignments": false,
+		"color": {
+			"custom": false,
+			"customDuotone": false,
+			"customGradient": false,
+			"defaultDuotone": false,
+			"defaultGradients": false,
+			"defaultPalette": false,
+			"duotone": [],
+			"gradients": [],
+			"palette": [
+				{ "slug": "tinta", "name": "Tinta", "color": "#0d1303" },
+				{ "slug": "pergamino", "name": "Pergamino", "color": "#f3e0cc" },
+				{ "slug": "terracota", "name": "Terracota", "color": "#974319" },
+				{ "slug": "siena", "name": "Siena", "color": "#802e0e" },
+				{ "slug": "castano", "name": "Castaño", "color": "#472015" },
+				{ "slug": "blanco", "name": "Blanco", "color": "#ffffff" }
+			]
+		},
+		"layout": {
+			"contentSize": "65ch",
+			"wideSize": "84rem"
+		},
+		"spacing": {
+			"blockGap": null,
+			"margin": false,
+			"padding": false,
+			"customSpacingSize": false,
+			"defaultSpacingSizes": false,
+			"units": [ "rem", "em", "%", "px", "ch" ]
+		},
+		"typography": {
+			"customFontSize": false,
+			"defaultFontSizes": false,
+			"dropCap": false,
+			"fluid": false,
+			"fontFamilies": [
+				{
+					"slug": "fraunces",
+					"name": "Fraunces",
+					"fontFamily": "\"Fraunces\", \"Iowan Old Style\", \"Palatino Linotype\", \"Book Antiqua\", georgia, serif",
+					"fontFace": [
+						{
+							"fontFamily": "Fraunces",
+							"fontStyle": "normal",
+							"fontWeight": "400",
+							"fontDisplay": "swap",
+							"src": [ "file:./assets/fonts/fraunces-latin-400-normal.woff2" ]
+						},
+						{
+							"fontFamily": "Fraunces",
+							"fontStyle": "italic",
+							"fontWeight": "400",
+							"fontDisplay": "swap",
+							"src": [ "file:./assets/fonts/fraunces-latin-400-italic.woff2" ]
+						},
+						{
+							"fontFamily": "Fraunces",
+							"fontStyle": "normal",
+							"fontWeight": "600",
+							"fontDisplay": "swap",
+							"src": [ "file:./assets/fonts/fraunces-latin-600-normal.woff2" ]
+						}
+					]
+				},
+				{
+					"slug": "source-sans-3",
+					"name": "Source Sans 3",
+					"fontFamily": "\"Source Sans 3\", \"Segoe UI\", helvetica, arial, sans-serif",
+					"fontFace": [
+						{
+							"fontFamily": "Source Sans 3",
+							"fontStyle": "normal",
+							"fontWeight": "400",
+							"fontDisplay": "swap",
+							"src": [ "file:./assets/fonts/source-sans-3-latin-400-normal.woff2" ]
+						},
+						{
+							"fontFamily": "Source Sans 3",
+							"fontStyle": "normal",
+							"fontWeight": "600",
+							"fontDisplay": "swap",
+							"src": [ "file:./assets/fonts/source-sans-3-latin-600-normal.woff2" ]
+						}
+					]
+				}
+			],
+			"fontSizes": [
+				{ "slug": "small", "name": "Pequeño", "size": "0.9375rem" },
+				{ "slug": "medium", "name": "Lectura", "size": "1.125rem" },
+				{ "slug": "large", "name": "Grande", "size": "clamp(1.3rem, 2vw, 1.6rem)" },
+				{ "slug": "x-large", "name": "Muy grande", "size": "clamp(1.75rem, 2.6vw, 2.35rem)" },
+				{ "slug": "xx-large", "name": "Título", "size": "clamp(2.25rem, 3vw, 3.5rem)" }
+			]
+		}
+	},
+	"styles": {
+		"color": {
+			"background": "var:preset|color|pergamino",
+			"text": "var:preset|color|tinta"
+		},
+		"typography": {
+			"fontFamily": "var:preset|font-family|fraunces"
+		},
+		"elements": {
+			"heading": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|fraunces"
+				}
+			},
+			"link": {
+				"color": {
+					"text": "var:preset|color|siena"
+				},
+				":hover": {
+					"color": {
+						"text": "var:preset|color|castano"
+					}
+				}
+			}
+		}
+	},
+	"templateParts": [
+		{ "name": "header", "title": "Cabecera", "area": "header" },
+		{ "name": "footer", "title": "Pie", "area": "footer" }
+	]
+}

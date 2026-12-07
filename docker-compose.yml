@@ -1,0 +1,79 @@
+# Local WordPress bench (ADR 0016: no domain, no hosting, local only).
+#
+#   cp .env.example .env          # set local-only values (gitignored)
+#   docker compose up -d          # http://127.0.0.1:${WORDPRESS_PORT:-8090}
+#   docker compose run --rm wpcli wp <command>
+#   docker compose down           # add -v to destroy the disposable volumes
+#
+# The theme and the plugin are bind-mounted from the repo. migration/ and
+# static/ are mounted read-only for the importer. This file plays no role
+# in a deploy.
+
+name: daniel-arella
+
+x-wp-env: &wp-env
+  WORDPRESS_DB_HOST: db
+  WORDPRESS_DB_NAME: ${MARIADB_DATABASE:?define MARIADB_DATABASE in .env}
+  WORDPRESS_DB_USER: ${MARIADB_USER:?define MARIADB_USER in .env}
+  WORDPRESS_DB_PASSWORD: ${MARIADB_PASSWORD:?define MARIADB_PASSWORD in .env}
+  # The image defines WP_DEBUG from WORDPRESS_DEBUG before it evaluates
+  # WORDPRESS_CONFIG_EXTRA, so WP_DEBUG is never redefined in the extra block.
+  WORDPRESS_DEBUG: 1
+  WORDPRESS_CONFIG_EXTRA: |
+    define( 'WP_ENVIRONMENT_TYPE', 'local' );
+    define( 'WP_DEBUG_LOG', true );
+    define( 'WP_DEBUG_DISPLAY', false );
+    define( 'DISALLOW_FILE_EDIT', true );
+
+services:
+  db:
+    image: mariadb:11.8
+    environment:
+      MARIADB_DATABASE: ${MARIADB_DATABASE:?define MARIADB_DATABASE in .env}
+      MARIADB_USER: ${MARIADB_USER:?define MARIADB_USER in .env}
+      MARIADB_PASSWORD: ${MARIADB_PASSWORD:?define MARIADB_PASSWORD in .env}
+      MARIADB_ROOT_PASSWORD: ${MARIADB_ROOT_PASSWORD:?define MARIADB_ROOT_PASSWORD in .env}
+    volumes:
+      - db_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+
+  wordpress:
+    image: wordpress:7.1-php8.3-apache
+    depends_on:
+      db:
+        condition: service_healthy
+    # mod_headers is not enabled in the official image.
+    command: ["bash", "-c", "a2enmod headers >/dev/null && exec docker-entrypoint.sh apache2-foreground"]
+    ports:
+      - "127.0.0.1:${WORDPRESS_PORT:-8090}:80"
+    environment: *wp-env
+    volumes:
+      - wp_data:/var/www/html
+      - ./tools/apache/security-headers.conf:/etc/apache2/conf-enabled/da-security-headers.conf:ro
+      - ./wordpress/wp-content/themes/daniel-arella:/var/www/html/wp-content/themes/daniel-arella
+      - ./wordpress/wp-content/plugins/daniel-arella-core:/var/www/html/wp-content/plugins/daniel-arella-core
+
+  wpcli:
+    image: wordpress:cli-2.12-php8.3
+    # One-shot tool: `docker compose run --rm wpcli wp ...`. The profile keeps
+    # `docker compose up` from starting it as a long-running service.
+    profiles: ["cli"]
+    user: "33:33"
+    depends_on:
+      db:
+        condition: service_healthy
+    environment: *wp-env
+    volumes:
+      - wp_data:/var/www/html
+      - ./wordpress/wp-content/themes/daniel-arella:/var/www/html/wp-content/themes/daniel-arella
+      - ./wordpress/wp-content/plugins/daniel-arella-core:/var/www/html/wp-content/plugins/daniel-arella-core
+      - ./migration:/repo/migration:ro
+      - ./static:/repo/static:ro
+
+volumes:
+  db_data:
+  wp_data:

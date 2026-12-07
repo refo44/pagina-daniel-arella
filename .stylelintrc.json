@@ -18,5 +18,20 @@
   "ignoreFiles": [
     "**/node_modules/**",
     "**/dist/**"
+  ],
+  "overrides": [
+    {
+      "files": [
+        "wordpress/wp-content/themes/daniel-arella/**/*.css"
+      ],
+      "rules": {
+        "custom-property-pattern": [
+          "^(wp(--[a-z0-9]+(-[a-z0-9]+)*)+|([a-z][a-z0-9]*)(-[a-z0-9]+)*)$",
+          {
+            "message": "Custom properties are kebab-case; the theme may also read WordPress --wp--preset--* variables."
+          }
+        ]
+      }
+    }
   ]
 }

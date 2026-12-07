@@ -4,33 +4,41 @@ Sitio estático de la obra de Daniel Arella: poemas, ensayos, libros, relatos y 
 
 ## Estructura
 
-- **`index.html`** — Página de inicio
-- **`archivo/`, `book/`, `poem/`, etc.** — Secciones y fichas
-- **`assets/`** — CSS, JS, imágenes, favicon, fuentes
-- **`parts/`** — Fragmentos HTML reutilizables (header, footer, cards)
-- **`docs/`** — Documentación del proyecto (no se sirve como sitio)
-- **`content-source/`** — Material de referencia local (no se despliega)
+- **`static/`** — Maqueta estática de referencia (HTML, `assets/`, `parts/`). No se despliega (ADR 0016).
+- **`wordpress/wp-content/themes/daniel-arella/`** — Theme de bloques (Full Site Editing). Solo presentación.
+- **`wordpress/wp-content/plugins/daniel-arella-core/`** — Plugin de dominio: tipos, taxonomías, campos, importación, SEO y `llms.txt`.
+- **`migration/`** — Carga extraída de la maqueta para el importador.
+- **`tools/`**, **`tests/`** — Herramientas y pruebas.
+- **`docs/`** — Documentación del proyecto (no se sirve como sitio).
+- **`content-source/`** — Material de referencia local (no se versiona).
 
-## Ejecución
+## Banco local de WordPress
 
-Header y footer están incluidos directamente en cada HTML (sin build ni fetch).
+Solo local: no hay dominio ni hosting (ADR 0016).
 
 ```bash
-npm install
-npm run serve    # Sirve en http://localhost:5550
+cp .env.example .env        # valores locales
+docker compose up -d        # http://127.0.0.1:8090
+docker compose run --rm wpcli wp <comando>
 ```
 
-## Despliegue en GitHub Pages
-
-1. **Settings → Pages**
-2. **Source:** Deploy from a branch
-3. **Branch:** main
-4. **Folder:** / (root)
-
-## Desarrollo local
+## Pruebas y lint
 
 ```bash
+npm ci
 npm run lint:css
+npm run lint:md
+tools/composer.sh install
+tools/composer.sh test      # php -l, PHPCS, audit, unit
+tools/composer.sh test:wp   # wp-phpunit en Docker efímero (no en CI)
+```
+
+`tools/composer.sh` ejecuta Composer en Docker cuando no hay PHP local.
+
+## Maqueta estática
+
+```bash
+npm run serve    # Sirve static/ en http://localhost:5550
 ```
 
 ## Licencia

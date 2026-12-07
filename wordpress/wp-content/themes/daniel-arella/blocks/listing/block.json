@@ -1,0 +1,28 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "danielarella/listing",
+	"title": "Listado",
+	"category": "theme",
+	"description": "Tarjetas o filas de la consulta de la página; en Archivo, la búsqueda del plugin.",
+	"textdomain": "daniel-arella",
+	"attributes": {
+		"layout": {
+			"type": "string",
+			"enum": [
+				"cards",
+				"blog",
+				"dated",
+				"rows",
+				"archivo"
+			],
+			"default": "rows"
+		}
+	},
+	"supports": {
+		"html": false,
+		"reusable": false,
+		"inserter": false
+	},
+	"editorScript": "daniel-arella-blocks-editor"
+}

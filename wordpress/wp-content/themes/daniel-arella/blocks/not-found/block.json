@@ -1,0 +1,29 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "danielarella/not-found",
+	"title": "Página no encontrada",
+	"category": "theme",
+	"description": "Estado 404 del mock, con los enlaces a Archivo e Inicio.",
+	"textdomain": "daniel-arella",
+	"attributes": {
+		"kicker": {
+			"type": "string",
+			"default": "404"
+		},
+		"title": {
+			"type": "string",
+			"default": ""
+		},
+		"message": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"reusable": false,
+		"inserter": false
+	},
+	"editorScript": "daniel-arella-blocks-editor"
+}

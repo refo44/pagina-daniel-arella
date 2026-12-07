@@ -1,0 +1,45 @@
+{
+    "name": "daniel-arella/test-tooling",
+    "description": "Development and test tooling for the Daniel Arella WordPress theme and plugin. Not a runtime package.",
+    "license": "MIT",
+    "type": "project",
+    "require-dev": {
+        "dealerdirect/phpcodesniffer-composer-installer": "^1.1",
+        "phpunit/phpunit": "^9.6",
+        "wp-coding-standards/wpcs": "^3.2",
+        "wp-phpunit/wp-phpunit": "~7.1.0",
+        "yoast/phpunit-polyfills": "^4.0"
+    },
+    "config": {
+        "platform": {
+            "php": "8.3.0"
+        },
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true
+        },
+        "sort-packages": true
+    },
+    "scripts": {
+        "lint:php": "tools/php-lint.sh",
+        "lint:phpcs": "phpcs",
+        "audit:deps": "@composer audit --locked",
+        "test:unit": "phpunit -c phpunit.xml.dist",
+        "test:wp": "tools/run-phpunit-wp.sh",
+        "payload": "php tools/extract-payload.php",
+        "test": [
+            "@lint:php",
+            "@lint:phpcs",
+            "@audit:deps",
+            "@test:unit"
+        ]
+    },
+    "scripts-descriptions": {
+        "lint:php": "php -l over first-party PHP (plugin, theme, tools, tests).",
+        "lint:phpcs": "WordPress Coding Standards (WordPress-Extra) over first-party PHP.",
+        "audit:deps": "Security advisories against composer.lock.",
+        "test:unit": "Unit suite: no WordPress boot.",
+        "test:wp": "wp-phpunit suite in an ephemeral Docker project. Local only, not in CI.",
+        "payload": "Extract migration/payload.json from the main element of static/ (Session 5).",
+        "test": "Default gate: lint, audit, unit."
+    }
+}
