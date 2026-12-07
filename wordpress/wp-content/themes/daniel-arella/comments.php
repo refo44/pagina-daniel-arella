@@ -53,9 +53,12 @@ $daniel_arella_count = (int) get_comments_number();
 				'comment_notes_before' => '<p>' . esc_html__( 'Tu correo no se publicará.', 'daniel-arella' ) . '</p>',
 				'comment_notes_after'  => '',
 				'logged_in_as'         => '',
+				'cancel_reply_link'    => esc_html__( 'Cancelar respuesta', 'daniel-arella' ),
 				'fields'               => array(
-					'author' => '<div class="form-field"><label for="author">' . esc_html__( 'Nombre', 'daniel-arella' ) . '</label><input id="author" name="author" type="text" autocomplete="name" maxlength="245" required></div>',
-					'email'  => '<div class="form-field"><label for="email">' . esc_html__( 'Correo', 'daniel-arella' ) . '</label><input id="email" name="email" type="email" autocomplete="email" maxlength="100" required></div>',
+					'author'  => '<div class="form-field"><label for="author">' . esc_html__( 'Nombre', 'daniel-arella' ) . '</label><input id="author" name="author" type="text" autocomplete="name" maxlength="245" required></div>',
+					'email'   => '<div class="form-field"><label for="email">' . esc_html__( 'Correo', 'daniel-arella' ) . '</label><input id="email" name="email" type="email" autocomplete="email" maxlength="100" required></div>',
+					// docs/10 lists three fields: no remember-me checkbox.
+					'cookies' => '',
 				),
 				'comment_field'        => '<div class="form-field"><label for="comment">' . esc_html__( 'Comentario', 'daniel-arella' ) . '</label><textarea id="comment" name="comment" maxlength="65525" required></textarea></div>',
 			)

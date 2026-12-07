@@ -168,5 +168,9 @@ final class Theme_SingleRenderTest extends WP_UnitTestCase {
 		$this->assertStringContainsString( 'Deja un comentario', $main );
 		$this->assertStringContainsString( 'Publicar comentario', $main );
 		$this->assertStringNotContainsString( 'entry-nav', $main );
+		// docs/10 lists three fields, in this order, and no English copy.
+		$this->assertStringNotContainsString( 'Cancel reply', $main );
+		$this->assertStringNotContainsString( 'wp-comment-cookies-consent', $main );
+		$this->assertMatchesRegularExpression( '/>Nombre<.*>Correo<.*>Comentario<\/label>/s', $main );
 	}
 }

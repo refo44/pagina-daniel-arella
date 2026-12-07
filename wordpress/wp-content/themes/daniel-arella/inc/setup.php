@@ -78,3 +78,19 @@ function daniel_arella_skip_link(): void {
 	);
 }
 add_action( 'wp_body_open', 'daniel_arella_skip_link', 5 );
+
+/**
+ * Comment fields in the docs/10 order: Nombre, Correo, Comentario.
+ *
+ * @param array<string, string> $fields Field markup by name.
+ * @return array<string, string>
+ */
+function daniel_arella_comment_fields( array $fields ): array {
+	if ( isset( $fields['comment'] ) ) {
+		$comment = $fields['comment'];
+		unset( $fields['comment'] );
+		$fields['comment'] = $comment;
+	}
+	return $fields;
+}
+add_filter( 'comment_form_fields', 'daniel_arella_comment_fields' );
