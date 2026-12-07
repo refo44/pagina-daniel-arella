@@ -119,12 +119,19 @@ final class Plugin_InstallTest extends WP_UnitTestCase {
 	 * Deactivation removes the plugin routes and leaves native category rules.
 	 */
 	public function test_deactivation_drops_plugin_routes(): void {
+		// Native taxonomies with their permastructs, whatever ran before.
+		$this->da_pretty_routes();
 		da_core_activate();
 		try {
 			da_core_deactivate();
 			$rules = implode( "\n", array_keys( (array) get_option( 'rewrite_rules' ) ) );
 			$this->assertStringNotContainsString( '^llms\.txt$', $rules );
-			$this->assertDoesNotMatchRegularExpression( '/^poem\//m', $rules );
+			// WP_Rewrite::rewrite_rules() copies each permastruct's rules
+			// into extra_rules_top during the activation flush.
+			foreach ( array( 'poem', 'book', 'essay', 'story', 'talleres', 'eventos', 'tema', 'periodo', 'forma' ) as $slug ) {
+				$this->assertDoesNotMatchRegularExpression( '#^\^?' . $slug . '/#m', $rules, $slug );
+			}
+			$this->assertStringNotContainsString( '^blog/?$', $rules );
 			$this->assertMatchesRegularExpression( '/category/', $rules );
 		} finally {
 			da_core_register_taxonomies();

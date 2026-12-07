@@ -37,9 +37,19 @@ function da_core_activate(): void {
  * taxonomies and extra rules registered. Flushing first would write those
  * same rules back, including /llms.txt. Native post, page, category and
  * post_tag stay registered.
+ *
+ * Once WP_Rewrite::rewrite_rules() has run in this request, it has copied
+ * every permastruct's generated rules into extra_rules_top, and
+ * unregister_post_type() removes only the archive rules from there. The
+ * rules under the plugin's slugs go explicitly.
  */
 function da_core_deactivate(): void {
 	global $wp_rewrite;
+
+	$slugs = array();
+	foreach ( array_merge( da_core_post_types(), da_core_taxonomies() ) as $def ) {
+		$slugs[] = preg_quote( trim( (string) $def['slug'], '/' ), '#' );
+	}
 
 	foreach ( array_keys( da_core_post_types() ) as $type ) {
 		unregister_post_type( $type );
@@ -53,6 +63,12 @@ function da_core_deactivate(): void {
 		$wp_rewrite->extra_rules_top['^blog/?$'],
 		$wp_rewrite->extra_rules_top['^blog/page/([0-9]{1,})/?$']
 	);
+	$pattern = '#^\^?(?:' . implode( '|', $slugs ) . ')/#';
+	foreach ( array_keys( $wp_rewrite->extra_rules_top ) as $regex ) {
+		if ( preg_match( $pattern, $regex ) ) {
+			unset( $wp_rewrite->extra_rules_top[ $regex ] );
+		}
+	}
 
 	flush_rewrite_rules();
 }
