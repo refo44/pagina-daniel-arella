@@ -39,7 +39,11 @@ add_action( 'wp_head', 'daniel_arella_favicons', 3 );
  */
 remove_action( 'wp_head', '_wp_render_title_tag', 1 );
 remove_action( 'wp_head', 'rel_canonical' );
-remove_action( 'wp_head', 'wp_robots', 1 );
+// Core robots stay when the plugin cannot replace them (a noindex site
+// would otherwise publish with no robots meta).
+if ( function_exists( 'da_core_seo_document' ) ) {
+	remove_action( 'wp_head', 'wp_robots', 1 );
+}
 
 /**
  * Drop core's title tag once the template is loaded: locate_block_template()

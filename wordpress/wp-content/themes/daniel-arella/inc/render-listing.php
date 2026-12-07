@@ -237,7 +237,7 @@ function daniel_arella_listing_blog( WP_Query $query ): string {
  * @return string
  */
 function daniel_arella_listing_dated( string $type ): string {
-	if ( ! in_array( $type, array( 'event', 'workshop' ), true ) ) {
+	if ( ! in_array( $type, array( 'event', 'workshop' ), true ) || ! function_exists( 'da_core_is_upcoming' ) || ! function_exists( 'da_core_start_date_key' ) ) {
 		return '';
 	}
 	$query    = new WP_Query(
@@ -312,7 +312,7 @@ function daniel_arella_dated_grid( array $posts ): string {
 	$cards = '';
 	foreach ( $posts as $post ) {
 		$actions = '';
-		if ( 'workshop' === $post->post_type && da_core_is_upcoming( $post ) ) {
+		if ( 'workshop' === $post->post_type && function_exists( 'da_core_is_upcoming' ) && da_core_is_upcoming( $post ) ) {
 			$actions .= '<a class="button" href="' . esc_url( daniel_arella_signup_url( $post ) ) . '">' . esc_html__( 'Solicitar inscripción', 'daniel-arella' ) . '</a>';
 		}
 		$actions .= '<a class="button-link" href="' . esc_url( get_permalink( $post ) ) . '">' . esc_html( daniel_arella_read_label( $post->post_type ) ) . '</a>';

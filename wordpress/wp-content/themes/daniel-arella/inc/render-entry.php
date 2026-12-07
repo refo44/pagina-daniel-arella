@@ -73,6 +73,9 @@ function daniel_arella_share_button(): string {
  * @return bool
  */
 function daniel_arella_is_finished( WP_Post $post ): bool {
+	if ( ! function_exists( 'da_core_is_upcoming' ) ) {
+		return false;
+	}
 	return '' !== daniel_arella_start_date( $post ) && ! da_core_is_upcoming( $post );
 }
 
@@ -236,7 +239,7 @@ function daniel_arella_render_entry_nav( array $attributes, string $content = ''
  */
 function daniel_arella_render_share( array $attributes, string $content = '', $block = null ): string {
 	$post = daniel_arella_block_post( $block, array( 'book', 'post' ) );
-	if ( ! $post || ! da_core_share_enabled( $post ) ) {
+	if ( ! $post || ! function_exists( 'da_core_share_enabled' ) || ! da_core_share_enabled( $post ) ) {
 		return '';
 	}
 	if ( 'book' === $post->post_type ) {
@@ -376,7 +379,7 @@ function daniel_arella_data_aside( string $actions, string $title, string $lines
  */
 function daniel_arella_render_event_meta( array $attributes, string $content = '', $block = null ): string {
 	$post = daniel_arella_block_post( $block, array( 'event' ) );
-	if ( ! $post ) {
+	if ( ! $post || ! function_exists( 'da_core_share_enabled' ) ) {
 		return '';
 	}
 	$meta  = static fn ( string $key ): string => trim( (string) get_post_meta( $post->ID, $key, true ) );
@@ -405,7 +408,7 @@ function daniel_arella_render_event_meta( array $attributes, string $content = '
  */
 function daniel_arella_render_workshop_meta( array $attributes, string $content = '', $block = null ): string {
 	$post = daniel_arella_block_post( $block, array( 'workshop' ) );
-	if ( ! $post ) {
+	if ( ! $post || ! function_exists( 'da_core_share_enabled' ) || ! function_exists( 'da_core_is_upcoming' ) ) {
 		return '';
 	}
 	$meta     = static fn ( string $key ): string => trim( (string) get_post_meta( $post->ID, $key, true ) );

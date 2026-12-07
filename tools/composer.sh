@@ -6,6 +6,13 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
+# test:wp drives the host Docker daemon and host mount paths. The composer
+# image has neither, so this script must run on the host before any fallback.
+if [ "${1:-}" = "test:wp" ]; then
+  shift
+  exec tools/run-phpunit-wp.sh "$@"
+fi
+
 if command -v composer >/dev/null 2>&1 && command -v php >/dev/null 2>&1; then
   exec composer "$@"
 fi

@@ -116,6 +116,26 @@ final class Plugin_InstallTest extends WP_UnitTestCase {
 	}
 
 	/**
+	 * Deactivation removes the plugin routes and leaves native category rules.
+	 */
+	public function test_deactivation_drops_plugin_routes(): void {
+		da_core_activate();
+		try {
+			da_core_deactivate();
+			$rules = implode( "\n", array_keys( (array) get_option( 'rewrite_rules' ) ) );
+			$this->assertStringNotContainsString( '^llms\.txt$', $rules );
+			$this->assertDoesNotMatchRegularExpression( '/^poem\//m', $rules );
+			$this->assertMatchesRegularExpression( '/category/', $rules );
+		} finally {
+			da_core_register_taxonomies();
+			da_core_register_post_types();
+			da_core_blog_rewrites();
+			da_core_llms_rewrite();
+			flush_rewrite_rules();
+		}
+	}
+
+	/**
 	 * A front request does not rewrite the stored rules.
 	 */
 	public function test_front_request_does_not_flush(): void {

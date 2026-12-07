@@ -69,6 +69,25 @@
 			);
 		},
 
+		'danielarella/contact-form': ( { attributes, setAttributes } ) =>
+			el(
+				Fragment,
+				null,
+				el(
+					InspectorControls,
+					null,
+					el(
+						PanelBody,
+						{ title: 'Contacto' },
+						field( TextControl, 'Correo destinatario', attributes.email, ( email ) => setAttributes( { email } ), {
+							type: 'email',
+							help: 'Con una dirección, el formulario se envía por mailto.',
+						} )
+					)
+				),
+				el( 'div', useBlockProps(), preview( 'danielarella/contact-form', attributes ) )
+			),
+
 		'danielarella/chess-exercise': ( { attributes, setAttributes } ) =>
 			el(
 				Fragment,

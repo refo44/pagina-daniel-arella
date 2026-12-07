@@ -32,8 +32,28 @@ function da_core_activate(): void {
 
 /**
  * Deactivate: drop the plugin's routes from the stored rules.
+ *
+ * The deactivation hook runs while this request still has the custom types,
+ * taxonomies and extra rules registered. Flushing first would write those
+ * same rules back, including /llms.txt. Native post, page, category and
+ * post_tag stay registered.
  */
 function da_core_deactivate(): void {
+	global $wp_rewrite;
+
+	foreach ( array_keys( da_core_post_types() ) as $type ) {
+		unregister_post_type( $type );
+	}
+	foreach ( array_keys( da_core_taxonomies() ) as $taxonomy ) {
+		unregister_taxonomy( $taxonomy );
+	}
+
+	unset(
+		$wp_rewrite->extra_rules_top['^llms\.txt$'],
+		$wp_rewrite->extra_rules_top['^blog/?$'],
+		$wp_rewrite->extra_rules_top['^blog/page/([0-9]{1,})/?$']
+	);
+
 	flush_rewrite_rules();
 }
 

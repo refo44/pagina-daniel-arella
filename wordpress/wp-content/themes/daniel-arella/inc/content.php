@@ -103,6 +103,9 @@ function daniel_arella_time( string $ymd ): string {
  * @return string Y-m-d or ''.
  */
 function daniel_arella_start_date( WP_Post $post ): string {
+	if ( ! function_exists( 'da_core_start_date_key' ) ) {
+		return '';
+	}
 	$key = da_core_start_date_key( $post->post_type );
 	return '' === $key ? '' : (string) get_post_meta( $post->ID, $key, true );
 }
@@ -169,7 +172,7 @@ function daniel_arella_card_meta( WP_Post $post ): string {
 			if ( '' === $time ) {
 				return esc_html( $label );
 			}
-			if ( 'workshop' === $post->post_type && da_core_is_upcoming( $post ) ) {
+			if ( 'workshop' === $post->post_type && function_exists( 'da_core_is_upcoming' ) && da_core_is_upcoming( $post ) ) {
 				return esc_html( $label . ' · ' . __( 'Inicio', 'daniel-arella' ) ) . ' ' . $time;
 			}
 			return esc_html( $label ) . ' · ' . $time;

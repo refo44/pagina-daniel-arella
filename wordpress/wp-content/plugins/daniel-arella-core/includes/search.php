@@ -106,6 +106,9 @@ function da_core_archive_matches( array $words ): array {
 	if ( ! $ids ) {
 		return array();
 	}
+	// get_the_title() on a cold cache queries once per id. Prime the posts
+	// in one query; terms are loaded next, meta is unused.
+	_prime_post_caches( $ids, false, false );
 	update_object_term_cache( $ids, da_core_archive_types() );
 
 	$matches = array();
